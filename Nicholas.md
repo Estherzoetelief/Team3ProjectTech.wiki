@@ -1,0 +1,3 @@
+Festival Matching:
+
+Deze matching app koppelt gebruikers aan elkaar die samen naar een festival willen gaan. De doelgroep is festivalgangers, jong en oud, die graag naar een festival willen, maar niemand kennen die samen met hun er naartoe willen gaan. In de app kunnen ze filteren op muziekgenres, favoriete artiesten, locatie, leeftijd, etc. Op basis daarvan word je gekoppeld aan een persoon of meerdere personen.
