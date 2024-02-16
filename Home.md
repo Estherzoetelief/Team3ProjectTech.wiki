@@ -2,7 +2,7 @@
 
 ## Brainstorm sessie 
 
-> > _Bedenk verschillende concepten voor een matching website_
+ > _Bedenk verschillende concepten voor een matching website_
 
 * Vakantie land / maatje vinden
 * Recept zoeken op basis van voorkeuren en ingrediënten
