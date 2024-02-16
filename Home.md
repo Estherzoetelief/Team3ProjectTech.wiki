@@ -12,4 +12,7 @@
 
 #### Uiteindelijk concept
 
+[.............]
+
+## Week 3
 
