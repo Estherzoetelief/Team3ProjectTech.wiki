@@ -3,7 +3,7 @@ Werk de gekozen job story op je wiki verder uit door hier een [requirements list
 Schets ten slotte één of meer lo-fi [wireframes](https://cmdmethods.nl/cards/stepping-stones/design-specification) om een idee te krijgen van het gebruikers interface.
 
 
-- [] wiki bijwerken
+- [] wiki bijwerken met idee
 - [] api zoeken en vinden 
 - [] figma -> homescherm pinterest
 - [] figma -> request pagina
@@ -11,4 +11,7 @@ Schets ten slotte één of meer lo-fi [wireframes](https://cmdmethods.nl/cards/s
 - [] figma -> chat pagina
 - [] mogelijkheden bekijken voor js vormgeving (micro interacites) 
 - [] lofi opzetten en kijken of je je eigen component kan kopelen met een api 
+- job stories uitwerken
+- requirement list 
+- back end shit hier zelf toevoegen 
 
