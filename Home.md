@@ -1,6 +1,6 @@
 # Project Tech
 
-## Brainstorm sessie 
+### Brainstorm sessie 
 
  > _Bedenk verschillende concepten voor een matching website_
 
