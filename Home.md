@@ -13,7 +13,7 @@
 #### Uiteindelijk concept
 
 Mike voorstel omschrijving:
- >_Concept Omschrijving: 'Hier onze app naam - ik gebruik nu even 'spark'. (snel idee - komt van connectie, vonk, samenwerken)'**
+ >_Concept Omschrijving: 'Hier onze app naam - ik gebruik nu even 'spark'. (snel idee - komt van connectie, vonk, samenwerken)'
 
 Bent u een gepassioneerde ontwerper die op zoek is naar nieuwe mogelijkheden om uw talent te laten zien en uw portfolio uit te breiden? Stel je voor dat je een wereld van creatieve samenwerking binnen handbereik hebt, waar designers elkaar ondersteunen en inspireren. Maak kennis met SPARK - dé app die ontwerpers samenbrengt voor grensverleggende projecten en ongekende groeikansen.
 
