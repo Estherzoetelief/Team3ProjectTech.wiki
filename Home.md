@@ -26,7 +26,7 @@ Met SPARK kunt u uw eigen portfolio gemakkelijk beheren en presenteren aan een g
 **Voor Jou:**
 Ontdek een eindeloze stroom van inspiratie op de "Voor Jou" pagina van Spark. Blader door boeiende portfolio-items van andere ontwerpers en laat je creativiteit de vrije loop terwijl je nieuwe ideeën opdoet en trends ontdekt. En wie weet, misschien kom je wel een project tegen dat perfect aansluit bij jouw vaardigheden en interesses, of (nog beter) andersom. Misschien wordt jij wel benaderd.
 
-***(DEZE WAS MIJ NIET ZEKER - IDK OF WE CHATS GAAN DOEN, ZOWEL HIER EEN STUKJE GESCHREVEN) 
+ > _(DEZE WAS MIJ NIET ZEKER - IDK OF WE CHATS GAAN DOEN, ZOWEL HIER EEN STUKJE GESCHREVEN)_ 
 **Directe Communicatie:**
 Met SPARK kunt u gemakkelijk in contact komen met andere ontwerpers die uw aandacht hebben getrokken. Of het nu gaat om het delen van feedback, het bespreken van mogelijke samenwerkingsverbanden of gewoon om te netwerken, de ingebouwde communicatietools van de app maken het gemakkelijk om in contact te komen met gelijkgestemde professionals over de hele wereld.
 
