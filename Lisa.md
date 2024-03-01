@@ -60,13 +60,13 @@ Dit gebruik je altijd om data op te halen uit een api, json bestand
 Generieke functie om data aan een API te vragen, deze kan ik keer op keer herhalen.
 
 Functie:
-async function getData(URL) {
+`async function getData(URL) {
 	return (
 		fetch(URL)
 		.then ( response => response.json() )
 		.then ( jsonData => jsonData )
 	);
-}
+}`
 
 
 In deze oefening heb ik de data opgeroepen en daarna de .then property gebruikt om de data in de html elementen te verwerken.
