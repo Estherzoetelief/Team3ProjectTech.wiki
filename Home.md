@@ -48,7 +48,57 @@ _Wanneer ik_ inspiratie zoek, _wil ik_ de "For you" pagina op SPARK gebruiken om
 
 _Wanneer ik_ opzoek ben naar een goeie communicatie middel voor ontwerpen, _wil ik_ SPARK gebruiken om gemakkelijk in contact te komen met andere ontwerpers voor het delen van feedback, het bespreken van samenwerkingen en het opbouwen van een netwerk over de hele wereld.
 
-_Wanneer ik_ mijn ervaring wil vergroten, _wil ik_ SPARK gebruiken om de vonk van inspiratie en motivaatie om te zetten in daadwerkelijk werk en echt daadwerkelijk opdrachten te kunnen vinden die echt bij mij passen..
+_Wanneer ik_ mijn ervaring wil vergroten, _wil ik_ SPARK gebruiken om de vonk van inspiratie en motivaatie om te zetten in daadwerkelijk werk en echt daadwerkelijk opdrachten te kunnen vinden die echt bij mij passen.
+
+Zeker, hier is een programma van eisen voor het SPARK-appconcept:
+
+**Programma van Eisen voor de SPARK-app:**
+
+1. **Gebruikersregistratie en Profiel:**
+   - Gebruikers moeten zich kunnen registreren met een e-mailadres of via sociale media.
+   - Gebruikersprofielen moeten informatie bevatten over de ervaring, vaardigheden en specialisaties van de ontwerper.
+   - Mogelijkheid om een persoonlijk profiel te bewerken en aan te vullen met portfolio-items.
+
+2. **Ontdekken en Samenwerken:**
+   - Een gebruiksvriendelijke interface voor het ontdekken van andere ontwerpers, ongeacht ervaringsniveau of discipline.
+   - Functionaliteit voor het maken, zoeken en deelnemen aan samenwerkingsprojecten.
+   - Ingebouwde communicatietools om gemakkelijk te overleggen en te plannen binnen samenwerkingsprojecten.
+
+3. **Portfolio Management:**
+   - Mogelijkheid voor ontwerpers om hun portfolio gemakkelijk te beheren en aan te vullen.
+   - Integratie met externe kanalen om het ontwerpers mogelijk te maken hun profielen en portfolio's te delen met potentiële klanten.
+
+4. **Inspiratie en Trends:**
+   - Een "Voor Jou" pagina met geavanceerde algoritmes voor het aanbevelen van relevante portfolio-items en trends.
+   - Mogelijkheid om favoriete ontwerpers te volgen en op de hoogte te blijven van hun recente werk.
+
+5. **Directe Communicatie:**
+   - In-app berichten- en chatfunctionaliteit voor directe communicatie tussen ontwerpers.
+   - Mogelijkheid om feedback te geven op portfolio-items en samenwerkingsprojecten.
+
+6. **Notificaties en Alerts:**
+   - Pushmeldingen voor nieuwe samenwerkingskansen, berichten en updates van gevolgde ontwerpers.
+   - Aanpasbare meldingsinstellingen voor een gepersonaliseerde gebruikerservaring.
+
+7. **Veiligheid en Privacy:**
+   - Robuuste beveiligingsmaatregelen om de gegevens van gebruikers te beschermen.
+   - Duidelijke privacy-instellingen waarmee gebruikers de zichtbaarheid van hun profiel en portfolio kunnen beheren.
+
+8. **Platformintegratie:**
+   - Mogelijkheid om profielen te delen op externe platforms zoals LinkedIn en Instagram.
+   - Optionele integratie met cloudopslagdiensten voor het gemakkelijk delen van ontwerpinhoud.
+
+9. **Feedback en Beoordelingen:**
+   - Functionaliteit voor gebruikers om feedback te geven en elkaar te beoordelen na voltooide samenwerkingsprojecten.
+   - Transparante beoordelingssystemen om de reputatie van ontwerpers te benadrukken.
+
+10. **Ondersteuning en Hulp:**
+    - Toegankelijke klantenondersteuning voor het oplossen van problemen en het beantwoorden van vragen.
+    - Duidelijke gebruikershandleidingen en tutorials om nieuwe functies te introduceren.
+
+Dit programma van eisen kan dienen als leidraad voor de ontwikkeling van de SPARK-app, waarbij de focus ligt op het creëren van een intuïtieve, collaboratieve en inspirerende omgeving voor ontwerpers.
+
 ## Week 4
+
 ## Week 5
 
