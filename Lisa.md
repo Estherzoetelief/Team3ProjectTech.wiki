@@ -84,7 +84,9 @@ Deze week heb ik mij voornamelijk verdiept in het maken van formulieren en hier 
 
 Uiteindelijk had ik het gevraagd aan een klas genoot en die had het even uitgelegd. En is het me gelukt om een POST request uit te voeren.
 
-<img width="593" alt="Scherm­afbeelding 2024-03-01 om 12 06 26" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/2ea5596b-8673-43e3-a159-9c20fe5ae782">
+
+<img width="593" alt="Scherm­afbeelding 2024-03-01 om 12 09 24" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/133bfca4-82de-43cf-908d-3aa8a1be9bd9">
+
 
 Daarna heb ik met de Tabbed Postman extensie gecheckt of de informatie daadwerkelijk in de API terecht kwam en dat deed het zoals je kunt zien op de bovenstaande afbeelding.
 
