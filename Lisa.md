@@ -76,6 +76,9 @@ In deze oefening heb ik de data opgeroepen en daarna de .then property gebruikt 
 In deze week moesten ik de keuze maken of ik mij front- of back end wil verdiepen. Ik heb gekozen voor front-end, omdat ik nog beter wil worden in het coderen van de grafische vormgeving van een websites, denk aan animeren, responsive design, verschillende modus, filteren & sorteren etc. Op basis van deze keuze mochten we zelf de teams maken. 
 
 **Team concept**
+In de derde en laatste les hebben we gebrainstormd over het onderwerp van onze matching site. We hebben samen meerdere opties overwogen, maar waren er allemaal snel over uit dat het een website voor designers gaat worden. We hebben diezelfde les al wat schetjes gemaakt en in de vakantie ben ik aan de slag gegaan in figma. Hier heb ik een request pagina in ontworpen. We hadden afgesproken om het een beetje in de stijl van de app [cosmos](https://www.cosmos.so/home) te doen. 
+
+<img width="1076" alt="Scherm­afbeelding 2024-03-01 om 12 23 52" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/e796c8bb-ace1-4465-b05b-fff5f74fd7ae">
 
 ## Week 3 
 Deze week heb ik mij voornamelijk verdiept in het maken van formulieren en hier de data hiervan op te slaan in de data API. De uitleg op github begreep ik wel, maar toen ik eenmaal een formulier in html & css had gemaakt wist ik niet waar ik moest beginnen met de javascript. Hiervoor heb ik [deze video](https://www.youtube.com/watch?v=DqyJFV7QJqc) bekeken en hierdoor werd alles duidelijk. Het enige wat ik niet begreep was welke `URL` ik moest toevoegen aan het fetch element. 
