@@ -38,7 +38,9 @@ In les 2 zijn we begonnen met het kennismaken van git. Ik had hier nog nooit van
 Bij de laatste les was ik helaas niet aanwezig, ondanks dat heb ik kunnen werken aan mijn JavaScript basis. Ik heb de overige hoofdstukken gelezen en de oefeningen gemaakt.
 
 ## Week 2
+
 **Termen die ik nog niet kende**
+
 JSON = een handige manier om gegevens te organiseren en te delen, en het wordt veel gebruikt in softwareontwikkeling en webapplicaties. Je kunt verschillende soorten informatie opslaan in JSON, zoals tekst (strings), getallen, booleans, lijsten (arrays), en andere JSON-objecten
 
 Node.js maakt het mogelijk om JavaScript-code buiten de webbrowser uit te voeren, zoals op een server. Hier zijn enkele belangrijke punten in eenvoudige taal:
@@ -53,6 +55,7 @@ We hebben deze les veel theorie gekregen over API’s en deze heb ik nu ook toeg
 
 
 **Fetch**
+
 Dit gebruik je altijd om data op te halen uit een api, json bestand
 Generieke functie om data aan een API te vragen, deze kan ik keer op keer herhalen.
 
