@@ -1,0 +1,64 @@
+
+## Verslag
+
+#### Product
+> Wat heb je onderzocht? Waarmee heb je geëxperimenteerd?
+
+Deze week stond in het thema van formulieren. Tijdens les 3.1 leerde we de basis en hoe we met simpele HTML & CSS al een gebruiksvriendelijke formulieren kunnen opzetten. Bij de lesopdracht analyseerde we een uitgebreid code-voorbeeld en kregen we uiteindelijk de opdracht om het formulier te koppelen aan de Data API van ons groepje. Als huiswerkopdracht voor de volgende les moesten we een formulier coderen voor het aanmaken van een account.
+# 
+       <form action="/account-aanmaken" method="POST">
+        <h2>Registreren</h2>
+        <p>Vul je gegevens in</p>
+
+        <label for="naam">Gebruikersnaam</label>
+        <input id='naam' type="text" name="naam">
+
+        <label for="wachtwoord">* Wachtwoord</label>
+        <label for="wachtwoord">Min. 6 letters + 1 cijfer/symbool</label>
+        <input type="password" name="wachtwoord" id="wachtwoord" pattern="^(?=.*\d)(?=.*[!@$-_])[A-Za-z\d!@$-_]{6,12}$" title="Minimaal 6-12 tekens, 1 cijfer en 1 symbool vereist" required>
+       
+        <label for="geboortedatum">Geboortedatum</label>
+        <input type="date" name="geboortedatum" id="geboortedatum">
+
+        <input type="submit" value="Account aanmaken">
+       </form>
+
+<img width="1512" alt="Screenshot 2024-03-01 at 10 04 29" src="https://github.com/nielsbakker04/project-tech/assets/144062046/898d659e-97a8-41a5-a60e-cadc5d03ae64">
+
+Wat heb ik geleerd?
+* Label toevoegen voor goede semantische code
+* Geëxperimenteerd met verschillende input types
+* Verdiept in patterns & regular expressions
+
+Vervolgens heb ik het formulier uitgebreid met een bevestiging van het registreren. In deze bevestiging waren de ingevulde gegevens verwerkt door middel van de volgende code:
+
+`//	res.send(Bedankt voor het registreren onder de naam: ${req.body.naam}, wachtwoord: ${req.body.wachtwoord} en geboortedatum: ${req.body.geboortedatum})`
+
+Later heb ik hiervoor een aparte ejs view-pagina voor aangemaakt. Met <%=> annotatie heb ik dynamische code toegevoegd waardoor de ingevulde gegevens in de html worden verwerkt. Hieronder zie je de code en resultaat.
+
+<img width="1148" alt="Screenshot 2024-03-01 at 10 03 26" src="https://github.com/nielsbakker04/project-tech/assets/144062046/22537b78-1780-48e0-b75f-7ae3fd2064d3">
+
+<img width="1512" alt="Screenshot 2024-03-01 at 10 04 52" src="https://github.com/nielsbakker04/project-tech/assets/144062046/26162bb5-6165-4ff6-be79-30845576b0d6">
+
+
+#### Proces
+> Welke keuzes heb je gemaakt en waarom?
+
+***
+
+## Feedbackvragen
+> Vragen aan je teamleden en/of docent over jouw werk en/of functioneren
+
+* Ik heb nu de css telkens in de html geschreven. Waar moet dit officieel staan? Is dit static CSS?
+
+
+***
+
+## Hulpvragen
+> Welke aspecten van je taken/verantwoordelijkheden heb je hulp bij nodig?
+
+* Het toevoegen van de gebruikersgegevens aan een database (front-enders)
+* Inlog pagina die kijkt over naam overeenkomt met het wachtwoord in de database
+
+
+## Opbrengst van de feedback
