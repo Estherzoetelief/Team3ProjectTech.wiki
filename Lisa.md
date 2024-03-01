@@ -77,8 +77,8 @@ In deze week moesten ik de keuze maken of ik mij front- of back end wil verdiepe
 **Team concept**
 
 ## Week 3 
+Deze week heb ik mij voornamelijk verdiept in het maken van formulieren en hier de data hiervan op te slaan in de data API. De uitleg op github begreep ik wel, maar toen ik eenmaal een formulier in html & css had gemaakt wist ik niet waar ik moest beginnen met de javascript. Hiervoor heb ik [deze video](https://www.youtube.com/watch?v=DqyJFV7QJqc) bekeken en hierdoor werd alles duidelijk. Het enige wat ik niet begreep was de `URL` die ik moest toevoegen aan het fetch element.
 
-In de
 
 
 
