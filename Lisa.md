@@ -95,6 +95,8 @@ Daarna heb ik met de Tabbed Postman extensie gecheckt of de informatie daadwerke
 
 
 ### Feedback vragen
+Vanaf wanneer is het het verstandigst om onze code samen te voegen?
+
 
 ### Ontvangen feedback
 
