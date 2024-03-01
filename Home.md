@@ -36,6 +36,19 @@ Klaar om uw creatieve reis naar nieuwe hoogten te brengen? Sluit u vandaag nog a
 Door Designers, Voor Designers - Team SPARK
 
 ## Week 3
+
+Job stories 
+_Wanneer ik_ een ontwerper ben, _wil ik_ mijn talent tonen en mijn portfolio uitbreiden, zodat ik nieuwe mogelijkheden kan ontdekken om te groeien en samen te werken met andere ontwerpers en creators op SPARK.
+
+_Wanneer ik_ een ontwerper ben die op zoek is naar projecten, _wil ik_ SPARK gebruiken om andere professionals te ontdekken en samen te werken aan projecten, op basis van mijn ervaringsniveau.
+
+_Wanneer ik_ een ontwerper met een uitgebreid portfolio heb,_ wil ik_ mijn werk gemakkelijk kunnen beheren en delen met potentiële samenwerkingspartners en klanten, zodat ik mijn stijl en expertise kan laten opvallen en de kans op een opdracht kan vergroten.
+
+_Wanneer ik_ inspiratie zoek, _wil ik_ de "For you" pagina op SPARK gebruiken om portfolio van andere ontwerpers te bekijken, nieuwe ideeën op te doen en mogelijk een project te ontdekken die bij mijn vaardigheden en interesses passen.
+
+_Wanneer ik_ opzoek ben naar een goeie communicatie middel voor ontwerpen, _wil ik_ SPARK gebruiken om gemakkelijk in contact te komen met andere ontwerpers voor het delen van feedback, het bespreken van samenwerkingen en het opbouwen van een netwerk over de hele wereld.
+
+_Wanneer ik_ mijn ervaring wil vergroten, _wil ik_ SPARK gebruiken om de vonk van inspiratie en motivaatie om te zetten in daadwerkelijk werk en echt daadwerkelijk opdrachten te kunnen vinden die echt bij mij passen..
 ## Week 4
 ## Week 5
 
