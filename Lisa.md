@@ -7,8 +7,6 @@ In deze wiki ga ik mijn persoonlijke vooruitgangen en proces bijhouden.
 In de eerste les hebben we uitgelegd gekregen hoe dit studie programma zal gaan verlopen en hebben we een inzicht gekregen op de opdracht waar we aan gaan werken. We mogen volgende week gaan kiezen tussen de specialisaties front-end en back-end. Ik denk dat ik voor front-end ga, omdat mijn skills wil verbeteren op het gebied van HTML/CSS/JavaScript, de fundamentele bouwstenen van front-end development. HTML definieert de structuur, CSS stelt de stijl in, en JavaScript voegt interactiviteit toe. Om hier een pro in te worden lijkt me erg leuk.
 
 Als voorbereiding heb ik mij verdiept in de hoofdstukken 1 t/m 4 in de kennisbank en heb ik was basisprincipes van Javascript naar bovengehaald. Deze oefeningetjes waren prima te doen. Ik liep alleen vast bij de logische operatoren, maar na eventjes googelen en video's bekijken ben ik hier ook weer uitgekomen.
-<img width="361" alt="Scherm­afbeelding 2024-03-01 om 12 02 20" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/2a34637e-2c03-48d1-a8a5-15d55e59ffc9">
-<img width="361" alt="Scherm­afbeelding 2024-03-01 om 12 02 20" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/9b85da69-e7af-431a-90e1-59249dac89d1">
 
 
 In les 2 zijn we begonnen met het kennismaken van git. Ik had hier nog nooit van gehoord en vond het in het begin moeilijk om het hele concept te begrijpen, maar ook hier heb ik mijzelf even een paar uurtje in verdiept en het is uiteindelijk gelukt om het te installeren en de termen te begrijpen. Ik heb daarvoor naar [deze video](https://youtu.be/RGOj5yH7evk?si=x1V-XoCCZJNuuggp) gekeken. Uit deze video heb ik de volgende notities gemaakt.
@@ -80,7 +78,9 @@ In deze week moesten ik de keuze maken of ik mij front- of back end wil verdiepe
 
 ## Week 3 
 Deze week heb ik mij voornamelijk verdiept in het maken van formulieren en hier de data hiervan op te slaan in de data API. De uitleg op github begreep ik wel, maar toen ik eenmaal een formulier in html & css had gemaakt wist ik niet waar ik moest beginnen met de javascript. Hiervoor heb ik [deze video](https://www.youtube.com/watch?v=DqyJFV7QJqc) bekeken en hierdoor werd alles duidelijk. Het enige wat ik niet begreep was de `URL` die ik moest toevoegen aan het fetch element. 
+
 <img width="361" alt="Scherm­afbeelding 2024-03-01 om 12 02 20" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/6f1d740a-4a3e-4258-be32-1af2f7203f90">
+
 Uiteindelijk had ik het gevraagd aan een klas genoot en die had het even uitgelegd. 
 
 
