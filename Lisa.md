@@ -77,11 +77,13 @@ In deze week moesten ik de keuze maken of ik mij front- of back end wil verdiepe
 **Team concept**
 
 ## Week 3 
-Deze week heb ik mij voornamelijk verdiept in het maken van formulieren en hier de data hiervan op te slaan in de data API. De uitleg op github begreep ik wel, maar toen ik eenmaal een formulier in html & css had gemaakt wist ik niet waar ik moest beginnen met de javascript. Hiervoor heb ik [deze video](https://www.youtube.com/watch?v=DqyJFV7QJqc) bekeken en hierdoor werd alles duidelijk. Het enige wat ik niet begreep was de `URL` die ik moest toevoegen aan het fetch element. 
+Deze week heb ik mij voornamelijk verdiept in het maken van formulieren en hier de data hiervan op te slaan in de data API. De uitleg op github begreep ik wel, maar toen ik eenmaal een formulier in html & css had gemaakt wist ik niet waar ik moest beginnen met de javascript. Hiervoor heb ik [deze video](https://www.youtube.com/watch?v=DqyJFV7QJqc) bekeken en hierdoor werd alles duidelijk. Het enige wat ik niet begreep was welke `URL` ik moest toevoegen aan het fetch element. 
 
 <img width="361" alt="Scherm­afbeelding 2024-03-01 om 12 02 20" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/6f1d740a-4a3e-4258-be32-1af2f7203f90">
 
-Uiteindelijk had ik het gevraagd aan een klas genoot en die had het even uitgelegd. 
+Uiteindelijk had ik het gevraagd aan een klas genoot en die had het even uitgelegd. En is het me gelukt om een POST request uit te voeren.
+
+
 
 
 
