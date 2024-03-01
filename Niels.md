@@ -65,3 +65,6 @@ Later heb ik hiervoor een aparte ejs view-pagina voor aangemaakt. Met <%=> annot
 
 
 ## Opbrengst van de feedback
+
+* niet te veel nadruk om semantisch (wel mee beginnen daarna classes prima)
+* 
