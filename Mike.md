@@ -10,3 +10,6 @@
 
 ### Week 2
 >Ik heb kennis gemaakt met http request, response, nodeJS, NPM en de Data Api. Bij lange na niet alles onder de knie, wel vind ik het erg interessant en wil ik het graag leren, maar het is best overweldigend. Ik doe mijn best alles te volgen maar gaat vrij snel._
+
+### Week 3
+>Hier ben ik een formulier gaan maken. Heb even gekozen voor een simpel css styling. De gebruiker weet of hij/zij aan de eisen voldoet van het formulier zodra de achtergrond wat lichter wordt en een groene omlijning krijgt._
