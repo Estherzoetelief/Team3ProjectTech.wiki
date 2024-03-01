@@ -36,3 +36,36 @@ In les 2 zijn we begonnen met het kennismaken van git. Ik had hier nog nooit van
 * VSC: Changes are shown through colors: Red arrow = deleted, green = added, blue = small signs on the same line.
 
 Bij de laatste les was ik helaas niet aanwezig, ondanks dat heb ik kunnen werken aan mijn JavaScript basis. Ik heb de overige hoofdstukken gelezen en de oefeningen gemaakt.
+
+## Week 2
+**Termen die ik nog niet kende**
+JSON = een handige manier om gegevens te organiseren en te delen, en het wordt veel gebruikt in softwareontwikkeling en webapplicaties. Je kunt verschillende soorten informatie opslaan in JSON, zoals tekst (strings), getallen, booleans, lijsten (arrays), en andere JSON-objecten
+
+Node.js maakt het mogelijk om JavaScript-code buiten de webbrowser uit te voeren, zoals op een server. Hier zijn enkele belangrijke punten in eenvoudige taal:
+
+NPM staat voor "Node Package Manager." Het is een tool waarmee ontwikkelaars JavaScript-pakketten kunnen ontdekken, delen en beheren. Hier is een uitleg in eenvoudige taal:
+
+Command lines:
+cd = change directory
+cp = The cp command facilitates copying a file from one location to another or making a copy of the same file with a new name.
+
+We hebben deze les veel theorie gekregen over API’s en deze heb ik nu ook toegevoegd aan mijn eigen repository.
+
+
+**Fetch**
+Dit gebruik je altijd om data op te halen uit een api, json bestand
+Generieke functie om data aan een API te vragen, deze kan ik keer op keer herhalen.
+
+Functie:
+async function getData(URL) {
+	return (
+		fetch(URL)
+		.then ( response => response.json() )
+		.then ( jsonData => jsonData )
+	);
+}
+
+
+In deze oefening heb ik de data opgeroepen en daarna de .then property gebruikt om de data in de html elementen te verwerken.
+
+
