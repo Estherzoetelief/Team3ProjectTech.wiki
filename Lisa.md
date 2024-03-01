@@ -55,7 +55,7 @@ cp = The cp command facilitates copying a file from one location to another or m
 We hebben deze les veel theorie gekregen over API’s en deze heb ik nu ook toegevoegd aan mijn eigen repository.
 
 
-**Fetch**
+### Fetch Notes
 
 Dit gebruik je altijd om data op te halen uit een api, json bestand
 Generieke functie om data aan een API te vragen, deze kan ik keer op keer herhalen.
@@ -71,7 +71,7 @@ Functie:
 
 In deze oefening heb ik de data opgeroepen en daarna de .then property gebruikt om de data in de html elementen te verwerken.
 
-**Keuze Front-end**
+### Keuze Front-end
 
 In deze week moesten ik de keuze maken of ik mij front- of back end wil verdiepen. Ik heb gekozen voor front-end, omdat ik nog beter wil worden in het coderen van de grafische vormgeving van een websites, denk aan animeren, responsive design, verschillende modus, filteren & sorteren etc. Op basis van deze keuze mochten we zelf de teams maken. 
 
@@ -91,7 +91,9 @@ Uiteindelijk had ik het gevraagd aan een klas genoot en die had het even uitgele
 Daarna heb ik met de Tabbed Postman extensie gecheckt of de informatie daadwerkelijk in de API terecht kwam en dat deed het zoals je kunt zien op de bovenstaande afbeelding.
 
 
+### Feedback vragen
 
+### Ontvangen feedback
 
 
 
