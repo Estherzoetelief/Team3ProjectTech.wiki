@@ -67,4 +67,14 @@ Later heb ik hiervoor een aparte ejs view-pagina voor aangemaakt. Met <%=> annot
 ## Opbrengst van de feedback
 
 * niet te veel nadruk om semantisch (wel mee beginnen daarna classes prima)
-* 
+*
+*
+
+# Week 4
+
+## Verslag
+
+#### Product
+> Wat heb je onderzocht? Waarmee heb je geëxperimenteerd?
+
+Les 4.1 begon met een kleine opfrissing over de theorie van voorgaande lessen maar daarna volgde een uitgebreide uitleg over MongoDB databases. Er is besproken waar ze voor gebruikt kunnen worden, hoe je ze aanmaakt & koppelt aan je code en wat je er vervolgens mee kunt doen. Bijpassende termen die ik heb geleerd zijn find, findOne, insertOne, update of delete.
