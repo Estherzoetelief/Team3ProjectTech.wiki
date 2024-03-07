@@ -108,8 +108,10 @@ Ook hebben we nogmaals naar de figma gekeken en zijn we helemaal opnieuw de happ
 
 Ook hebben we informatie gekregen over hoe we de website nog semantischer opbouwen.
 - Als eerste moeten we goed rekening houden met em en rem en %. 
-- daarnaast moeten we media query's gebruiken. En eerst beginnen met een telefoon en vanaf daar dus mediaquery bouwen voor een groter scherm. 
-- Ook moeten we bedenken of we flexbox of grid willen gebruiken
+A: VW voor titels. derest voor em en rem. Geen percentage het liefste. 
+- daarnaast moeten we media query's gebruiken. En eerst beginnen met een telefoon en vanaf daar dus mediaquery bouwen voor een groter scherm.
+A: alles moeten we responsive maken. Duidelijke focus ligt op desktop. ( tablet, doen we later). maten voor media quire in de style guide.  
+- Ook moeten we bedenken of we flexbox of grid willen gebruiken ( kleine dingen flexbox, groter grid) 
 - Daarnaast moeten we kiezen es5 of es6 willen gebruiken. 
 
 -maken we nog een favorite knop? 
@@ -131,6 +133,26 @@ A: cookies accepteren is niet nodig.
 Ook kregen we bij de instructie te horen dat het dus heel erg belangrijk is om de code zonder css en JS nog steeds te laten werken. Backend is verantwoordelijk voor dat je alsnog een formulier kan laten werken. Frontend is verandtwoordelijk dat je alsnog plaatsjes kan zien. 
 
 We kunnen dus statische plaatjes aanmaken die je ziet als Css en JS het niet doen. We kunnen dan dat weghalen zodra JS wel werkt en het ook dus dynamisch te houden. Dit doe je door in de html een regel te schrijven waarin je de node.js blokkeert. Als js werkt haalt hij die regel weg en kan alles ingeladen worden. Als JS niet werkt dan kan dus de statische foto's worden ingeladen en bewerkt worden met css. 
+
+A: bij portfolio kunnen we statisch inladen. 
+bij Discover pagina telkens random pagina. ( back end kijkt hierna ). 
+
+Welke pagina is het belangrijkst:
+
+Discover 
+- kan doorklikken om te kijken of die
+find 
+create 
+portolio 
+
+welke elementen zijn het belangrijk:
+
+match
+inlog 
+sign up
+filter 
+
+
 
 geschreven door Esther 
 
