@@ -50,7 +50,6 @@ _Wanneer ik_ opzoek ben naar een goeie communicatie middel voor ontwerpen, _wil 
 
 _Wanneer ik_ mijn ervaring wil vergroten, _wil ik_ SPARK gebruiken om de vonk van inspiratie en motivaatie om te zetten in daadwerkelijk werk en echt daadwerkelijk opdrachten te kunnen vinden die echt bij mij passen.
 
-Zeker, hier is een programma van eisen voor het SPARK-appconcept:
 
 **Programma van Eisen voor de SPARK-app:**
 
@@ -66,39 +65,60 @@ Zeker, hier is een programma van eisen voor het SPARK-appconcept:
 
 3. **Portfolio Management:**
    - Mogelijkheid voor ontwerpers om hun portfolio gemakkelijk te beheren en aan te vullen.
-   - Integratie met externe kanalen om het ontwerpers mogelijk te maken hun profielen en portfolio's te delen met potentiële klanten.
+   - mogelijkheid voor ontwerpers om makkelijk je portfolio te delen via andere social media kanalen.
 
 4. **Inspiratie en Trends:**
-   - Een "Voor Jou" pagina met geavanceerde algoritmes voor het aanbevelen van relevante portfolio-items en trends.
-   - Mogelijkheid om favoriete ontwerpers te volgen en op de hoogte te blijven van hun recente werk.
+   - Een "discover" pagina portfolio-items en trends.
+   - Mogelijkheid om favoriete ontwerpers te volgen en op de hoogte te blijven van hun recente werk. (willen we dat je mensen kan volgen? komt er dan sociale druk)
+   - Mogelijkheid om een werk geinteresseerd te vinden en dat andere mensen kunnen zien wat jij leuk vind
 
 5. **Directe Communicatie:**
-   - In-app berichten- en chatfunctionaliteit voor directe communicatie tussen ontwerpers.
-   - Mogelijkheid om feedback te geven op portfolio-items en samenwerkingsprojecten.
+   - Het is belangrijk om een match knop te maken 
+   - Mogelijkheid om na het matchen een knop is waarbij je makkelijk elkaar contacten kunt toevoegen in de contacten app
 
 6. **Notificaties en Alerts:**
-   - Pushmeldingen voor nieuwe samenwerkingskansen, berichten en updates van gevolgde ontwerpers.
-   - Aanpasbare meldingsinstellingen voor een gepersonaliseerde gebruikerservaring.
+   - Pushmeldingen voor nieuwe matches binnin de website. 
 
 7. **Veiligheid en Privacy:**
-   - Robuuste beveiligingsmaatregelen om de gegevens van gebruikers te beschermen.
-   - Duidelijke privacy-instellingen waarmee gebruikers de zichtbaarheid van hun profiel en portfolio kunnen beheren.
-
-8. **Platformintegratie:**
-   - Mogelijkheid om profielen te delen op externe platforms zoals LinkedIn en Instagram.
-   - Optionele integratie met cloudopslagdiensten voor het gemakkelijk delen van ontwerpinhoud.
+   - beveiligingsmaatregelen om de gegevens van gebruikers te beschermen.
+   - Duidelijke privacy-instellingen waarmee gebruikers de zichtbaarheid van hun profiel en portfolio kunnen beheren. (maken we hier nog een component van en veranderd er ook iets echt daadwerkelijks in de code? )
 
 9. **Feedback en Beoordelingen:**
    - Functionaliteit voor gebruikers om feedback te geven en elkaar te beoordelen na voltooide samenwerkingsprojecten.
    - Transparante beoordelingssystemen om de reputatie van ontwerpers te benadrukken.
 
 10. **Ondersteuning en Hulp:**
-    - Toegankelijke klantenondersteuning voor het oplossen van problemen en het beantwoorden van vragen.
-    - Duidelijke gebruikershandleidingen en tutorials om nieuwe functies te introduceren.
+    - Toegankelijke klantenondersteuning voor het oplossen van problemen en het beantwoorden van vragen. (help pagina maken ) 
+    - Duidelijke gebruikershandleidingen en tutorials om nieuwe functies te introduceren. (lading pagina, of doen we ook nog als iemand voor de eerste keer in ingelogt) 
 
-Dit programma van eisen kan dienen als leidraad voor de ontwikkeling van de SPARK-app, waarbij de focus ligt op het creëren van een intuïtieve, collaboratieve en inspirerende omgeving voor ontwerpers.
+
+
+
+geschreven door Esther
+
+
 
 ## Week 4
+
+
+We hebben met front end gekeken naar hoe we de style Guide gaan opschrijven. We hebben de lesmatriaal gelezen en gekeken voor welke opties we gaan kiezen.
+We hebben besloten om ons aan deze voorwaardes te voldoen: https://github.com/ryanmcdermott/clean-code-javascript 
+Ook hebben we nogmaals naar de figma gekeken en zijn we helemaal opnieuw de happyflow 
+
+Ook hebben we informatie gekregen over hoe we de website nog semantischer opbouwen.
+- Als eerste moeten we goed rekening houden met em en rem en %. 
+- daarnaast moeten we media query's gebruiken. En eerst beginnen met een telefoon en vanaf daar dus mediaquery bouwen voor een groter scherm. 
+- Ook moeten we bedenken of we flexbox of grid willen gebruiken
+- Daarnaast moeten we kiezen es5 of es6 willen gebruiken. 
+-maken we nog een favorite knop?
+- kunnen we filtereren en sorteren, wat voor api's hebben we hiervoor nodig
+- kunnen we volgen en volgers krijgen 
+
+Ook kregen we bij de instructie te horen dat het dus heel erg belangrijk is om de code zonder css en JS nog steeds te laten werken. Backend is verantwoordelijk voor dat je alsnog een formulier kan laten werken. Frontend is verandtwoordelijk dat je alsnog plaatsjes kan zien. 
+
+We kunnen dus statische plaatjes aanmaken die je ziet als Css en JS het niet doen. We kunnen dan dat weghalen zodra JS wel werkt en het ook dus dynamisch te houden. Dit doe je door in de html een regel te schrijven waarin je de node.js blokkeert. Als js werkt haalt hij die regel weg en kan alles ingeladen worden. Als JS niet werkt dan kan dus de statische foto's worden ingeladen en bewerkt worden met css. 
+
+geschreven door Esther 
 
 ## Week 5
 
