@@ -86,6 +86,7 @@ _Wanneer ik_ mijn ervaring wil vergroten, _wil ik_ SPARK gebruiken om de vonk va
 9. **Feedback en Beoordelingen:**
    - Functionaliteit voor gebruikers om feedback te geven en elkaar te beoordelen na voltooide samenwerkingsprojecten.
    - Transparante beoordelingssystemen om de reputatie van ontwerpers te benadrukken.
+A: feedback moet prive blijven. 
 
 10. **Ondersteuning en Hulp:**
     - Toegankelijke klantenondersteuning voor het oplossen van problemen en het beantwoorden van vragen. (help pagina maken ) 
@@ -110,9 +111,22 @@ Ook hebben we informatie gekregen over hoe we de website nog semantischer opbouw
 - daarnaast moeten we media query's gebruiken. En eerst beginnen met een telefoon en vanaf daar dus mediaquery bouwen voor een groter scherm. 
 - Ook moeten we bedenken of we flexbox of grid willen gebruiken
 - Daarnaast moeten we kiezen es5 of es6 willen gebruiken. 
--maken we nog een favorite knop?
+
+-maken we nog een favorite knop? 
+A: vind ik leuk knop moet dat openbaar? alleen maken als we daar tijd voor hebben. 
+
 - kunnen we filtereren en sorteren, wat voor api's hebben we hiervoor nodig
+A: we kunnen alles sorteren, front end moet hier bedenken wat we willen sorteren en coderen. back end zet het in de data base. 
 - kunnen we volgen en volgers krijgen 
+
+a: we willen mensen niet judgen en je werk zien. We kunnen wel ervaring toevoegen. Dat kan je ook al zien aan de portfolio.
+ 
+A: als je contact met iemand wil dan komt er een knop met matchen. Als iemand dus met jouw project wil samenwerken. Je kan die dan accepteren.
+
+ Dan komt er een knop waarmee je dus iemand snel kan toevoegen aan contacten. Dit kan dus alleen pas als alle twee hebben toegevoegd. 
+
+A: ipv volgers dus beoordeling. Er komt op de portfolio 
+A: cookies accepteren is niet nodig. 
 
 Ook kregen we bij de instructie te horen dat het dus heel erg belangrijk is om de code zonder css en JS nog steeds te laten werken. Backend is verantwoordelijk voor dat je alsnog een formulier kan laten werken. Frontend is verandtwoordelijk dat je alsnog plaatsjes kan zien. 
 
