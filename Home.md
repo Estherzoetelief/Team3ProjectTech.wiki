@@ -269,6 +269,9 @@ Een linter helpt bij het schrijven van nette, leesbare code en verbetert de same
 
 
 
+<img width="324" alt="Scherm­afbeelding 2024-03-08 om 13 17 38" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/7c6b6c01-5ab5-4a56-91b6-eaffd9b8557a">
+<img width="963" alt="Scherm­afbeelding 2024-03-08 om 13 17 20" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/f7df9dd9-23d2-4a01-97e1-271655675b51">
+<img width="638" alt="Scherm­afbeelding 2024-03-08 om 13 17 11" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/b5ac7a77-2868-4f5f-9947-ace3c9097bb1">
 
 ## Week 5
 
