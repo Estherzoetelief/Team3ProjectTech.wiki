@@ -183,6 +183,7 @@ Een linter helpt bij het schrijven van nette, leesbare code en verbetert de same
 >>>>>>>>>>> ? Do you require semicolons? › No
 
 
+![fotobrainstormteam3](https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/1ee18e6e-ca73-4791-a37d-9ecb5860eb88)
 
 
 
