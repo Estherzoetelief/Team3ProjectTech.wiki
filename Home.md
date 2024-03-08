@@ -152,9 +152,42 @@ inlog
 sign up
 filter 
 
-
-
 geschreven door Esther 
+
+### Linters
+
+Een linter helpt bij het schrijven van nette, leesbare code en verbetert de samenwerking binnen ons team. Om efficiënt gebruik te maken van een linter hebben we als team code standards opgesteld voor dit project. Voor het gebruik van ESLint hebben we bepaalde afspraken gedefineerd:
+ 
+> ? How would you like to use ESLint? …
+> * To check syntax, find problems, and enforce code style
+>> ? What type of modules does your project use? … 
+>>  * JavaScript modules (import/export)     --> voor de Front-enders
+>>  * CommonJS (require/exports).            --> voor de Back-enders
+>>> ? Which framework does your project use? … 
+>>> * None of these 
+>>>> ? Does your project use TypeScript? › No
+>>>>> ? Where does your code run? … 
+>>>>> * ✔ Browser --> voor de Front-enders
+>>>>> * ✔ Node  --> voor de Back-enders
+>>>>>> ? How would you like to define a style for your project? … 
+>>>>>> * Answer questions about your style
+>>>>>>> ? What format do you want your config file to be in? … 
+>>>>>>> * JSON
+>>>>>>>> ? What style of indentation do you use? … 
+>>>>>>>> * Spaces
+>>>>>>>>>? What quotes do you use for strings? … 
+>>>>>>>>> * ❯ Double
+>>>>>>>>>> ? What line endings do you use? … 
+>>>>>>>>>> *  Unix   ---> voor Mac-gebruikers
+>>>>>>>>>> *  Windows
+>>>>>>>>>>> ? Do you require semicolons? › No
+
+
+
+
+
+
+
 
 ## Week 5
 
