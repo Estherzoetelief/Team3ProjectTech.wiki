@@ -212,14 +212,23 @@ Id: items die je wilt targetten in JS
 
 :root {
     --primaryBlack: #1E1E1E;
+
     --primaryWhite: #F9F7F7;
+
     --accentColor: #1700A5;
+
     --h1-size: 14.00vw;
+
     --h2-size: 3em;
+
     --p-size: 1.4em;
+
     --bodyTextSize: 1em;
+
     --bodyTextFont: "Montserrat", sans-serif;
+
     --hFont: 'GT Super Ds Trial', sans-serif;
+
     --hFontItalic: 'GT Super Ds Trial', sans-serif;
 }
 
