@@ -154,6 +154,75 @@ filter
 
 geschreven door Esther 
 
+# style guide 
+
+Stijlgids
+Maten devices:
+Mobiel:  .....px
+Desktop: .....px
+
+Basiskleuren:
+Background-color:  --primaryblack: #1E1E1E;
+White color: -- primarywhite: #F9F7F7
+v
+border-radius: --borderradius: 30px;
+
+margin
+
+
+Font-sizes:
+Heading 1 =  --heading1:  180px;
+Heading 2 =  --heading2: 
+Bodytext = --bodytext: 1em;
+
+
+Font-families: 
+
+
+
+
+class voor eigen Article: naamFunctie targetten in CSS 
+
+Article > section > acticle 
+
+Geen div behalve als het niet anders kan
+
+Id: items die je wilt targetten in JS 
+
+// toevoegen aan elk stukje wat je schrijft, voor css en JS.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+60%
+30%
+10%
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.cdnfonts.com/css/gt-super-ds-trial');
+
+:root {
+    --primaryBlack: #1E1E1E;
+    --primaryWhite: #F9F7F7;
+    --accentColor: #1700A5;
+    --h1-size: 14.00vw;
+    --h2-size: 3em;
+    --p-size: 1.4em;
+    --bodyTextSize: 1em;
+    --bodyTextFont: "Montserrat", sans-serif;
+    --hFont: 'GT Super Ds Trial', sans-serif;
+    --hFontItalic: 'GT Super Ds Trial', sans-serif;
+}
+
 ### Linters
 
 Een linter helpt bij het schrijven van nette, leesbare code en verbetert de samenwerking binnen ons team. Om efficiënt gebruik te maken van een linter hebben we als team code standards opgesteld voor dit project. Voor het gebruik van ESLint hebben we bepaalde afspraken gedefineerd:
