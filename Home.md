@@ -190,5 +190,7 @@ Een linter helpt bij het schrijven van nette, leesbare code en verbetert de same
 
 
 
+
+
 ## Week 5
 
