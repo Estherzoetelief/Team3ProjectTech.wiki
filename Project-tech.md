@@ -1,7 +1,5 @@
 # Project Tech
 
-## Week 2
-
 ### Brainstorm sessie 
 
  > _Bedenk verschillende concepten voor een matching website_
@@ -35,10 +33,9 @@ Klaar om uw creatieve reis naar nieuwe hoogten te brengen? Sluit u vandaag nog a
 
 Door Designers, Voor Designers - Team SPARK
 
-## Week 3
+## Job stories
 
-Job stories 
-_Wanneer ik_ een ontwerper ben, _wil ik_ mijn talent tonen en mijn portfolio uitbreiden, zodat ik nieuwe mogelijkheden kan ontdekken om te groeien en samen te werken met andere ontwerpers en creators op SPARK.
+Wanneer ik_ een ontwerper ben, _wil ik_ mijn talent tonen en mijn portfolio uitbreiden, zodat ik nieuwe mogelijkheden kan ontdekken om te groeien en samen te werken met andere ontwerpers en creators op SPARK.
 
 _Wanneer ik_ een ontwerper ben die op zoek is naar projecten, _wil ik_ SPARK gebruiken om andere professionals te ontdekken en samen te werken aan projecten, op basis van mijn ervaringsniveau.
 
@@ -51,7 +48,7 @@ _Wanneer ik_ opzoek ben naar een goeie communicatie middel voor ontwerpen, _wil 
 _Wanneer ik_ mijn ervaring wil vergroten, _wil ik_ SPARK gebruiken om de vonk van inspiratie en motivaatie om te zetten in daadwerkelijk werk en echt daadwerkelijk opdrachten te kunnen vinden die echt bij mij passen.
 
 
-**Programma van Eisen voor de SPARK-app:**
+## Programma van Eisen voor de SPARK-app:
 
 1. **Gebruikersregistratie en Profiel:**
    - Gebruikers moeten zich kunnen registreren met een e-mailadres of via sociale media.
@@ -92,14 +89,11 @@ A: feedback moet prive blijven.
     - Toegankelijke klantenondersteuning voor het oplossen van problemen en het beantwoorden van vragen. (help pagina maken ) 
     - Duidelijke gebruikershandleidingen en tutorials om nieuwe functies te introduceren. (lading pagina, of doen we ook nog als iemand voor de eerste keer in ingelogt) 
 
-
-
-
 geschreven door Esther
 
 
 
-## Week 4
+##  Teamoverleg voor frontend
 
 
 We hebben met front end gekeken naar hoe we de style Guide gaan opschrijven. We hebben de lesmatriaal gelezen en gekeken voor welke opties we gaan kiezen.
