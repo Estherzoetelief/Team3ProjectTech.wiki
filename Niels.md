@@ -70,6 +70,9 @@ Later heb ik hiervoor een aparte ejs view-pagina voor aangemaakt. Met <%=> annot
 *
 *
 
+<img width="660" alt="Screenshot 2024-03-10 at 13 09 11" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/8df787e9-148d-4412-b4d2-ea4d1475e2ad">
+
+
 # Week 4
 
 ## Verslag
@@ -77,4 +80,14 @@ Later heb ik hiervoor een aparte ejs view-pagina voor aangemaakt. Met <%=> annot
 #### Product
 > Wat heb je onderzocht? Waarmee heb je geëxperimenteerd?
 
-Les 4.1 begon met een kleine opfrissing over de theorie van voorgaande lessen maar daarna volgde een uitgebreide uitleg over MongoDB databases. Er is besproken waar ze voor gebruikt kunnen worden, hoe je ze aanmaakt & koppelt aan je code en wat je er vervolgens mee kunt doen. Bijpassende termen die ik heb geleerd zijn find, findOne, insertOne, update of delete.
+Les 4.1 begon met een kleine opfrissing over de theorie van voorgaande lessen maar daarna volgde een uitgebreide uitleg over MongoDB databases. Er is besproken waar ze voor gebruikt kunnen worden, hoe je ze aanmaakt & koppelt aan je code en wat je er vervolgens mee kunt doen. Bijpassende termen die ik heb geleerd zijn find, findOne, insertOne, update of delete. 
+
+Vervolgens had ik samen met Mike, de andere back-ender van onze groep, een database aangemaakt via MongoDB. Onze gegevens hebben we in een .env geschreven en natuurlijk! vermeld in de .gitignore (was eerste keer fout gegaan :)). Om connectie te maken met deze database gebruikte we de code snippet die al voor ons op GitHub stond. Zie hieronder.
+
+<img width="1068" alt="Screenshot 2024-03-10 at 13 25 51" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/ddb59502-c490-48fb-8a86-882b51d27723">
+
+Deze week hebben we ook als groepje ook ons concept en de flow aangescherpt. Zo waren we in staat om de verschillende componenten van de website te identificeren en te verdelen per persoon. Uit het overleg is gekomen dat ik het Sign-in / sign-up component ga verzorgen. Dit is een typisch back-end onderdeel, waarbij ik informatie naar de database kan sturen en ophalen. Ik was gelijk begonnen met het ontwerpen van de twee schermen in onze huisstijl. 
+
+![Sign Up](https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/fbda3e31-47ac-45a5-a6f8-2421d2156009)
+![Sign In](https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/61b22bf1-f32f-4e07-9a5e-cc3e3fe7a49e)
+
