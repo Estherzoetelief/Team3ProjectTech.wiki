@@ -5,17 +5,17 @@
 ## To do list 
 
 
-- [] wiki bijwerken met idee
-- [] api zoeken en vinden 
-- [] figma -> homescherm pinterest
-- [] figma -> request pagina
-- [] figma -> portfolio pagina
-- [] figma -> chat pagina
-- [] mogelijkheden bekijken voor js vormgeving (micro interacites) 
-- [] lofi opzetten en kijken of je je eigen component kan kopelen met een api 
-- job stories uitwerken
-- requirement list 
-- back end shit hier zelf toevoegen 
+[] wiki bijwerken met idee
+[] api zoeken en vinden 
+[x] figma -> homescherm pinterest
+[x] figma -> request pagina
+[x] figma -> portfolio pagina
+[x] figma -> chat pagina 
+[] mogelijkheden bekijken voor js vormgeving (micro interacites)  
+[x] lofi opzetten en kijken of je je eigen component kan kopelen met een api 
+[x] job stories uitwerken
+[x]requirement list 
+back end shit hier zelf toevoegen 
 
 
 
