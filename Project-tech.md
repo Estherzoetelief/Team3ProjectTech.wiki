@@ -175,6 +175,11 @@ naast de code verwijderen, kan je ook kijken of de data wel klopt. (sanitise you
 *Verwerk en bewaar geen gegevens die je niet nodig hebt. 
 > Geen onnodige persoonsgegevens
 
+* Bewaar een hash inplaats van ee nwachtwoord. 
+> Een hash is een rekensom op basis van een oorspronkelijke tekst. Bewaar een ahsh in plaats van een wachtwoord in je database. 
+
+> gebruik Bcryptjs of https://github.com/dcode10/bcrypt.js
+
 
  
 
