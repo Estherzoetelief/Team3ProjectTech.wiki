@@ -165,8 +165,11 @@ naast de code verwijderen, kan je ook kijken of de data wel klopt. (sanitise you
 
 * Zet geen info voor devolopers live 
 > Geen commentaar live zetten
+
 > Geen linkjes naar verborgen pagina's 
+
 > zet je wachtwoorden niet op github 
+
 > Versies van Software/systemen niet online gooien. 
 
 *Verwerk en bewaar geen gegevens die je niet nodig hebt. 
