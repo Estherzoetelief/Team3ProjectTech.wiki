@@ -275,3 +275,7 @@ Daarna heb ik mijn wireframes gaan uitwerken.
 <img width="622" alt="Scherm­afbeelding 2024-03-08 om 13 04 59" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/7aed0ef7-b0b9-4824-bb33-9357c6b501f2">
 <img width="549" alt="Scherm­afbeelding 2024-03-08 om 13 04 47" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/1fcd0c40-19ea-4967-b645-d72aeac29ad9">
 <img width="540" alt="Scherm­afbeelding 2024-03-08 om 13 04 43" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/0bb6ac57-9b4a-4cbb-a340-8626d6b96d04">
+
+
+### Week 5
+> https://www.youtube.com/watch?v=6-QoF1qY9Bw
