@@ -94,8 +94,7 @@ geschreven door Esther
 
 
 
-
-### Linters
+## Linters
 
 Een linter helpt bij het schrijven van nette, leesbare code en verbetert de samenwerking binnen ons team. Om efficiënt gebruik te maken van een linter hebben we als team code standards opgesteld voor dit project. Voor het gebruik van ESLint hebben we bepaalde afspraken gedefineerd:
  
@@ -136,5 +135,7 @@ Een linter helpt bij het schrijven van nette, leesbare code en verbetert de same
 <img width="963" alt="Scherm­afbeelding 2024-03-08 om 13 17 20" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/f7df9dd9-23d2-4a01-97e1-271655675b51">
 <img width="638" alt="Scherm­afbeelding 2024-03-08 om 13 17 11" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/b5ac7a77-2868-4f5f-9947-ace3c9097bb1">
 
-## Week 5
+## Secuirity
+
+Het internet is uitgevonden in de jaren 70. Het is bedoeld voor academisch gebruik. Alle bouwenstenen zijn dus niet gemaakt voor sequirity. Je kan dus heel makkelijk aluisteren. Want sinds het onstaan van het internet is de beveiliging niet veranderd. 
 
