@@ -139,3 +139,39 @@ Een linter helpt bij het schrijven van nette, leesbare code en verbetert de same
 
 Het internet is uitgevonden in de jaren 70. Het is bedoeld voor academisch gebruik. Alle bouwenstenen zijn dus niet gemaakt voor sequirity. Je kan dus heel makkelijk aluisteren. Want sinds het onstaan van het internet is de beveiliging niet veranderd. 
 
+Zodra je een linkje maakt en in je in de link een JS code toevoegt, kan je dus website veranderen of elementen aan toevoegen. 
+
+Ook wil je de SQL injection proberen te voorkomen. 
+admin'OR 1=1; # 
+Hoe doe je dat? 
+
+Wat is belangrijk?
+
+* Zorg dat al je servers up to date zijn
+
+* Versleutel je communicatie (ensrypte)
+
+* Cotroleer alle variableen die van buiten je programma komen. 
+> * input van gebruikers 
+
+const xss = require('xcc')
+const html = xss('<script>alert('hack");</sript>') 
+
+naast de code verwijderen, kan je ook kijken of de data wel klopt. (sanitise your iputs)
+
+* geruik in formulieren  de juiste input type. 
+
+* gebruik een validator: validator.js 
+
+* Zet geen info voor devolopers live 
+> Geen commentaar live zetten
+> Geen linkjes naar verborgen pagina's 
+> zet je wachtwoorden niet op github 
+> Versies van Software/systemen niet online gooien. 
+
+*Verwerk en bewaar geen gegevens die je niet nodig hebt. 
+> Geen onnodige persoonsgegevens
+
+
+ 
+
