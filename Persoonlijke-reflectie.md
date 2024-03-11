@@ -1,3 +1,30 @@
+# Naam 
+## Mijn persoonlijke notities
+> hier informatie 
+
+## Vragen Feedbacksessie 
+>  hier informatie 
+
+## Logboek
+### Week 1
+>info
+
+### Week 2
+>info
+
+### Week 3
+>info
+
+### Week 4
+>info
+
+### Week 5
+>info
+
+
+
+
+
 # Mike
 ## Mijn persoonlijke notities
 
