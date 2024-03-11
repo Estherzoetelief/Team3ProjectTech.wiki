@@ -172,7 +172,7 @@ naast de code verwijderen, kan je ook kijken of de data wel klopt. (sanitise you
 
 > Versies van Software/systemen niet online gooien. 
 
-*Verwerk en bewaar geen gegevens die je niet nodig hebt. 
+* Verwerk en bewaar geen gegevens die je niet nodig hebt. 
 > Geen onnodige persoonsgegevens
 
 * Bewaar een hash inplaats van ee nwachtwoord. 
