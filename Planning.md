@@ -1,6 +1,8 @@
-Beschrijf op je wiki een aantal (ongeveer 5) [Job Stories](https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27) op om ideeën te genereren over de functionaliteit die nodig is op je matching site. Maak uit de gevonden job stories een keuze voor een functionaliteit die jij verder uit gaat werken.
-Werk de gekozen job story op je wiki verder uit door hier een [requirements list](https://cmdmethods.nl/cards/stepping-stones/requirements-list) voor op te stellen.
-Schets ten slotte één of meer lo-fi [wireframes](https://cmdmethods.nl/cards/stepping-stones/design-specification) om een idee te krijgen van het gebruikers interface.
+# Algemene verdeling van planning 
+
+![PHOTO-2024-03-08-14-20-49](https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/bf05499e-a9a1-4cfd-9fa8-e4464c8aba12)
+
+## To do list 
 
 
 - [] wiki bijwerken met idee
@@ -14,4 +16,7 @@ Schets ten slotte één of meer lo-fi [wireframes](https://cmdmethods.nl/cards/s
 - job stories uitwerken
 - requirement list 
 - back end shit hier zelf toevoegen 
+
+
+
 
