@@ -1,6 +1,6 @@
 # Project Tech
 
-### Brainstorm sessie 
+## Brainstorm sessie 
 
  > _Bedenk verschillende concepten voor een matching website_
 
@@ -8,7 +8,7 @@
 * Recept zoeken op basis van voorkeuren en ingrediënten
 * Passende film voor jou en je vrienden
 
-#### Uiteindelijk concept
+##Uiteindelijk concept
 
 Mike voorstel omschrijving:
  >_Concept Omschrijving: 'Hier onze app naam - ik gebruik nu even 'spark'. (snel idee - komt van connectie, vonk, samenwerken)'
