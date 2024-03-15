@@ -134,6 +134,20 @@ Deze week hebben we ook als groepje ook ons concept en de flow aangescherpt. Zo 
 
 ![Sign Up](https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/fbda3e31-47ac-45a5-a6f8-2421d2156009)
 ![Sign In](https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/61b22bf1-f32f-4e07-9a5e-cc3e3fe7a49e)
+Ik heb deze schermontwerpen omgezet naar HTML & CSS. 
+
+Op de registreren pagina kan een gebruiker gegevens invullen om een account aan te maken. Dit formulier heb ik gekoppeld aan de database. De gebruikers verschijnen in de database met de gegevens die ze hebben opgegeven. Dat gebeurt via deze code in javascript:
+
+`async function addUser(req, res){
+    result = await collection.insertOne({
+        name: req.body.name,
+        username: req.body.username,
+        email: req.body.email,
+        password: req.body.password
+    })`
+
+
+
 
 # Nicolas
 
