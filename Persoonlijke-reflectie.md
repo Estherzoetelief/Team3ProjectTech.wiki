@@ -49,7 +49,7 @@
 ### Week 5
 > Ik ben bezig geweest met code om afbeeldingen op te slaan in de webserver. Want dat is het meest voor de hand liggend/logisch. Eerst had ik code gemaakt om afbeeldingen te posten naar de database, maar dat is natuurlijk niet de bedoeling.
 
-// Deze gaan we niet gebruiken want we willen afbeeldingen op schijf opslaan, webserver.
+> // Deze gaan we niet gebruiken want we willen afbeeldingen op schijf opslaan, webserver.
 // // AFBEELDINGEN TOEVOEGEN AAN DE DATABASE
 // const photosCollection = db.collection('photos');
 
