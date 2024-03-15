@@ -47,16 +47,16 @@
 >Deze week heb ik de navigatie gemaakt, als component voor de hele website. Ik heb het responsive gebouwd zodat bij elk formaat de gebruiker een prettige gebruikerservaring heeft. Als team hebben we wireframes gemaakt en goed bedacht wat de stijl gaat worden en wie wat gaat aanpakken. Esther geholpen met toggle button en grid. Mijn doel is om notificaties te kunnen weergeven en een melding te laten tonen als er een melding binnenkomt._
 
 ### Week 5
-> Ik ben bezig geweest met code om afbeeldingen op te slaan in de webserver. Want dat is het meest voor de hand liggend/logisch. Eerst had ik code gemaakt om afbeeldingen te posten naar de database, maar dat is natuurlijk niet de bedoeling.
+Ik ben bezig geweest met code om afbeeldingen op te slaan in de webserver. Want dat is het meest voor de hand liggend/logisch. Eerst had ik code gemaakt om afbeeldingen te posten naar de database, maar dat is natuurlijk niet de bedoeling.
 
 > // Deze gaan we niet gebruiken want we willen afbeeldingen op schijf opslaan, webserver.
 AFBEELDINGEN TOEVOEGEN AAN DE DATABASE
 const photosCollection = db.collection('photos');
 
-app.post('/api/portfolio/photos', (req, res) => {
+> app.post('/api/portfolio/photos', (req, res) => {
     const { userId, photoData } = req.body;
 
-Opslaan van de foto in de database
+> Opslaan van de foto in de database
 photosCollection.insertOne({ userId, photoData }, (err, result) => {
  if (err) return res.status(500).send(err);
    res.status(201).send('Photo added to portfolio successfully');
@@ -65,7 +65,7 @@ photosCollection.insertOne({ userId, photoData }, (err, result) => {
 
 
 
-> // ik dacht voor de toekomst misschien de afbeeldingen kunnen verwijderen, dus ik het een stukje theorie geschreven zodat we de fs functie eventueel kunnen gebruiken, op een later stadium.
+ik dacht voor de toekomst misschien de afbeeldingen kunnen verwijderen, dus ik het een stukje theorie geschreven zodat we de fs functie eventueel kunnen gebruiken, op een later stadium.
 
 > fs kan gebruikt worden in combinatie met Multer om de configuratie voor het 
  opslaan van afbeeldingen op de server aan te passen. Het kan handig zijn 
@@ -75,7 +75,7 @@ photosCollection.insertOne({ userId, photoData }, (err, result) => {
  verwijderen van bestanden, dan kan fs daarbij van pas komen.
 
 
-> // Code voor opslaan fotos in webserver.
+>  Code voor opslaan fotos in webserver.
  const multer = require('multer')
  const storage = multer.diskStorage({
     destination: function (req, file, cb) {
@@ -87,11 +87,11 @@ photosCollection.insertOne({ userId, photoData }, (err, result) => {
 })
 const upload = multer({ storage: storage })
 
-/*
+
 app.use('/a',express.static('/b'));
 Above line would serve all files/folders inside of the 'b' directory
 And make them accessible through http://localhost:3000/a.
-*/
+
 app.use(express.static(__dirname + '/public'));
 app.use('/uploads', express.static('uploads'));
 
@@ -118,12 +118,11 @@ app.post('/profile-upload-multiple', upload.array('profile-files', 12), function
 })
    
 
-// app.listen(port,() => console.log(`Server running on port ${port}!`))
+ app.listen(port,() => console.log(`Server running on port ${port}!`))_
 
+Hier schrijf ik nu het deel van de images van esther haar portfolio pagina vervangen of toevoegen met de images die geupload zijn in mijn deel.
 
-// hier schrijf ik nu het deel van de images van esther haar portfolio pagina vervangen of toevoegen met de images die geupload zijn in mijn deel.
-
-const path = require('path');
+>const path = require('path');
 const fs = require('fs');
 
 app.use(express.static('public'));
