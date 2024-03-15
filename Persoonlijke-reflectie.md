@@ -50,37 +50,34 @@
 > Ik ben bezig geweest met code om afbeeldingen op te slaan in de webserver. Want dat is het meest voor de hand liggend/logisch. Eerst had ik code gemaakt om afbeeldingen te posten naar de database, maar dat is natuurlijk niet de bedoeling.
 
 > // Deze gaan we niet gebruiken want we willen afbeeldingen op schijf opslaan, webserver.
-// // AFBEELDINGEN TOEVOEGEN AAN DE DATABASE
-// const photosCollection = db.collection('photos');
+AFBEELDINGEN TOEVOEGEN AAN DE DATABASE
+const photosCollection = db.collection('photos');
 
-// app.post('/api/portfolio/photos', (req, res) => {
-//     const { userId, photoData } = req.body;
+app.post('/api/portfolio/photos', (req, res) => {
+    const { userId, photoData } = req.body;
 
-//     // Opslaan van de foto in de database
-//     photosCollection.insertOne({ userId, photoData }, (err, result) => {
-//         if (err) return res.status(500).send(err);
-//         res.status(201).send('Photo added to portfolio successfully');
-//     });
-// });
-
-
+Opslaan van de foto in de database
+photosCollection.insertOne({ userId, photoData }, (err, result) => {
+ if (err) return res.status(500).send(err);
+   res.status(201).send('Photo added to portfolio successfully');
+   });
+ });
 
 
-// ik dacht voor de toekomst misschien de afbeeldingen kunnen verwijderen, dus ik het een stukje theorie geschreven zodat we de fs functie eventueel kunnen gebruiken, op een later stadium.
 
-// fs kan gebruikt worden in combinatie met Multer om de configuratie voor het 
-// opslaan van afbeeldingen op de server aan te passen. Het kan handig zijn 
-// als je verdere functionaliteit nodig hebt voor het werken met bestanden 
-// op de server. Bijvoorbeeld, als we na het uploaden van een afbeelding 
-// met Multer verdere verwerking nodig hebben, zoals het verplaatsen of 
-// verwijderen van bestanden, dan kan fs daarbij van pas komen.
+> // ik dacht voor de toekomst misschien de afbeeldingen kunnen verwijderen, dus ik het een stukje theorie geschreven zodat we de fs functie eventueel kunnen gebruiken, op een later stadium.
+
+> fs kan gebruikt worden in combinatie met Multer om de configuratie voor het 
+ opslaan van afbeeldingen op de server aan te passen. Het kan handig zijn 
+ als je verdere functionaliteit nodig hebt voor het werken met bestanden 
+ op de server. Bijvoorbeeld, als we na het uploaden van een afbeelding 
+ met Multer verdere verwerking nodig hebben, zoals het verplaatsen of 
+ verwijderen van bestanden, dan kan fs daarbij van pas komen.
 
 
-// Code voor opslaan fotos in webserver.
-
-const multer = require('multer')
-
-const storage = multer.diskStorage({
+> // Code voor opslaan fotos in webserver.
+ const multer = require('multer')
+ const storage = multer.diskStorage({
     destination: function (req, file, cb) {
       cb(null, './uploads')
     },
