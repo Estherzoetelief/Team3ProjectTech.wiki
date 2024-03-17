@@ -236,7 +236,7 @@ Deze week hebben we ook als groepje ook ons concept en de flow aangescherpt. Zo 
 ![Sign In](https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/61b22bf1-f32f-4e07-9a5e-cc3e3fe7a49e)
 Ik heb deze schermontwerpen omgezet naar HTML & CSS. 
 
-Op de registreren pagina kan een gebruiker gegevens invullen om een account aan te maken. Dit formulier heb ik gekoppeld aan de database. De gebruikers verschijnen in de database met de gegevens die ze hebben opgegeven. Dat gebeurt via deze code in javascript:
+Op de registreren-pagina kan een gebruiker gegevens invullen om een account aan te maken. Dit formulier heb ik gekoppeld aan de database. De gebruikers verschijnen in de database met de gegevens die ze hebben opgegeven. Dat gebeurt via deze code in javascript:
 
 `async function addUser(req, res){
     result = await collection.insertOne({
@@ -246,8 +246,13 @@ Op de registreren pagina kan een gebruiker gegevens invullen om een account aan 
         password: req.body.password
     })`
 
+In de MongoDB-database ziet dat er zo uit:
 
+<img width="958" alt="Screenshot 2024-03-17 at 16 31 27" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/d79bd8b1-fde2-44f6-82c6-d13cfafee40f">
 
+Vervolgens was het natuurlijk een logische stap om ervoor te zorgen dat het inlog formulier daadwerkelijk kijkt of het mailadres en het wachtwoord overeenkomen. Dat heb ik gerealiseerd door verbinding te maken met de database, te zoeken naar het ingevulde mailadres en kijken of het ingevulde wachtwoord gelijk is aan het wachtwoord dat bij dit mailadres hoort. Dat gebeurt via deze code:
+
+<img width="939" alt="Screenshot 2024-03-17 at 16 36 15" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/c4d5e62a-92a0-4a0a-a89c-8b8aad8ebe26">
 
 # Nicolas
 
