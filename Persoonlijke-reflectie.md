@@ -254,6 +254,30 @@ Vervolgens was het natuurlijk een logische stap om ervoor te zorgen dat het inlo
 
 <img width="939" alt="Screenshot 2024-03-17 at 16 36 15" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/c4d5e62a-92a0-4a0a-a89c-8b8aad8ebe26">
 
+
+
+## Week 6
+
+De functionaliteit van de inlog en registreren formulier was compleet, dus ik ging op zoek naar een nieuwe component. Aangezien we een project-aanmaken en een project-showcase pagina hadden in ons concept leuk het me leuk om dit te realiseren zodat je projecten kunt aanmaken die daadwerkelijk in op de showcase pagina verschijnen. 
+
+1. Nieuw formulier aangemaakt voor het creëren van een project.
+2. Multer geïnstalleerd voor het uploaden van een foto.
+3. Een nieuwe collectie aangemaakt in de mongodb database. Vervolgens het formulier gekoppeld aan de database:
+<img width="647" alt="Screenshot 2024-03-21 at 23 14 37" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/e0cba52a-d3a4-4ae6-9fb1-85a112f21973">
+
+Via het formulier verschenen er nu objecten in de database, maar nu wilde ik deze ook op een andere html pagina tonen. 
+
+`async function showRequests(req,res) {
+  
+const requestList = await collection2.find({}).toArray()
+res.render('requests.ejs', {requests: requestList})
+}`
+
+Het was fijn dat Liza al de frontend voor de pagina had gedaan. Hierdoor hoefde ik geen aandacht te besteden aan het styling maar kon ik mij focussen op het dynamisch generen van projecten. Door de functie hierboven wordt de db omgezet naar een array. Vervolgens heb ik mbv een forEach formule en stukjes ejs dynamische code geschreven die wordt ingevuld met de gegevens uit de database:
+
+<img width="851" alt="Screenshot 2024-03-21 at 23 27 34" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/d8d943be-2944-42e2-b729-c2ad1ecb76a4">
+
+
 # Nicolas
 
 ## Week 3
