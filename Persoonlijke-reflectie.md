@@ -442,5 +442,12 @@ Daarna heb ik mijn wireframes gaan uitwerken.
 <img width="540" alt="Scherm­afbeelding 2024-03-08 om 13 04 43" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/0bb6ac57-9b4a-4cbb-a340-8626d6b96d04">
 
 
-### Week 5
-> https://www.youtube.com/watch?v=6-QoF1qY9Bw
+### Week 6
+> Deze week heb ik de jobs pagina gemaakt en ben ik begonnen met de match button. Ik heb geleerd van micheal hoe wanneer je position sticky, fixed en absolute gebruikt. Ook heb ik nog een paar tips gekregen van micheal: zoals bijvoorbeeld naast bij de css code ook bij de JS code goede benamingen kan opschrijven zodat je alles overzichtelijk houdt en makkelijk kan terugvinden. En hij heeft mij een tip gegeven om een extra animatie toe te voegen om het wat dynamischer over te laten komen. Ik heb in het begin van de week wel een fout gemaakt door samen met mike alle twee in de zelfde branch te gaan werken. Hierdoor was ik mijn werk kwijt geraakt. Gelukkig was ik die dag veel bezig met oefenen op code pen. Dit heeft ervoor gezorgd dat ik wat werk nog kon terug vinden en nog veel wist. 
+
+> https://www.youtube.com/watch?v=YKPkDFs5DGY&list=PLVGpQnv1Jm4yxKcPhC0p2pv0k-eulDxhy
+>https://codepen.io/Esther-Zoetelief/pen/qBwrqOB
+>https://www.w3schools.com/howto/howto_js_popup_form.asp
+>https://www.youtube.com/watch?v=ItyKJNyKQEU
+ >https://www.youtube.com/watch?v=6-QoF1qY9Bw
+https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_popup_form
