@@ -277,11 +277,33 @@ Het was fijn dat Liza al de frontend voor de pagina had gedaan. Hierdoor hoefde 
 
 <img width="851" alt="Screenshot 2024-03-21 at 23 27 34" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/d8d943be-2944-42e2-b729-c2ad1ecb76a4">
 
+# Nicholas 
+## Mijn persoonlijke notities
+> hier informatie 
 
-# Nicolas
+## Vragen Feedbacksessie 
+>  hier informatie 
 
-## Week 3
-Deze week heb ik een structurele basis neergezet voor de explore- en detailpagina. Verder ben ik gaan onderzoeken welke micro-interacties/animaties ik wil gaan implementeren. Voor de detailpagina wil ik een 3D tilt mouse effect gebruiken op de afbeelding en heb hier alvast een werkend prototype van gemaakt. Echter liep ik wel tegen een probleem aan: het lukte mij niet om deze afbeelding 'sticky' te maken, terwijl dit mij vrij makkelijk leek. Ook heb ik geëxperimenteerd met een mouse tracking effect op de explorepagina. Dit werkte enigszins wel alleen paste niet helemaal bij de gebruiksdoeleinden, dus ik heb dit achter wegen gelaten. De stappen hierna zijn verder onderzoeken welke micro-interacties/animaties ik nog ga implementeren, de pagina's stijlen en het koppelen aan de data API's.
+## Logboek
+### Week 1
+>info
+
+### Week 2
+>info
+
+### Week 3
+Deze week heb ik een structurele basis neergezet voor de discover- en detailpagina. Verder ben ik gaan onderzoeken welke micro-interacties/animaties ik wil gaan implementeren. Voor de detailpagina wil ik een 3D tilt mouse effect gebruiken op de afbeelding en heb hier alvast een werkend prototype van gemaakt. Echter liep ik wel tegen een probleem aan: het lukte mij niet om deze afbeelding 'sticky' te maken, terwijl dit mij vrij makkelijk leek. Ook heb ik geëxperimenteerd met een mouse tracking effect op de discoverpagina. Dit werkte enigszins wel alleen paste niet helemaal bij de gebruiksdoeleinden, dus ik heb dit achter wegen gelaten. De stappen hierna zijn verder onderzoeken welke micro-interacties/animaties ik nog ga implementeren, de pagina's stijlen en het koppelen aan de data API's.
+
+### Week 4
+Deze week heb ik onze applicatie gekoppeld aan de Unsplash API. Op de discoverpagina worden nu elke keer 30 willekeurige afbeeldingen dynamisch ingeladen. Verder heb ik de navbar gemaakt. Ik heb hierbij een mouse tracking effect gemaakt met 'sparkles'.
+
+### Week 5
+Deze week heb ik er voor gezorgd dat de geklikte afbeelding kan laten zien op de detailpagina.
+
+### Week 6
+Deze week ben ik vooral bezig geweest met het herschrijven en samenvoegen van mijn code. Mijn CSS was namelijk verdeeld over twee bestanden, dus deze heb ik samengevoegd. Ook gebruikte ik nog te veel div's, terwijl dit sections moesten zijn. Verder was mijn Javascript in ES5 geschreven, dus dit heb ik omgezet naar ES6.
+
+Daarnaast ben ik bezig geweet met de like-functie. Wanneer je nu over een afbeelding hovert van de discoverpagina, verschijnt er in die afbeelding rechtsboven een like-button. Wanneer je hier op klikt, laat de like-icon in de navbar een kleine animatie zien. Ik wil hier nog aan toevoegen dat wanneer je op like-button klikt dat deze veranderd, zodat je kan zien dat deze afbeelding is geliket.
 
 # Lisa
 
