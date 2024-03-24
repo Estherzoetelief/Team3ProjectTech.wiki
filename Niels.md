@@ -3,6 +3,16 @@
 > (1) Kiest en verantwoordt passende technische oplossingen bij het ontwerp probleem
 
 
+### Notities lesaanbod 
+
+
+
+
+
+
+<img width="983" alt="Screenshot 2024-03-24 at 21 11 59" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/9653e859-f2d9-4d89-8810-774d1127a3fa">
+
+
 
 
 
@@ -37,6 +47,10 @@ _Wanneer ik_ opzoek ben naar een goeie communicatie middel voor ontwerpen, _wil 
 _Wanneer ik_ mijn ervaring wil vergroten, _wil ik_ SPARK gebruiken om de vonk van inspiratie en motivatie om te zetten in daadwerkelijk werk en echt daadwerkelijk opdrachten te kunnen vinden die echt bij mij passen.
 
 
+
+
+
+<img width="983" alt="Screenshot 2024-03-24 at 21 11 59" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/9653e859-f2d9-4d89-8810-774d1127a3fa">
 
 
 
@@ -164,6 +178,10 @@ Het was fijn dat Liza al de frontend voor de pagina had gedaan. Hierdoor hoefde 
 
 #### Week 7
 
+<img width="983" alt="Screenshot 2024-03-24 at 21 11 59" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/9653e859-f2d9-4d89-8810-774d1127a3fa">
+
+
+
 
 
 
@@ -173,7 +191,7 @@ Het was fijn dat Liza al de frontend voor de pagina had gedaan. Hierdoor hoefde 
 > (1) Evalueert of het prototype beantwoordt aan randvoorwaarden
 > (2) Is bekend met evaluatiemethoden en -technieken en zet deze in overleg in om een ontwerp te verfijnen en valideren.
 
-
+<img width="983" alt="Screenshot 2024-03-24 at 21 11 59" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/9653e859-f2d9-4d89-8810-774d1127a3fa">
 
 
 
