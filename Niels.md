@@ -1,1 +1,168 @@
-Persoonlijke reflectie
+
+## A. Oriënteren en begrijpen
+> (1) Kiest en verantwoordt passende technische oplossingen bij het ontwerp probleem
+
+
+
+
+
+
+
+
+## B. Verbeelden en conceptualiseren
+> (1) Vertaalt het belang van eindgebruikers naar ideeën en concepten 
+
+
+
+
+
+
+
+
+
+
+## C. Prototypen en uitwerken
+> (1) Maakt passende prototypes als onderdeel van het iteratief ontwerpproces
+> (2) Combineert onderbouwd principes, conventies en best-practices op het gebied van vormgeving, interactie en techniek om een ontwerp
+uit te werken
+
+### Schermschetsen
+### Stijlblad
+### Progressie per week 
+
+#### Week 3
+
+Deze week stond in het thema van formulieren. Tijdens les 3.1 leerde we de basis en hoe we met simpele HTML & CSS al een gebruiksvriendelijke formulieren kunnen opzetten. Bij de lesopdracht analyseerde we een uitgebreid code-voorbeeld en kregen we uiteindelijk de opdracht om het formulier te koppelen aan de Data API van ons groepje. Als huiswerkopdracht voor de volgende les moesten we een formulier coderen voor het aanmaken van een account.
+# 
+       <form action="/account-aanmaken" method="POST">
+        <h2>Registreren</h2>
+        <p>Vul je gegevens in</p>
+
+        <label for="naam">Gebruikersnaam</label>
+        <input id='naam' type="text" name="naam">
+
+        <label for="wachtwoord">* Wachtwoord</label>
+        <label for="wachtwoord">Min. 6 letters + 1 cijfer/symbool</label>
+        <input type="password" name="wachtwoord" id="wachtwoord" pattern="^(?=.*\d)(?=.*[!@$-_])[A-Za-z\d!@$-_]{6,12}$" title="Minimaal 6-12 tekens, 1 cijfer en 1 symbool vereist" required>
+       
+        <label for="geboortedatum">Geboortedatum</label>
+        <input type="date" name="geboortedatum" id="geboortedatum">
+
+        <input type="submit" value="Account aanmaken">
+       </form>
+
+<img width="1512" alt="Screenshot 2024-03-01 at 10 04 29" src="https://github.com/nielsbakker04/project-tech/assets/144062046/898d659e-97a8-41a5-a60e-cadc5d03ae64">
+
+Wat heb ik geleerd?
+* Label toevoegen voor goede semantische code
+* Geëxperimenteerd met verschillende input types
+* Verdiept in patterns & regular expressions
+
+Vervolgens heb ik het formulier uitgebreid met een bevestiging van het registreren. In deze bevestiging waren de ingevulde gegevens verwerkt door middel van de volgende code:
+
+`//	res.send(Bedankt voor het registreren onder de naam: ${req.body.naam}, wachtwoord: ${req.body.wachtwoord} en geboortedatum: ${req.body.geboortedatum})`
+
+Later heb ik hiervoor een aparte ejs view-pagina voor aangemaakt. Met <%=> annotatie heb ik dynamische code toegevoegd waardoor de ingevulde gegevens in de html worden verwerkt. Hieronder zie je de code en resultaat.
+
+<img width="1148" alt="Screenshot 2024-03-01 at 10 03 26" src="https://github.com/nielsbakker04/project-tech/assets/144062046/22537b78-1780-48e0-b75f-7ae3fd2064d3">
+
+<img width="1512" alt="Screenshot 2024-03-01 at 10 04 52" src="https://github.com/nielsbakker04/project-tech/assets/144062046/26162bb5-6165-4ff6-be79-30845576b0d6">
+
+<img width="660" alt="Screenshot 2024-03-10 at 13 09 11" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/8df787e9-148d-4412-b4d2-ea4d1475e2ad">
+
+#### Week 4
+
+Les 4.1 begon met een kleine opfrissing over de theorie van voorgaande lessen maar daarna volgde een uitgebreide uitleg over MongoDB databases. Er is besproken waar ze voor gebruikt kunnen worden, hoe je ze aanmaakt & koppelt aan je code en wat je er vervolgens mee kunt doen. Bijpassende termen die ik heb geleerd zijn find, findOne, insertOne, update of delete. 
+
+Vervolgens had ik samen met Mike, de andere back-ender van onze groep, een database aangemaakt via MongoDB. Onze gegevens hebben we in een .env geschreven en natuurlijk! vermeld in de .gitignore (was eerste keer fout gegaan :)). Om connectie te maken met deze database gebruikte we de code snippet die al voor ons op GitHub stond. Zie hieronder.
+
+<img width="1068" alt="Screenshot 2024-03-10 at 13 25 51" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/ddb59502-c490-48fb-8a86-882b51d27723">
+
+Deze week hebben we ook als groepje ook ons concept en de flow aangescherpt. Zo waren we in staat om de verschillende componenten van de website te identificeren en te verdelen per persoon. Uit het overleg is gekomen dat ik het Sign-in / sign-up component ga verzorgen. Dit is een typisch back-end onderdeel, waarbij ik informatie naar de database kan sturen en ophalen. Ik was gelijk begonnen met het ontwerpen van de twee schermen in onze huisstijl. 
+
+![Sign Up](https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/fbda3e31-47ac-45a5-a6f8-2421d2156009)
+![Sign In](https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/61b22bf1-f32f-4e07-9a5e-cc3e3fe7a49e)
+Ik heb deze schermontwerpen omgezet naar HTML & CSS. 
+
+Op de registreren-pagina kan een gebruiker gegevens invullen om een account aan te maken. Dit formulier heb ik gekoppeld aan de database. De gebruikers verschijnen in de database met de gegevens die ze hebben opgegeven. Dat gebeurt via deze code in javascript:
+
+`async function addUser(req, res){
+    result = await collection.insertOne({
+        name: req.body.name,
+        username: req.body.username,
+        email: req.body.email,
+        password: req.body.password
+    })`
+
+In de MongoDB-database ziet dat er zo uit:
+
+<img width="958" alt="Screenshot 2024-03-17 at 16 31 27" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/d79bd8b1-fde2-44f6-82c6-d13cfafee40f">
+
+Vervolgens was het natuurlijk een logische stap om ervoor te zorgen dat het inlog formulier daadwerkelijk kijkt of het mailadres en het wachtwoord overeenkomen. Dat heb ik gerealiseerd door verbinding te maken met de database, te zoeken naar het ingevulde mailadres en kijken of het ingevulde wachtwoord gelijk is aan het wachtwoord dat bij dit mailadres hoort. Dat gebeurt via deze code:
+
+<img width="939" alt="Screenshot 2024-03-17 at 16 36 15" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/c4d5e62a-92a0-4a0a-a89c-8b8aad8ebe26">
+
+#### Week 5
+
+
+
+
+
+#### Week 6
+
+De functionaliteit van de inlog en registreren formulier was compleet, dus ik ging op zoek naar een nieuwe component. Aangezien we een project-aanmaken en een project-showcase pagina hadden in ons concept leuk het me leuk om dit te realiseren zodat je projecten kunt aanmaken die daadwerkelijk in op de showcase pagina verschijnen. 
+
+1. Nieuw formulier aangemaakt voor het creëren van een project.
+2. Multer geïnstalleerd voor het uploaden van een foto.
+3. Een nieuwe collectie aangemaakt in de mongodb database. Vervolgens het formulier gekoppeld aan de database:
+<img width="647" alt="Screenshot 2024-03-21 at 23 14 37" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/e0cba52a-d3a4-4ae6-9fb1-85a112f21973">
+
+Via het formulier verschenen er nu objecten in de database, maar nu wilde ik deze ook op een andere html pagina tonen. 
+
+`async function showRequests(req,res) {
+  
+const requestList = await collection2.find({}).toArray()
+res.render('requests.ejs', {requests: requestList})
+}`
+
+Het was fijn dat Liza al de frontend voor de pagina had gedaan. Hierdoor hoefde ik geen aandacht te besteden aan het styling maar kon ik mij focussen op het dynamisch generen van projecten. Door de functie hierboven wordt de db omgezet naar een array. Vervolgens heb ik mbv een forEach formule en stukjes ejs dynamische code geschreven die wordt ingevuld met de gegevens uit de database:
+
+<img width="851" alt="Screenshot 2024-03-21 at 23 27 34" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/d8d943be-2944-42e2-b729-c2ad1ecb76a4">
+
+
+
+
+
+
+
+
+## D. Evalueren
+> (1) Evalueert of het prototype beantwoordt aan randvoorwaarden
+> (2) Is bekend met evaluatiemethoden en -technieken en zet deze in overleg in om een ontwerp te verfijnen en valideren.
+
+
+
+
+
+
+
+
+
+
+## E. Samen ontwerpen
+> (1) Geeft en herkent constructieve feedback, verwerkt feedback en vraagt hulp waar nodig 
+> (2) Werkt in teamverband, is bekend met verschillende rollen en disciplines en kan dat proces omzetten naar het vertalen van het eindproduct naar de doelgroep
+
+### Resultaat feedback-sessies
+
+* leg niet te veel nadruk op semantische code (wel mee beginnen daarna zijn classes prima)
+* begin met een goede mappenstructuur en begin vanuit daar te branchen
+* 
+
+### Hulpvragen
+
+* [....]
+
+
+
+
