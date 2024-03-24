@@ -8,12 +8,33 @@
 
 
 
-
 ## B. Verbeelden en conceptualiseren
 > (1) Vertaalt het belang van eindgebruikers naar ideeën en concepten 
 
+### Brainstorm sessie
+
+* Vakantie land / maatje vinden
+* Recept zoeken op basis van voorkeuren en ingrediënten
+* Passende film voor jou en je vrienden
 
 
+### Uiteindelijk concept
+
+[...concept uitleggen SPARK.....]
+
+### Job stories 
+
+Wanneer ik_ een ontwerper ben, _wil ik_ mijn talent tonen en mijn portfolio uitbreiden, zodat ik nieuwe mogelijkheden kan ontdekken om te groeien en samen te werken met andere ontwerpers en creators op SPARK.
+
+_Wanneer ik_ een ontwerper ben die op zoek is naar projecten, _wil ik_ SPARK gebruiken om andere professionals te ontdekken en samen te werken aan projecten, op basis van mijn ervaringsniveau.
+
+_Wanneer ik_ een ontwerper met een uitgebreid portfolio heb,_ wil ik_ mijn werk gemakkelijk kunnen beheren en delen met potentiële samenwerkingspartners en klanten, zodat ik mijn stijl en expertise kan laten opvallen en de kans op een opdracht kan vergroten.
+
+_Wanneer ik_ inspiratie zoek, _wil ik_ de "For you" pagina op SPARK gebruiken om portfolio van andere ontwerpers te bekijken, nieuwe ideeën op te doen en mogelijk een project te ontdekken die bij mijn vaardigheden en interesses passen.
+
+_Wanneer ik_ opzoek ben naar een goeie communicatie middel voor ontwerpen, _wil ik_ SPARK gebruiken om gemakkelijk in contact te komen met andere ontwerpers voor het delen van feedback, het bespreken van samenwerkingen en het opbouwen van een netwerk over de hele wereld.
+
+_Wanneer ik_ mijn ervaring wil vergroten, _wil ik_ SPARK gebruiken om de vonk van inspiratie en motivatie om te zetten in daadwerkelijk werk en echt daadwerkelijk opdrachten te kunnen vinden die echt bij mij passen.
 
 
 
@@ -27,7 +48,19 @@
 uit te werken
 
 ### Schermschetsen
+
+Voordat we in de code zijn gedoken, hebben we als team in Figma schermschetsen gemaakt waarin we de structuur, layout en functionaliteit van de website hebben vastgesteld. Gedurende het project hebben we Figma ook gebruikt om te gemakkelijk experimenteren met nieuwe pagina's, vormgeving of content. Hieronder zie je voorbeelden van schermontwerpen. Voor een volledige weergave, gebruik de volgende link:
+[...link naar figma file toevoegen...]
+
+
+<img width="400" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/0227b92b-54bf-4412-99ae-5a37f6d6be83">
+<img width="400" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/9e8a1818-4d6c-43ea-a27f-baf2ec6927c3">
+<img width="400" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/e75f252c-8b1c-418c-b506-39c010ea97a5">
+
+
 ### Stijlblad
+
+
 ### Progressie per week 
 
 #### Week 3
@@ -129,7 +162,7 @@ Het was fijn dat Liza al de frontend voor de pagina had gedaan. Hierdoor hoefde 
 
 <img width="851" alt="Screenshot 2024-03-21 at 23 27 34" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/d8d943be-2944-42e2-b729-c2ad1ecb76a4">
 
-
+#### Week 7
 
 
 
