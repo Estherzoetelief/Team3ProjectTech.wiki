@@ -53,9 +53,9 @@ Voordat we in de code zijn gedoken, hebben we als team in Figma schermschetsen g
 [...link naar figma file toevoegen...]
 
 
-<img width="400" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/0227b92b-54bf-4412-99ae-5a37f6d6be83">
-<img width="400" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/9e8a1818-4d6c-43ea-a27f-baf2ec6927c3">
-<img width="400" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/e75f252c-8b1c-418c-b506-39c010ea97a5">
+<img width="380" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/0227b92b-54bf-4412-99ae-5a37f6d6be83">
+<img width="380" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/9e8a1818-4d6c-43ea-a27f-baf2ec6927c3">
+<img width="380" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/e75f252c-8b1c-418c-b506-39c010ea97a5">
 
 
 ### Stijlblad
