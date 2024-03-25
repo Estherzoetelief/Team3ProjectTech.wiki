@@ -8,6 +8,29 @@
 
 
 
+#### Performance 
+
+* Laadt snel
+* Komt hoger in Google search ranking 
+* Bespaart energie en daardoor CO2 uitstoot
+
+Optimaliseer afbeeldingen door ze met de goede afmetingen op te slaan. 
+Minify frontend code zoals CSS / Javscript om de bestandsgrootte te verkleinen. 
+Lazy loading: resources pas inladen wanneer ze nodig zijn. 
+
+##### Build tooling
+
+* Je code linten
+* Je plaatjes optimaliseren
+* Je JS en CSS minify-en
+* Al je losse styling info samenvoegen tot één CSS
+
+#### Sessions
+
+Tijdens de les was de uitleg over session vrij summier, waarbij het niet ver verder ging dan het installeren en koppelen van de express-session module. 
+
+
+
 
 
 <img width="983" alt="Screenshot 2024-03-24 at 21 11 59" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/9653e859-f2d9-4d89-8810-774d1127a3fa">
