@@ -7,7 +7,6 @@
 
 
 
-
 #### Performance 
 
 * Laadt snel
@@ -24,6 +23,8 @@ Lazy loading: resources pas inladen wanneer ze nodig zijn.
 * Je plaatjes optimaliseren
 * Je JS en CSS minify-en
 * Al je losse styling info samenvoegen tot één CSS
+
+***
 
 #### Sessions
 
@@ -50,10 +51,13 @@ Tijdens de les was de uitleg over session vrij summier, waarbij het niet ver ver
 * Recept zoeken op basis van voorkeuren en ingrediënten
 * Passende film voor jou en je vrienden
 
+***
 
 ### Uiteindelijk concept
 
 [...concept uitleggen SPARK.....]
+
+***
 
 ### Job stories 
 
@@ -94,9 +98,11 @@ Voordat we in de code zijn gedoken, hebben we als team in Figma schermschetsen g
 <img width="250" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/9e8a1818-4d6c-43ea-a27f-baf2ec6927c3">
 <img width="250" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/e75f252c-8b1c-418c-b506-39c010ea97a5">
 
+*** 
 
 ### Stijlblad
 
+***
 
 ### Progressie per week 
 
@@ -232,6 +238,8 @@ Het was fijn dat Liza al de frontend voor de pagina had gedaan. Hierdoor hoefde 
 * leg niet te veel nadruk op semantische code (wel mee beginnen daarna zijn classes prima)
 * begin met een goede mappenstructuur en begin vanuit daar te branchen
 * 
+
+***
 
 ### Hulpvragen
 
