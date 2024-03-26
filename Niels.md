@@ -28,9 +28,10 @@ Lazy loading: resources pas inladen wanneer ze nodig zijn.
 
 #### Sessions
 
-Tijdens de les was de uitleg over session vrij summier, waarbij het niet ver verder ging dan het installeren en koppelen van de express-session module. 
+Tijdens de les was de uitleg over session vrij summier, waarbij het niet ver verder ging dan het installeren en koppelen van de express-session module. Daarom heb mezelf verder verdiept in dit onderwerp, bijvoorbeeld door middel van deze bronnen: 
 
-https://www.youtube.com/watch?v=oExWh86IgHA
+1.  https://www.youtube.com/watch?v=oExWh86IgHA
+2.  https://www.npmjs.com/package/express-session
 
 
 
@@ -95,9 +96,9 @@ Voordat we in de code zijn gedoken, hebben we als team in Figma schermschetsen g
 [...link naar figma file toevoegen...]
 
 
-<img width="250" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/0227b92b-54bf-4412-99ae-5a37f6d6be83">
-<img width="250" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/9e8a1818-4d6c-43ea-a27f-baf2ec6927c3">
-<img width="250" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/e75f252c-8b1c-418c-b506-39c010ea97a5">
+<img width="350" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/0227b92b-54bf-4412-99ae-5a37f6d6be83">
+<img width="350" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/9e8a1818-4d6c-43ea-a27f-baf2ec6927c3">
+<img width="350" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/e75f252c-8b1c-418c-b506-39c010ea97a5">
 
 *** 
 
