@@ -30,6 +30,7 @@ Lazy loading: resources pas inladen wanneer ze nodig zijn.
 
 Tijdens de les was de uitleg over session vrij summier, waarbij het niet ver verder ging dan het installeren en koppelen van de express-session module. 
 
+https://www.youtube.com/watch?v=oExWh86IgHA
 
 
 
@@ -206,6 +207,17 @@ Het was fijn dat Liza al de frontend voor de pagina had gedaan. Hierdoor hoefde 
 <img width="851" alt="Screenshot 2024-03-21 at 23 27 34" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/d8d943be-2944-42e2-b729-c2ad1ecb76a4">
 
 #### Week 7
+
+Deze week ben ik begonnen met het gebruik van express session. Hoe ik hier onderzoek naar heb gedaan vind je bij competentie A. Bij het aanmaken en inloggen van een account wordt nu een session.user aangemaakt, waar later data uit kan worden gehaald. 
+
+<img width="798" alt="Screenshot 2024-03-25 at 12 51 56" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/424d0722-9fc5-4ad8-9860-d364de17eefe">
+
+Onderaan zie je hoe een volgende pagina wordt gerenderd en de gegevens uit de session worden meegegeven. Deze data wordt op de nieuwe pagina weer opgehaald in de nav-bar. Op deze manier toont er een juiste profiel-foto en username van de gebruiker. 
+
+<img width="908" alt="Screenshot 2024-03-25 at 12 54 14" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/bcd62fd0-26de-4938-b610-cf397187f579">
+
+
+
 
 <img width="983" alt="Screenshot 2024-03-24 at 21 11 59" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/9653e859-f2d9-4d89-8810-774d1127a3fa">
 
