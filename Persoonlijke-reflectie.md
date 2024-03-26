@@ -320,3 +320,21 @@ Daarna heb ik mijn wireframes gaan uitwerken.
 >https://www.youtube.com/watch?v=ItyKJNyKQEU
  >https://www.youtube.com/watch?v=6-QoF1qY9Bw
 https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_popup_form
+
+functie uitleg voor de animation slide
+
+Eerst heb ik gekozen voor een transform translate X methode.
+Dvm width: 200vw en display flex zette ik de twee secties naast elkaar. 
+Met een knop zorgde ik ervoor dat de JS code mbv transform translate x de secties heen en weer schoof. Ik had dit gedaan omdat je hierdoor een mooi bewegings effect kan creeëren. 
+
+Omdat ik er later achter kwam dat de transform translate x invloed had op de rest van de code omdat het dus later wordt ingeschakeld en daardoor dus geen rekening meer houdt met de z-index. Moest ik gaan veranderen. Ik kon kiezen tussen de methode: left/right, dat werkt het zelfde als voorheen alleen dan dus left en right gebruiken. Of de scroll left. Ik heb voor het laatste gekozen omdat dit ervoor zorgt dat je naast de knop ook kan scrollen met je vinger. Dit zorgt voor een grotere toegankelijkheid. Omdat het goed responsive moet blijven. De "scroll.left" functie werkte snel en gemakkelijk. Om te zorgen dat hij ook weer terug ging scrollen heb ik in JS eerst verteld wat de standaard posisite is van de section. Daarna heb ik zodra je weer terug wou gezegd dat het weer terug moet naar die positie: 
+divContainer.scrollLeft = origineleScrollPositie; // Terug naar de oorspronkelijke positie scrollen. 
+
+Uiteindelijk werkt hierdoor dus weer de z-index endus de blur, de scroll en de knoppen. 
+
+functie uitleg voor de matchknop 
+
+const height = 100;
+'${}' zorgt ervoor dat je functies makkelijk kan aanroepen, dit is de es6 methode. Dit  is makkelijker omdat je na de {} waar de functie instaat alles erachter kan typen wat dan gelijk wordt gezien js code. 
+const style = `height: ${height}px;`;
+console.log(style); // Output: height: 100px;
