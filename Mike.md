@@ -121,3 +121,7 @@ app.listen(port, () => {
 
 ### Week 6
 >Bovenstaande code is wat aangepast. Week 6 stond namelijk in zijn tegen van bugfix-en. Eind week 5 was ik mijn functionaliteit aan het mergen met esther's styling, maar dit ging minder soepel dan gehoopt. Er ontstonden zee-en van errors en na twee dagen van troubleshooting, ben ik maar opnieuw begonnen. Dit maal ben ik met de code van esther begonnen als basis en in deze omgeving meteen mijn functie coderen.
+
+Ik de eerste 2 dagen van week 6 koppijn gehad door foutjes in de database connectie.. dan was het weer de URI die niet zou kloppen, dan was het weer een error waarvan de internal DNS niet goed was, en ga zo maar door.
+
+Woensdag avond heb ik orde gecreeerd door de code regel voor regel na te lezen en onnodige regels te deleten. Dit zorgde voor een overzichtelijkere file. Vervolgens ben ik versies gaan schrijven. Kleine stapjes maken om errors te voorkomen. Met comments heb ik aangegeven welke code wat doet, en welke code voor welke versie staat..
