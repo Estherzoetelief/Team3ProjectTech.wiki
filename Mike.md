@@ -127,3 +127,9 @@ Ik de eerste 2 dagen van week 6 koppijn gehad door foutjes in de database connec
 Woensdag (dag 3) avond heb ik orde gecreeerd door de code regel voor regel na te lezen en onnodige regels te deleten. Dit zorgde voor een overzichtelijkere file. Vervolgens ben ik versies gaan schrijven. Kleine stapjes maken om errors te voorkomen. Met comments heb ik aangegeven welke code wat doet, en welke code voor welke versie staat..
 
 Toen liep ik Donderdag (dag 4) tegen het probleem aan. Dat mijn multer functionaliteit de foto's op een specifieke locatie kunnen opslaan. Ik wil eig graag de uploads folter in de static hebben en dan in de img map.. maar dan moet ik de locatie van ('./uploads) naar ('static/uploads') veranderen, maar dat wil ik niet.. omdat dan static in de path wordt meegegeven in de database... en dat is nu juist de plek waar ik de paths weer ophaal in mijn code om dynamisch afbeeldingen op te halen en te verwerken op de portfolio pagina. Het komt er op neer dat de afbeeldingen de path wel goed ontvangen maar de afbeelding niet laden op de pagina in de browser..
+<img width="413" alt="Back-enders project tech B3 image (3)" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/bb0b42ae-67c9-4a11-909a-96edd280bb29">
+<img width="767" alt="Back-enders project tech B3 image (2)" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/c2def46a-3b30-49b1-af07-b035d8a8f774">
+<img width="709" alt="Back-enders project tech B3" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/db9d3242-2810-444f-91f8-853eef543d7c">
+<img width="867" alt="Back-enders project tech B3 image (1)" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/d9822e52-a634-4ebe-8f88-28e6aae005e3">
+<img width="411" alt="Back-enders project tech B3 image" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/d211f0c3-0b44-49ea-afdd-e1a2843791e7">
+
