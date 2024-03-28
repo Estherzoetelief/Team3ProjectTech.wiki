@@ -5,6 +5,11 @@
 
 ### Notities lesaanbod 
 
+#### Multer
+
+Een belangrijke functionaliteit bij het aanmaken van een project op onze website is het toevoegen van afbeeldingen. Tijdens de les hebben we kennis gemaakt met Multer, een middleware waarmee we afbeeldingen vanuit een form kunnen uploaden. Echter was Ivo een beetje sceptisch over het gebruik van Multer, aangezien het niet helemaal secure zou zijn. Hier heb ik wat research naar gedaan en heb ook andere opties verkent. Hieronder zie je een foto die ik tegenkwam en o.a op basis hiervan blijkt dat Multer toch de beste optie blijkt.
+
+<img width="420" alt="Screenshot 2024-03-26 at 20 26 33" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/72422757-e165-471a-b152-7dd8796270f8">
 
 
 #### Performance 
@@ -96,7 +101,7 @@ Voordat we in de code zijn gedoken, hebben we als team in Figma schermschetsen g
 [...link naar figma file toevoegen...]
 
 
-<img width="350" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/0227b92b-54bf-4412-99ae-5a37f6d6be83">
+<img width="250" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/0227b92b-54bf-4412-99ae-5a37f6d6be83">
 <img width="350" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/9e8a1818-4d6c-43ea-a27f-baf2ec6927c3">
 <img width="350" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/e75f252c-8b1c-418c-b506-39c010ea97a5">
 
@@ -158,8 +163,10 @@ Vervolgens had ik samen met Mike, de andere back-ender van onze groep, een datab
 
 Deze week hebben we ook als groepje ook ons concept en de flow aangescherpt. Zo waren we in staat om de verschillende componenten van de website te identificeren en te verdelen per persoon. Uit het overleg is gekomen dat ik het Sign-in / sign-up component ga verzorgen. Dit is een typisch back-end onderdeel, waarbij ik informatie naar de database kan sturen en ophalen. Ik was gelijk begonnen met het ontwerpen van de twee schermen in onze huisstijl. 
 
-![Sign Up](https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/fbda3e31-47ac-45a5-a6f8-2421d2156009)
-![Sign In](https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/61b22bf1-f32f-4e07-9a5e-cc3e3fe7a49e)
+<img width="568" alt="Screenshot 2024-03-10 at 13 25 51" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/fbda3e31-47ac-45a5-a6f8-2421d2156009">
+<img width="568" alt="Screenshot 2024-03-10 at 13 25 51" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/61b22bf1-f32f-4e07-9a5e-cc3e3fe7a49e">
+
+
 Ik heb deze schermontwerpen omgezet naar HTML & CSS. 
 
 Op de registreren-pagina kan een gebruiker gegevens invullen om een account aan te maken. Dit formulier heb ik gekoppeld aan de database. De gebruikers verschijnen in de database met de gegevens die ze hebben opgegeven. Dat gebeurt via deze code in javascript:
@@ -216,6 +223,10 @@ Deze week ben ik begonnen met het gebruik van express session. Hoe ik hier onder
 Onderaan zie je hoe een volgende pagina wordt gerenderd en de gegevens uit de session worden meegegeven. Deze data wordt op de nieuwe pagina weer opgehaald in de nav-bar. Op deze manier toont er een juiste profiel-foto en username van de gebruiker. 
 
 <img width="908" alt="Screenshot 2024-03-25 at 12 54 14" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/bcd62fd0-26de-4938-b610-cf397187f579">
+<br>
+Standaard staat er nu dus log in in de nav bar, maar zodra je inlogt verschijnt de profielfoto en username.
+<br>
+<img width="1512" alt="Screenshot 2024-03-28 at 11 34 08" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/698a0339-67ec-4f2a-9d27-ee0f18f29455">
 
 
 
@@ -230,8 +241,16 @@ Onderaan zie je hoe een volgende pagina wordt gerenderd en de gegevens uit de se
 
 
 ## D. Evalueren
-> (1) Evalueert of het prototype beantwoordt aan randvoorwaarden
+> (1) Evalueert of het prototype beantwoordt aan randvoorwaarden <br>
 > (2) Is bekend met evaluatiemethoden en -technieken en zet deze in overleg in om een ontwerp te verfijnen en valideren.
+
+
+
+###
+
+
+
+
 
 <img width="983" alt="Screenshot 2024-03-24 at 21 11 59" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/9653e859-f2d9-4d89-8810-774d1127a3fa">
 
@@ -243,7 +262,7 @@ Onderaan zie je hoe een volgende pagina wordt gerenderd en de gegevens uit de se
 
 
 ## E. Samen ontwerpen
-> (1) Geeft en herkent constructieve feedback, verwerkt feedback en vraagt hulp waar nodig 
+> (1) Geeft en herkent constructieve feedback, verwerkt feedback en vraagt hulp waar nodig <br>
 > (2) Werkt in teamverband, is bekend met verschillende rollen en disciplines en kan dat proces omzetten naar het vertalen van het eindproduct naar de doelgroep
 
 ### Resultaat feedback-sessies
