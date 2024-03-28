@@ -1,1 +1,119 @@
--
+# Mike
+## Mijn persoonlijke notities
+
+## Vragen Feedbacksessie 
+1 Maart
+ >_Hoe ver zouden we nu eigenlijk al moeten zijn?_
+ >_Account aanmaken maar wat zou in ons concept nog meer backend zijn waar we aan kunnen werken?_
+
+## Logboek
+### Week 1
+>Ik heb oefeningen gedaan met JS. Om het wat op te frissen. Ging eigenlijk vrij goed, het was weer even wennen, alles is gedaan en ben benieuwd wat we gaan kunnen maken._
+
+### Week 2
+>Ik heb kennis gemaakt met http request, response, nodeJS, NPM en de Data Api. Bij lange na niet alles onder de knie, wel vind ik het erg interessant en wil ik het graag leren, maar het is best overweldigend. Ik doe mijn best alles te volgen maar gaat vrij snel._
+
+### Week 3
+>Hier ben ik een formulier gaan maken. Heb even gekozen voor een simpel css styling. De gebruiker weet of hij/zij aan de eisen voldoet van het formulier zodra de achtergrond wat lichter wordt en een groene omlijning krijgt._
+
+### Week 4
+>Deze week heb ik de navigatie gemaakt, als component voor de hele website. Ik heb het responsive gebouwd zodat bij elk formaat de gebruiker een prettige gebruikerservaring heeft. Als team hebben we wireframes gemaakt en goed bedacht wat de stijl gaat worden en wie wat gaat aanpakken. Esther geholpen met toggle button en grid. Mijn doel is om notificaties te kunnen weergeven en een melding te laten tonen als er een melding binnenkomt._
+
+### Week 5
+Ik ben bezig geweest met code om afbeeldingen op te slaan in de webserver. Want dat is het meest voor de hand liggend/logisch. Eerst had ik code gemaakt om afbeeldingen te posten naar de database, maar dat is natuurlijk niet de bedoeling.
+
+> // Deze gaan we niet gebruiken want we willen afbeeldingen op schijf opslaan, webserver.
+AFBEELDINGEN TOEVOEGEN AAN DE DATABASE
+const photosCollection = db.collection('photos');
+
+> app.post('/api/portfolio/photos', (req, res) => {
+    const { userId, photoData } = req.body;
+
+> Opslaan van de foto in de database
+photosCollection.insertOne({ userId, photoData }, (err, result) => {
+ if (err) return res.status(500).send(err);
+   res.status(201).send('Photo added to portfolio successfully');
+   });
+ });
+
+
+
+ik dacht voor de toekomst misschien de afbeeldingen kunnen verwijderen, dus ik het een stukje theorie geschreven zodat we de fs functie eventueel kunnen gebruiken, op een later stadium.
+
+> fs kan gebruikt worden in combinatie met Multer om de configuratie voor het 
+ opslaan van afbeeldingen op de server aan te passen. Het kan handig zijn 
+ als je verdere functionaliteit nodig hebt voor het werken met bestanden 
+ op de server. Bijvoorbeeld, als we na het uploaden van een afbeelding 
+ met Multer verdere verwerking nodig hebben, zoals het verplaatsen of 
+ verwijderen van bestanden, dan kan fs daarbij van pas komen.
+
+
+>  Code voor opslaan fotos in webserver.
+ const multer = require('multer')
+ const storage = multer.diskStorage({
+    destination: function (req, file, cb) {
+      cb(null, './uploads')
+    },
+    filename: function (req, file, cb) {
+      cb(null, file.originalname)
+    }
+})
+const upload = multer({ storage: storage })
+
+
+app.use('/a',express.static('/b'));
+Above line would serve all files/folders inside of the 'b' directory
+And make them accessible through http://localhost:3000/a.
+
+app.use(express.static(__dirname + '/public'));
+app.use('/uploads', express.static('uploads'));
+
+app.post('/profile-upload-single', upload.single('profile-file'), function (req, res, next) {
+  // req.file is the `profile-file` file
+  // req.body will hold the text fields, if there were any
+  console.log(JSON.stringify(req.file))
+  var response = '<a href="/">Home</a><br>'
+  response += "Files uploaded successfully.<br>"
+  response += `<img src="${req.file.path}" /><br>`
+  return res.send(response)
+})
+
+app.post('/profile-upload-multiple', upload.array('profile-files', 12), function (req, res, next) {
+    // req.files is array of `profile-files` files
+    // req.body will contain the text fields, if there were any
+    var response = '<a href="/">Home</a><br>'
+    response += "Files uploaded successfully.<br>"
+    for(var i=0;i<req.files.length;i++){
+        response += `<img src="${req.files[i].path}" /><br>`
+    }
+    
+    return res.send(response)
+})
+   
+
+ app.listen(port,() => console.log(`Server running on port ${port}!`))_
+
+Hier schrijf ik nu het deel van de images van esther haar portfolio pagina vervangen of toevoegen met de images die geupload zijn in mijn deel.
+
+>const path = require('path');
+const fs = require('fs');
+
+app.use(express.static('public'));
+
+app.get('/images', (req, res) => {
+    const imageDir = path.join(__dirname, 'uploads');
+    fs.readdir(imageDir, (err, files) => {
+        if (err) {
+            console.error('Error reading directory:', err);
+            res.status(500).send('Error reading directory');
+            return;
+        }
+
+        const images = files.filter(file => file.endsWith('.png') || file.endsWith('.jpg'));
+        res.json(images);
+    });
+});
+
+app.listen(port, () => {
+    console.log(`Server listening at http://localhost:${port}`);
+});
