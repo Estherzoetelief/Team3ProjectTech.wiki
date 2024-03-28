@@ -109,6 +109,8 @@ Voordat we in de code zijn gedoken, hebben we als team in Figma schermschetsen g
 
 ### Stijlblad
 
+![Styleguide](https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/9af59901-ee60-474d-8ca4-86cd1472e128)
+
 ***
 
 ### Progressie per week 
