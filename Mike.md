@@ -117,3 +117,7 @@ app.get('/images', (req, res) => {
 app.listen(port, () => {
     console.log(`Server listening at http://localhost:${port}`);
 });
+
+
+### Week 6
+>Bovenstaande code is wat aangepast. Week 6 stond namelijk in zijn tegen van bugfix-en. Eind week 5 was ik mijn functionaliteit aan het mergen met esther's styling, maar dit ging minder soepel dan gehoopt. Er ontstonden zee-en van errors en na twee dagen van troubleshooting, ben ik maar opnieuw begonnen. Dit maal ben ik met de code van esther begonnen als basis en in deze omgeving meteen mijn functie coderen.
