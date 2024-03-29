@@ -245,10 +245,18 @@ Standaard staat er nu dus log in in de nav bar, maar zodra je inlogt verschijnt 
 ## D. Evalueren
 > (1) Evalueert of het prototype beantwoordt aan randvoorwaarden <br>
 > (2) Is bekend met evaluatiemethoden en -technieken en zet deze in overleg in om een ontwerp te verfijnen en valideren.
+<br>
+Hieronder staan vragen die ik mijzelf op verschillende momenten  tijdens het project heb gesteld om te kijken of ons product beantwoord  op de randvoorwaarden.
+ 
+* kan de code eenvoudiger geschreven worden?
+* zijn alle pagina’s responsive?
+* is de website / de data van de gebruikers veilig?
+* is dit de beste oplossing voor dit specieke doeleinde?
+* draagt deze functionaliteit bij aan het doel van de gebruiker?
+* zijn er geen ongebruikte stukjes code? 
+* past deze vormgeving bij de doelgroep?
+* voldoet de code aan de code standards van ons groepje
 
-
-
-###
 
 
 
