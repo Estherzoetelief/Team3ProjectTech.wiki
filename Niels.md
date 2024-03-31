@@ -38,7 +38,15 @@ Tijdens de les was de uitleg over session vrij summier, waarbij het niet ver ver
 1.  https://www.youtube.com/watch?v=oExWh86IgHA
 2.  https://www.npmjs.com/package/express-session
 
+***
 
+#### Git Large File Storage
+
+In week 7 liep ik tegen een probleem aan tijdens het committen naar onze git repo.
+
+`remote: error: File static/upload/264be72bffc540b0f78093f615dd78ec is 125.08 MB; this exceeds GitHub's file size limit of 100.00 MB         remote: error: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.`
+
+Door deze te grote bestanden kon ik mijn werk niet naar GitHub uploaden, wat toch wel een probleem was aangezien ik de meest up to date versie had van onze website. Om te zorgen dat ons groepje deze versie kon gebruiken ben ik op zoek gegaan naar oplossingen. Ik heb mij verdiept in in Git LFS door de documentation te lezen en veel tutorials te kijken.
 
 
 <img width="983" alt="Screenshot 2024-03-24 at 21 11 59" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/9653e859-f2d9-4d89-8810-774d1127a3fa">
