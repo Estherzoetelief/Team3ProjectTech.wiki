@@ -11,7 +11,6 @@ Een belangrijke functionaliteit bij het aanmaken van een project op onze website
 
 <img width="420" alt="Screenshot 2024-03-26 at 20 26 33" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/72422757-e165-471a-b152-7dd8796270f8">
 
-***
 
 #### Performance 
 
@@ -39,16 +38,6 @@ Tijdens de les was de uitleg over session vrij summier, waarbij het niet ver ver
 1.  https://www.youtube.com/watch?v=oExWh86IgHA
 2.  https://www.npmjs.com/package/express-session
 
-***
-
-#### Git Large File Storage
-
-In week 7 liep ik tegen een probleem aan tijdens het committen naar onze git repo. <br> 
-####
-`remote: error: File static/upload/264be72bffc540b0f78093f615dd78ec is 125.08 MB; this exceeds GitHub's file size limit of 100.00 MB        
-remote: error: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.`
-####
-Door deze te grote bestanden kon ik mijn werk niet naar GitHub uploaden, wat toch wel een probleem was aangezien ik de meest up to date versie had van onze website. Om te zorgen dat ons groepje deze versie kon gebruiken ben ik op zoek gegaan naar oplossingen. Ik heb mij verdiept in in Git LFS door de documentation te lezen en veel tutorials te kijken. 
 
 
 
@@ -73,16 +62,7 @@ Door deze te grote bestanden kon ik mijn werk niet naar GitHub uploaden, wat toc
 
 ### Uiteindelijk concept
 
-Bent u een gepassioneerde ontwerper die op zoek is naar nieuwe mogelijkheden om uw talent te laten zien en uw portfolio uit te breiden? Stel je voor dat je een wereld van creatieve samenwerking binnen handbereik hebt, waar designers elkaar ondersteunen en inspireren. Maak kennis met SPARK - dé app die ontwerpers samenbrengt voor grensverleggende projecten en ongekende groeikansen.
-
-**Ontdekken en Samenwerken:**
-SPARK is de ultieme ontmoetingsplaats voor ontwerpers van alle niveaus en disciplines. Meld je aan en ontdek een levendige gemeenschap van gelijkgestemde creatievelingen die klaar staan om hun vaardigheden te delen en samen te werken aan prachtige kansen/projecten. Of je nu een ervaren professional bent die op zoek is naar nieuwe uitdagingen of een beginnende ontwerper die wil leren en groeien, je vindt hier altijd een plek om je talent te laten schitteren.
-
-**Uitgebreide Portfolio's:**
-Met SPARK kunt u uw eigen portfolio gemakkelijk beheren en presenteren aan een groot publiek van potentiele samenwerkingspartners (designers) en met één druk op de knop kun je je profiel delen op andere kanalen om zo potentiële klanten te bereiken. Laat uw creatieve werk schitteren op uw persoonlijke portfolio-pagina en laat anderen kennismaken met uw unieke stijl en expertise. Of het nu gaat om grafisch ontwerp, illustratie, webdesign of iets daartussenin, uw portfolio zal zeker opvallen. Wij zorgen er wel voor dat andere jouw werk te zien krijgen.
-
-**Voor Jou:**
-Ontdek een eindeloze stroom van inspiratie op de "Voor Jou" pagina van Spark. Blader door boeiende portfolio-items van andere ontwerpers en laat je creativiteit de vrije loop terwijl je nieuwe ideeën opdoet en trends ontdekt. En wie weet, misschien kom je wel een project tegen dat perfect aansluit bij jouw vaardigheden en interesses, of (nog beter) andersom. Misschien wordt jij wel benaderd.
+[...concept uitleggen SPARK.....]
 
 ***
 
@@ -134,6 +114,19 @@ Voordat we in de code zijn gedoken, hebben we als team in Figma schermschetsen g
 ***
 
 ### Progressie per week 
+
+#### Week 1 
+
+Deze eerste week van het project stond voornamelijk in het thema van introductie, waarbij alle aspecten van de opdracht zijn behandeld.
+Daarnaast hebben we ons geheugen van HTML, CSS en JavaScript opgefrist en zijn we dieper in de theorie gedoken. Dit gebeurde door de kennisbank te bestuderen en de bijbehorende opdrachten te maken. Onderwerpen die we hebben behandeld zijn variabelen, datatypen, logica, arrays, functies, objecten, loops, import/export, JSON en fetch. 
+
+#### Week 2
+
+Tijdens week 1 was ons al verteld dat het project vanuit twee rollen kan worden vervult: back-ender of front-ender. In week 2 kregen we van beide specialisaties een basis- en verdiepingsles. Hieronder zie je wat ik heb geleerd.
+
+**Back-end**: HTTP request, command line, NPM & NodeJS, Node Modules, Data API, express, routes, static, templating engine <br>
+**Front-end**: API basics, empty & loading state, lijstjes met ListJS
+
 
 #### Week 3
 
@@ -265,18 +258,18 @@ Standaard staat er nu dus log in in de nav bar, maar zodra je inlogt verschijnt 
 ## D. Evalueren
 > (1) Evalueert of het prototype beantwoordt aan randvoorwaarden <br>
 > (2) Is bekend met evaluatiemethoden en -technieken en zet deze in overleg in om een ontwerp te verfijnen en valideren.
-<br>
-Hieronder staan vragen die ik mijzelf op verschillende momenten  tijdens het project heb gesteld om te kijken of ons product beantwoord  op de randvoorwaarden.
- 
-* kan de code eenvoudiger geschreven worden?
-* zijn alle pagina’s responsive?
-* is de website / de data van de gebruikers veilig?
-* is dit de beste oplossing voor dit specieke doeleinde?
-* draagt deze functionaliteit bij aan het doel van de gebruiker?
-* zijn er geen ongebruikte stukjes code? 
-* past deze vormgeving bij de doelgroep?
-* voldoet de code aan de code standards van ons groepje
 
+Hieronder staan vragen die ik mijzelf op verschillende momenten  tijdens het project heb gesteld om te kijken of ons product beantwoord  op de randvoorwaarden.
+kan de code eenvoudiger geschreven worden?
+zijn alle pagina’s responsive?
+is de website / de data van de gebruikers veilig?
+is dit de beste oplossing voor dit specieke doeleinde?
+draagt deze functionaliteit bij aan het doel van de gebruiker?
+zijn er geen ongebruikte stukjes code? 
+past deze vormgeving bij de doelgroep?
+voldoet de code aan de code standards van ons groepje
+
+###
 
 
 
