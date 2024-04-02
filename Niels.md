@@ -192,8 +192,8 @@ Vervolgens had ik samen met Mike, de andere back-ender van onze groep, een datab
 
 Deze week hebben we ook als groepje ook ons concept en de flow aangescherpt. Zo waren we in staat om de verschillende componenten van de website te identificeren en te verdelen per persoon. Uit het overleg is gekomen dat ik het Sign-in / sign-up component ga verzorgen. Dit is een typisch back-end onderdeel, waarbij ik informatie naar de database kan sturen en ophalen. Ik was gelijk begonnen met het ontwerpen van de twee schermen in onze huisstijl. 
 
-<img width="468" alt="Screenshot 2024-03-10 at 13 25 51" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/fbda3e31-47ac-45a5-a6f8-2421d2156009">
-<img width="468" alt="Screenshot 2024-03-10 at 13 25 51" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/61b22bf1-f32f-4e07-9a5e-cc3e3fe7a49e">
+<img width="368" alt="Screenshot 2024-03-10 at 13 25 51" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/fbda3e31-47ac-45a5-a6f8-2421d2156009">
+<img width="368" alt="Screenshot 2024-03-10 at 13 25 51" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/61b22bf1-f32f-4e07-9a5e-cc3e3fe7a49e">
 
 
 Ik heb deze schermontwerpen omgezet naar HTML & CSS. 
