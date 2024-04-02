@@ -105,7 +105,7 @@ _Wanneer ik_ mijn ervaring wil vergroten, _wil ik_ SPARK gebruiken om de vonk va
 
 
 ## C. Prototypen en uitwerken
-> (1) Maakt passende prototypes als onderdeel van het iteratief ontwerpproces
+> (1) Maakt passende prototypes als onderdeel van het iteratief ontwerpproces <br>
 > (2) Combineert onderbouwd principes, conventies en best-practices op het gebied van vormgeving, interactie en techniek om een ontwerp
 uit te werken
 
