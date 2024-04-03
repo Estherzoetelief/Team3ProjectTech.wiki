@@ -515,4 +515,7 @@ Uiteindelijk besloot ik dat de gridmethode de meest geschikte optie was voor mij
 >    
 > }
 
+## Hover met tekst 
+> https://bennettfeely.com/clippy/
+
 
