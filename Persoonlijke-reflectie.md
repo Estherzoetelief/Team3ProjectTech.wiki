@@ -388,6 +388,17 @@ gemakkelijk html oproepen. Je kan daarachter gelijk met een punt aangeven wat da
 
 hierbij geef je het element die je gelijk uit de html roept de functie fadeIN of fadeOut. 
 Bij deze functie willen we inhoud in en uit laden. Dat kan je doen met behulp van AJAX. 
+AJAX zorgt er dus echt expliciet voor om inhoud in een pagina in en uit te laden zonder dat de pagina refreshed. Dit is anders dan JSON die wisselt gegevens uit met bijvoorbeeld een api. 
+
+
+
+Barba.js is een JavaScript-bibliotheek die wordt gebruikt voor het beheren van paginatransities in een single-page applicatie (SPA)-achtige omgeving.
+Het maakt gebruik van AJAX-technologie onder de motorkap om inhoud van de server te laden en soepel tussen pagina's te navigeren zonder de volledige pagina te vernieuwen.
+Barba.js biedt een gestructureerde manier om paginatransities te definiëren, inclusief overgangen, animaties en hooks voor het uitvoeren van aangepaste code tijdens verschillende fasen van de overgang.
+
+
+AJAX is een techniek voor het asynchroon uitwisselen van gegevens tussen een webpagina en een server zonder de hele pagina te vernieuwen.
+Het maakt gebruik van JavaScript om HTTP-verzoeken naar de server te sturen en de ontvangen gegevens te verwerken, waardoor dynamische en interactieve webpagina's mogelijk worden.
 
 
 
