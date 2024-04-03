@@ -143,6 +143,7 @@ Voordat we in de code zijn gedoken, hebben we als team in Figma schermschetsen g
 
 Deze eerste week van het project stond voornamelijk in het thema van introductie, waarbij alle aspecten van de opdracht zijn behandeld.
 Daarnaast hebben we ons geheugen van HTML, CSS en JavaScript opgefrist en zijn we dieper in de theorie gedoken. Dit gebeurde door de kennisbank te bestuderen en de bijbehorende opdrachten te maken. Onderwerpen die we hebben behandeld zijn variabelen, datatypen, logica, arrays, functies, objecten, loops, import/export, JSON en fetch. 
+***
 
 #### Week 2
 
@@ -150,6 +151,8 @@ Tijdens week 1 was ons al verteld dat het project vanuit twee rollen kan worden 
 
 **Back-end**: HTTP request, command line, NPM & NodeJS, Node Modules, Data API, express, routes, static, templating engine <br>
 **Front-end**: API basics, empty & loading state, lijstjes met ListJS
+
+***
 
 
 #### Week 3
@@ -192,6 +195,8 @@ Later heb ik hiervoor een aparte ejs view-pagina voor aangemaakt. Met <%=> annot
 
 <img width="660" alt="Screenshot 2024-03-10 at 13 09 11" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/8df787e9-148d-4412-b4d2-ea4d1475e2ad">
 
+***
+
 #### Week 4
 
 Les 4.1 begon met een kleine opfrissing over de theorie van voorgaande lessen maar daarna volgde een uitgebreide uitleg over MongoDB databases. Er is besproken waar ze voor gebruikt kunnen worden, hoe je ze aanmaakt & koppelt aan je code en wat je er vervolgens mee kunt doen. Bijpassende termen die ik heb geleerd zijn find, findOne, insertOne, update of delete. 
@@ -226,11 +231,14 @@ Vervolgens was het natuurlijk een logische stap om ervoor te zorgen dat het inlo
 
 <img width="939" alt="Screenshot 2024-03-17 at 16 36 15" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/c4d5e62a-92a0-4a0a-a89c-8b8aad8ebe26">
 
+***
+
 #### Week 5
 
 
 
 
+***
 
 #### Week 6
 
@@ -253,6 +261,8 @@ Het was fijn dat Liza al de frontend voor de pagina had gedaan. Hierdoor hoefde 
 
 <img width="851" alt="Screenshot 2024-03-21 at 23 27 34" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/d8d943be-2944-42e2-b729-c2ad1ecb76a4">
 
+***
+
 #### Week 7
 
 Deze week ben ik begonnen met het gebruik van express session. Hoe ik hier onderzoek naar heb gedaan vind je bij competentie A. Bij het aanmaken en inloggen van een account wordt nu een session.user aangemaakt, waar later data uit kan worden gehaald. 
@@ -267,6 +277,8 @@ Standaard staat er nu dus log in in de nav bar, maar zodra je inlogt verschijnt 
 <br>
 <img width="1512" alt="Screenshot 2024-03-28 at 11 34 08" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/698a0339-67ec-4f2a-9d27-ee0f18f29455">
 
+***
+
 #### Week 8
 
 In deze laatste week van het project waren er nog een paar kleine concepten die ik graag wilde realiseren. Allereerst wilde ik bij een project aantonen welke gebruiker hem heeft aangemaakt. Dat was me vrij snel en eenvoudig gelukt door een nieuwe property toe te voegen aan het object.
@@ -274,27 +286,20 @@ In deze laatste week van het project waren er nog een paar kleine concepten die 
 `creator: req.session.user.username` <br>
 
 Op deze manier verschijnt de username van de gebruiker bij het project (zie foto hieronder). Dit creëerde ook de mogelijkheid om een andere functionaliteit te realiseren. Voor de profielpagina hadden we namelijk ook het idee om alle projecten die door die gebruiker zijn aangemaakt daar opnieuw te tonen. Hiervoor kan ik dezelfde techniek gebruiken als op de projecten-pagina maar dan alleen filteren op gebruiker.
-###
-<img width="907" alt="Screenshot 2024-04-03 at 22 28 48" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/3b5aa1fb-6562-4d03-986c-9bbc109a4140">
-###
+
+<img width="907" alt="Screenshot 2024-04-03 at 22 28 48" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/3b5aa1fb-6562-4d03-986c-9bbc109a4140"><br>
+
 In regel 122 zie dat de array van projecten wordt gefilterd op projecten waarvan de creator gelijk is aan de username van de gebruiker. 
-###
+
 Een ander ding dat al enige tijd op mijn to-do lijstje stond en ik eigenlijk al een paar keer had geprobeerd te maken, is het uploaden van meerdere foto's bij het aanmaken van een project. Tot nu toe kon je slechts 1 foto uploaden terwijl we wel 6 plaatjes hadden staan bij het project. Nu zag je dus 6 keer dezelfde foto. Om dit aan te passen heb ik de volgende dingen veranderd. 
-###
-* `<input type="file" name="images" accept="image/*" required multiple>` multiple toegevoegd in de file input 
-* .post('/send-request', upload2.array('images', 6) ,addRequest) route functie aangepast naar array ipv single 
-* const images = req.files.map(file => file.filename); variabel aangemaakt van de foto's en deze ingevuld in het project object
-###
+
+*  `<input type="file" name="images" accept="image/*" required multiple>` multiple toegevoegd in de file input 
+*  .post('/send-request', upload2.array('images', 6) ,addRequest) route functie aangepast naar array ipv single 
+*  const images = req.files.map(file => file.filename); variabel aangemaakt van de foto's en deze ingevuld in het project object
+
 Alle drie de toevoegingen die ik hierboven heb besproken zijn terug te vinden in de afbeelding hieronder. 
-###
-<img width="1512" alt="Screenshot 2024-04-03 at 22 44 29" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/bb5922d7-6fff-4843-9258-64f46e63a2cd">
 
-
-
-- creator van het project staat nu bij het project vermeld 
-- bij de portfolio pagina staan nu alle aangemaakte projecten door die persoon
-
-
+<img width="1485" alt="Screenshot 2024-04-03 at 22 47 41" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/80bc23a7-8324-42d0-aadd-118f454b8b8a">
 
 
 <img width="983" alt="Screenshot 2024-03-24 at 21 11 59" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/9653e859-f2d9-4d89-8810-774d1127a3fa">
