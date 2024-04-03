@@ -338,3 +338,59 @@ const height = 100;
 '${}' zorgt ervoor dat je functies makkelijk kan aanroepen, dit is de es6 methode. Dit  is makkelijker omdat je na de {} waar de functie instaat alles erachter kan typen wat dan gelijk wordt gezien js code. 
 const style = `height: ${height}px;`;
 console.log(style); // Output: height: 100px;
+
+
+Landing page
+
+Ik ben begonnen met het toevoegen van een loading page component. Dit heb ik gedaan met behulp 
+
+
+
+Code pen:
+
+
+Ik heb dit project voor het eerst gewerkt met code pen en heb daar veel van geleerd. Dit is een fijn programma omdat je er makkelijk lastige animaties over andere effecten kan uitproberen zonder dat het invloed heeft op de rest van de code. Ik vind het fijner dan andere programma's of een nieuw VSC bestand aan te maken omdat je hier makkelijk je werk kan terug zien en het automatisch op slaat. 
+
+Ook heb ik een aantal filmpjes gekeken om mij beter te verdiepen met hoe het werkt en hoe je het kan gebruiken. 
+
+
+
+Page transistion:
+
+Nadat ik de loading transistion heb gemaakt wou ik graag aan de slag met de page transistion. Eerst ben ik mij gaan verdiepen in hoe dat nou precies werkt. 
+
+als je een page trainsistion wilt uitvoeren moet je verschillende dingen doen: 
+
+* Zorg voor het laden en positioneren van de oude en nieuwe inhoud.
+* Animeer de oude en nieuwe staten om de transitie te creëren.
+* Voorkom dat onbedoelde gebruikersinteracties met de oude inhoud problemen veroorzaken.
+* Verwijder de oude inhoud zodra de transitie is voltooid.
+
+https://developer.mozilla.org/en-US/docs/Web/API/View_Transitions_API
+
+Ik ging verder op onderzoek uit en vroeg tijdens een interview of ik dit zelf kon doen. Deze persoon raadde mij het af omdat het heel erg ingewikkeld was. Je moet namelijk de content dynamisch en en uit laden vertelde hij. Toch was ik erg nieuwsgierig toe hoe ver ik kon komen en hoeveel ik kon leren. 
+
+Ik ging veel artikelen lezen en kwam uiteindelijk uit op dit: 
+> https://code.tutsplus.com/how-to-load-in-and-animate-content-with-jquery--net-26t
+Hiervandaan heb ik mijn eigen code pen geschreven met behulp van de tutorial. Toch vond ik dat de overgang nog niet soepel genoeg was en vond ik de code niet helemaal correct geschreven hoe ik het zou schrijven. Ik wou dus verder gaan zoeken of ik een betere methode had. 
+> https://codepen.io/Esther-Zoetelief/pen/GRLypBZ
+
+Ik zocht wat tutorials en kwam bij deze uit. 
+> https://www.youtube.com/watch?v=l2N8Xrsg2y4
+
+In de video wordt een plugin barba gebruikt. De link heb ik opgezocht en kwam ik hieruit. 
+> https://unpkg.com/browse/@barba/core@2.4.0/
+Ik vond het lastig om te begrijpen wat ik hiermee moest doen. Ik heb wel vaker pluginss gebruikt maar weet nog niet altijd goed hoe ik het moet gebruiken. Daarom zocht ik op hoe je deze plugin moest gebruiken en kwam ik hieruit. 
+
+> https://unpkg.com/pouchdb@3.2.1/docs/_site/getting-started.html
+Deze link had een video erbij en liet zien hoe ik zon npm moest instaleren. Ik heb dit zorgvuldig bekeken en veel geleerd, vooral dat mensen dit 10 jaar geleden al begrepen. Maar helaas was ik nog niet heel veel verder gekomen wat ik met de barba moest doen. 
+> https://www.youtube.com/watch?v=-Z7UF2TuSp0&t=3002s
+
+Toen ging ik de readme lezen van de barba en kwam ik eral snel achter dat je een npm moest instaleren en een link in je script moest zetten. Ik heb in mijn terminal de npm geinstalleerd. 
+Toen ben ik de code half gaan schrijven met mijn eigen code en een paar toegevoegde tabladen. Ik kwam er al snel achter dat je beter code pen kan gebruiken zodat geen andere code je werk beinvloed aangezien we 1 css pagina hebben voor alle tabladen. 
+
+
+
+
+
+
