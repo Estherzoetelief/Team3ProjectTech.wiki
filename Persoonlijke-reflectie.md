@@ -354,8 +354,14 @@ Ik heb dit project voor het eerst gewerkt met code pen en heb daar veel van gele
 Ook heb ik een aantal filmpjes gekeken om mij beter te verdiepen met hoe het werkt en hoe je het kan gebruiken. 
 
 
+***
 
-Page transistion:
+
+# Page transistion:
+
+***
+
+## Wat doet de transistion nou precies?
 
 Nadat ik de loading transistion heb gemaakt wou ik graag aan de slag met de page transistion. Eerst ben ik mij gaan verdiepen in hoe dat nou precies werkt. 
 
@@ -367,6 +373,25 @@ als je een page trainsistion wilt uitvoeren moet je verschillende dingen doen:
 * Verwijder de oude inhoud zodra de transitie is voltooid.
 
 https://developer.mozilla.org/en-US/docs/Web/API/View_Transitions_API
+
+## Methode 1: Jquery: 
+
+### theorie van Jquery
+
+een Jquery is een bekende liberary die je kan gebruiken in JS. Het zorgt ervoor dat je makkelijk met de html kan samenwerken en de dom kan manipuleren. 
+
+Zo kan je als je Jquery gebruikt: 
+> $("roepenVanDeHtml")
+
+gemakkelijk html oproepen. Je kan daarachter gelijk met een punt aangeven wat dat element moet doen zoals bijvoorbeeld: 
+>  $(".loader").fadeIn() en $(".loader").fadeOut() 
+
+hierbij geef je het element die je gelijk uit de html roept de functie fadeIN of fadeOut. 
+Bij deze functie willen we inhoud in en uit laden. Dat kan je doen met behulp van AJAX. 
+
+
+
+
 
 Ik ging verder op onderzoek uit en vroeg tijdens een interview of ik dit zelf kon doen. Deze persoon raadde mij het af omdat het heel erg ingewikkeld was. Je moet namelijk de content dynamisch en en uit laden vertelde hij. Toch was ik erg nieuwsgierig toe hoe ver ik kon komen en hoeveel ik kon leren. 
 
@@ -395,8 +420,14 @@ Deze link had een video erbij en liet zien hoe ik zon npm moest instaleren. Ik h
 Toen ging ik de readme lezen van de barba en kwam ik eral snel achter dat je een npm moest instaleren en een link in je script moest zetten. Ik heb in mijn terminal de npm geinstalleerd. 
 Toen ben ik de code half gaan schrijven met mijn eigen code en een paar toegevoegde tabladen. Ik kwam er al snel achter dat je beter code pen kan gebruiken zodat geen andere code je werk beinvloed aangezien we 1 css pagina hebben voor alle tabladen. 
 
+***
 
-Portfolio Work side 
+
+# Portfolio Work side 
+
+***
+
+### Flexbox
 
 Ik heb verschillende manieren geprobeerd om mijn fotocollage te maken voordat ik uiteindelijk voor de gridmethode koos.
 
@@ -406,71 +437,71 @@ Hierdoor werden mijn afbeeldingen buiten het scherm weergegeven als er niet geno
 bij nader onderzoek ben ik erachter gekomen dat je met flex-wrap toe te voegen om ervoor te zorgt dat de elementen zich aanpasten aan verschillende schermformaten. Ik ben nu blij met de keuze die ik heb gemaakt, maar kan dit zeker gebruiken voor de volgende keer.
 
 
-***
-
-section {
-  display: flex;
-}
-
-figure {
-  margin: 10px; /* Ruimte tussen de figuren */
-}
 
 
+> section {
+>   display: flex;
+> }
+
+> figure {
+>   margin: 10px; /* Ruimte tussen de figuren */
+> }
 
 
+
+### Floats 
 Vervolgens experimenteerde ik met floats, In veel artikelen stond dat dit een oudere techniek is maar nog steeds bruikbaar. Ik probeerde de figuren naast elkaar te laten drijven door de float: left; eigenschap toe te voegen, maar toen ik elke figuur een breedte van 50% gaf, overlapten ze elkaar deels en leken ze niet goed naast elkaar te passen. Het zorgde voor een rommelige en onduidelijke lay-out die niet aan mijn verwachtingen voldeed.
 
 
-***
-figure {
-  float: left;
-  width: 50%; /* Elke figuur neemt 50% van de beschikbare breedte in beslag */
-  margin: 10px; /* Ruimte tussen de figuren */
-}
 
+> figure {
+>   float: left;
+>   width: 50%; /* Elke figuur neemt 50% van de beschikbare breedte in beslag */
+>   margin: 10px; /* Ruimte tussen de figuren */
+> }
 
+### Posistion absolute
 Daarna overwoog ik absolute positionering, omdat je hiermee precies alles kan bepalen over de positie van elk element. Maar ik merkte al snel dat het beheren van de responsiviteit en het voorkomen van overlap een groot probleem was. Bovendien vereiste het veel extra werk om ervoor te zorgen dat de afbeeldingen goed werden weergegeven op verschillende schermformaten mbv mediaquery's , wat erg tijdrovend en complex was.
 
 
-***
 
-section {
-  position: relative;
-}
+> section {
+>   position: relative;
+> }
 
-figure {
-  position: absolute;
-  top: 0;
-  left: 0;
-}
+> figure {
+>   position: absolute;
+>   top: 0;
+>   left: 0;
+> }
 
+### Conclusie keuze display grid
 
 Uiteindelijk besloot ik dat de gridmethode de meest geschikte optie was voor mijn fotocollage. Het biedt de perfecte balans tussen flexibiliteit en responsiviteit, waardoor ik mijn afbeeldingen gemakkelijk kon ordenen en de lay-out op een consistente manier kon beheren op verschillende apparaten. Met grid kan ik de grootte, positie en volgorde van mijn afbeeldingen nauwkeurig bepalen, waardoor ik een goeie collage kon maken. 
 
 
-***
+
+>  .work section:nth-of-type(2) {
+>     display: grid;
+>     grid-template-columns: repeat(9, 1fr);
+>     grid-template-rows: repeat(20, 0.15fr);
+
+> }
+
+> .work section:nth-of-type(2) figure:nth-of-type(1) {
+>     grid-area: 1 / 1 / 5 / 7;
+>  
+>     object-fit: cover;
+> }
+
+> .work section:nth-of-type(2) figure:nth-of-type(2) {
+>     grid-area: 6 / 5 / 10 / 14;
+>    
+> }
+
+> .work section:nth-of-type(2) figure:nth-of-type(3) {
+>     grid-area: 8 / 1 / 12 / 4;
+>    
+> }
 
 
-.work section:nth-of-type(2) {
-    display: grid;
-    grid-template-columns: repeat(9, 1fr);
-    grid-template-rows: repeat(20, 0.15fr);
-
-}
-
-.work section:nth-of-type(2) figure:nth-of-type(1) {
-    grid-area: 1 / 1 / 5 / 7;
- 
-    object-fit: cover;
-}
-
-.work section:nth-of-type(2) figure:nth-of-type(2) {
-    grid-area: 6 / 5 / 10 / 14;
-   
-}
-
-.work section:nth-of-type(2) figure:nth-of-type(3) {
-    grid-area: 8 / 1 / 12 / 4;
-   
-}
