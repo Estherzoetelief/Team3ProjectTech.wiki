@@ -39,6 +39,15 @@ Tijdens de les was de uitleg over session vrij summier, waarbij het niet ver ver
 1.  https://www.youtube.com/watch?v=oExWh86IgHA
 2.  https://www.npmjs.com/package/express-session
 
+Vervolgens heb ik deze theorie toegepast in mijn eigen code. Ik heb sessions aangemaakt bij het inloggen en registreren, met daarin gegevens van de gebruiker zoals de username of profile picture. 
+
+<img width="930" alt="Screenshot 2024-04-03 at 22 06 04" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/fa9f58c4-e6f6-4e9d-9fd6-11259f4e4580">
+
+Op deze manier kon ik altijd terug refereren naar deze gegevens en dat kwam bij veel componenten van pas, zoals de navbar. Zodra iemand inlogt / registreert verschijnt daar nu hun gekozen username en profielfoto. 
+
+<img width="1512" alt="Screenshot 2024-03-28 at 11 34 08" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/698a0339-67ec-4f2a-9d27-ee0f18f29455">
+
+
 ***
 
 #### Git Large File Storage
@@ -259,6 +268,28 @@ Standaard staat er nu dus log in in de nav bar, maar zodra je inlogt verschijnt 
 <img width="1512" alt="Screenshot 2024-03-28 at 11 34 08" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/698a0339-67ec-4f2a-9d27-ee0f18f29455">
 
 #### Week 8
+
+In deze laatste week van het project waren er nog een paar kleine concepten die ik graag wilde realiseren. Allereerst wilde ik bij een project aantonen welke gebruiker hem heeft aangemaakt. Dat was me vrij snel en eenvoudig gelukt door een nieuwe property toe te voegen aan het object.
+
+`creator: req.session.user.username` <br>
+
+Op deze manier verschijnt de username van de gebruiker bij het project (zie foto hieronder). Dit creëerde ook de mogelijkheid om een andere functionaliteit te realiseren. Voor de profielpagina hadden we namelijk ook het idee om alle projecten die door die gebruiker zijn aangemaakt daar opnieuw te tonen. Hiervoor kan ik dezelfde techniek gebruiken als op de projecten-pagina maar dan alleen filteren op gebruiker.
+###
+<img width="907" alt="Screenshot 2024-04-03 at 22 28 48" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/3b5aa1fb-6562-4d03-986c-9bbc109a4140">
+###
+In regel 122 zie dat de array van projecten wordt gefilterd op projecten waarvan de creator gelijk is aan de username van de gebruiker. 
+###
+Een ander ding dat al enige tijd op mijn to-do lijstje stond en ik eigenlijk al een paar keer had geprobeerd te maken, is het uploaden van meerdere foto's bij het aanmaken van een project. Tot nu toe kon je slechts 1 foto uploaden terwijl we wel 6 plaatjes hadden staan bij het project. Nu zag je dus 6 keer dezelfde foto. Om dit aan te passen heb ik de volgende dingen veranderd. 
+###
+* `<input type="file" name="images" accept="image/*" required multiple>` multiple toegevoegd in de file input 
+* .post('/send-request', upload2.array('images', 6) ,addRequest) route functie aangepast naar array ipv single 
+* const images = req.files.map(file => file.filename); variabel aangemaakt van de foto's en deze ingevuld in het project object
+###
+Alle drie de toevoegingen die ik hierboven heb besproken zijn terug te vinden in de afbeelding hieronder. 
+###
+<img width="1512" alt="Screenshot 2024-04-03 at 22 44 29" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/bb5922d7-6fff-4843-9258-64f46e63a2cd">
+
+
 
 - creator van het project staat nu bij het project vermeld 
 - bij de portfolio pagina staan nu alle aangemaakte projecten door die persoon
