@@ -257,6 +257,11 @@ Standaard staat er nu dus log in in de nav bar, maar zodra je inlogt verschijnt 
 <br>
 <img width="1512" alt="Screenshot 2024-03-28 at 11 34 08" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/698a0339-67ec-4f2a-9d27-ee0f18f29455">
 
+#### Week 8
+
+- creator van het project staat nu bij het project vermeld 
+- bij de portfolio pagina staan nu alle aangemaakte projecten door die persoon
+
 
 
 
