@@ -372,25 +372,105 @@ Ik ging verder op onderzoek uit en vroeg tijdens een interview of ik dit zelf ko
 
 Ik ging veel artikelen lezen en kwam uiteindelijk uit op dit: 
 > https://code.tutsplus.com/how-to-load-in-and-animate-content-with-jquery--net-26t
+
 Hiervandaan heb ik mijn eigen code pen geschreven met behulp van de tutorial. Toch vond ik dat de overgang nog niet soepel genoeg was en vond ik de code niet helemaal correct geschreven hoe ik het zou schrijven. Ik wou dus verder gaan zoeken of ik een betere methode had. 
 > https://codepen.io/Esther-Zoetelief/pen/GRLypBZ
 
 Ik zocht wat tutorials en kwam bij deze uit. 
+
 > https://www.youtube.com/watch?v=l2N8Xrsg2y4
 
 In de video wordt een plugin barba gebruikt. De link heb ik opgezocht en kwam ik hieruit. 
+
 > https://unpkg.com/browse/@barba/core@2.4.0/
+
 Ik vond het lastig om te begrijpen wat ik hiermee moest doen. Ik heb wel vaker pluginss gebruikt maar weet nog niet altijd goed hoe ik het moet gebruiken. Daarom zocht ik op hoe je deze plugin moest gebruiken en kwam ik hieruit. 
 
 > https://unpkg.com/pouchdb@3.2.1/docs/_site/getting-started.html
+
 Deze link had een video erbij en liet zien hoe ik zon npm moest instaleren. Ik heb dit zorgvuldig bekeken en veel geleerd, vooral dat mensen dit 10 jaar geleden al begrepen. Maar helaas was ik nog niet heel veel verder gekomen wat ik met de barba moest doen. 
+
 > https://www.youtube.com/watch?v=-Z7UF2TuSp0&t=3002s
 
 Toen ging ik de readme lezen van de barba en kwam ik eral snel achter dat je een npm moest instaleren en een link in je script moest zetten. Ik heb in mijn terminal de npm geinstalleerd. 
 Toen ben ik de code half gaan schrijven met mijn eigen code en een paar toegevoegde tabladen. Ik kwam er al snel achter dat je beter code pen kan gebruiken zodat geen andere code je werk beinvloed aangezien we 1 css pagina hebben voor alle tabladen. 
 
 
+Portfolio Work side 
+
+Ik heb verschillende manieren geprobeerd om mijn fotocollage te maken voordat ik uiteindelijk voor de gridmethode koos.
+
+ Eerst dacht ik aan Flexbox, dit maakt flexibele lay-outs. Ik gaf elk element de display: flex; eigenschap,
+Hierdoor werden mijn afbeeldingen buiten het scherm weergegeven als er niet genoeg ruimte was, wat resulteerde in een rommelige lay-out.
+
+bij nader onderzoek ben ik erachter gekomen dat je met flex-wrap toe te voegen om ervoor te zorgt dat de elementen zich aanpasten aan verschillende schermformaten. Ik ben nu blij met de keuze die ik heb gemaakt, maar kan dit zeker gebruiken voor de volgende keer.
+
+
+***
+
+section {
+  display: flex;
+}
+
+figure {
+  margin: 10px; /* Ruimte tussen de figuren */
+}
 
 
 
 
+Vervolgens experimenteerde ik met floats, In veel artikelen stond dat dit een oudere techniek is maar nog steeds bruikbaar. Ik probeerde de figuren naast elkaar te laten drijven door de float: left; eigenschap toe te voegen, maar toen ik elke figuur een breedte van 50% gaf, overlapten ze elkaar deels en leken ze niet goed naast elkaar te passen. Het zorgde voor een rommelige en onduidelijke lay-out die niet aan mijn verwachtingen voldeed.
+
+
+***
+figure {
+  float: left;
+  width: 50%; /* Elke figuur neemt 50% van de beschikbare breedte in beslag */
+  margin: 10px; /* Ruimte tussen de figuren */
+}
+
+
+Daarna overwoog ik absolute positionering, omdat je hiermee precies alles kan bepalen over de positie van elk element. Maar ik merkte al snel dat het beheren van de responsiviteit en het voorkomen van overlap een groot probleem was. Bovendien vereiste het veel extra werk om ervoor te zorgen dat de afbeeldingen goed werden weergegeven op verschillende schermformaten mbv mediaquery's , wat erg tijdrovend en complex was.
+
+
+***
+
+section {
+  position: relative;
+}
+
+figure {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+
+Uiteindelijk besloot ik dat de gridmethode de meest geschikte optie was voor mijn fotocollage. Het biedt de perfecte balans tussen flexibiliteit en responsiviteit, waardoor ik mijn afbeeldingen gemakkelijk kon ordenen en de lay-out op een consistente manier kon beheren op verschillende apparaten. Met grid kan ik de grootte, positie en volgorde van mijn afbeeldingen nauwkeurig bepalen, waardoor ik een goeie collage kon maken. 
+
+
+***
+
+
+.work section:nth-of-type(2) {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    grid-template-rows: repeat(20, 0.15fr);
+
+}
+
+.work section:nth-of-type(2) figure:nth-of-type(1) {
+    grid-area: 1 / 1 / 5 / 7;
+ 
+    object-fit: cover;
+}
+
+.work section:nth-of-type(2) figure:nth-of-type(2) {
+    grid-area: 6 / 5 / 10 / 14;
+   
+}
+
+.work section:nth-of-type(2) figure:nth-of-type(3) {
+    grid-area: 8 / 1 / 12 / 4;
+   
+}
