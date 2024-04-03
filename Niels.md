@@ -11,6 +11,7 @@ Een belangrijke functionaliteit bij het aanmaken van een project op onze website
 
 <img width="420" alt="Screenshot 2024-03-26 at 20 26 33" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/72422757-e165-471a-b152-7dd8796270f8">
 
+***
 
 #### Performance 
 
@@ -317,8 +318,19 @@ Hieronder staan vragen die ik mijzelf op verschillende momenten  tijdens het p
 
 ### Git strategie 
 
+In het begin hadden we niet echt duidelijke afspraken gemaakt over het gebruik van GitHub en liepen toen op een gegeven moment ook tegen problemen aan. We trokken snel aan de rem en gingen even terug naar de basics. De hele mappen structuur was rommelig dus die hadden we opgeschoond in de main zodat iedereen vanuit daar kon branchen. 
+
+![Screenshot 2024-04-03 at 21 00 19](https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/8496c8fd-a96c-4745-84a2-840ebcff0504)
+###
+Voor de verschillende componenten maakte we aparte branches aan en gingen deze met elkaar mergen zodra ze compleet waren. 
+###  
+<img width="794" alt="Screenshot 2024-04-03 at 21 05 34" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/1b969cad-d8da-44c4-8fdd-a9c8d825fae5">
 
 
+
+### Mijn rol 
+
+Naast dat iedereen zijn eigen component(en) had gekregen, hadden we als team niet specieke rollen opgesteld. Toch merk je dat gedurende het project teamgenoten bepaalde taken op zich nemen. Als ik terugkijk naar de afgelopen weken denk ik dat hetzelfde voor mij geldt. Ik denk dat ik een beetje de 'samenvoeger' van ons groepje was, die het uploaden van je nieuwste features naar github stimuleerde en ervoor zorgde dat de code van de verschillende teamgenoten samenkwamen tot één geheel. Dit was voor iedereen fijn en voor mij in het specifiek omdat voor het gebruik van sessions of andere back-end code, het prettig was om door de verschillende pagina's te kunnen navigeren. Daarnaast merkte ik dat ik door deze 'rol' erg betrokken en geïnteresseerd was in het werk van mijn teamgenoten. 
 
 
 
