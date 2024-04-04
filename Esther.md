@@ -317,6 +317,23 @@ Ik heb op codepen opgezocht hoe andere dit gebruikte:
 > <https://codepen.io/gregrickaby/pen/abqRMvR>
 
 
+> <https://codepen.io/francisco1990Web/pen/qBVWBdL>
+
+Ik heb dus gekozen voor ScrollintoView omdat dit en de beste semantische code is waarbij je kan blijven scrollen maar waar je ook de smooth behaviour kan gebruiken. Ik heb een code van code pen opnieuw opgeschreven naar mijn eigen code.  
+
+
+```Javascript 
+const exampleScroll = document.querySelector('.example');
+
+const btn = document.querySelector('.btn');
+const el = document.querySelector('.findme');
+
+btn.addEventListener('click', function () {
+    el.scrollIntoView({behavior: 'smooth'});
+});
+
+
+
 scrollTo(): Met deze methode kun je nauwkeurig scrollen naar een specifieke positie, zowel horizontaal als verticaal. Het is handig als je echt specifiek wilt zijn over waar je naartoe wilt scrollen. Het het kost meer werk dan scrollIntoView(), maar het geeft wel meer controle. Ik denk dat dit een soort position absolute is waarmee je gewoon met pixels of andere maten het precies afmeet. 
 
 
