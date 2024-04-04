@@ -311,7 +311,9 @@ const element = document.getElementById("box");
 Ik heb op codepen opgezocht hoe andere dit gebruikte: 
 
 > <https://codepen.io/jonkab/pen/zYXYBXW>
+
 > <https://codepen.io/Esther-Zoetelief/pen/ZEZrYBq>
+
 > <https://codepen.io/gregrickaby/pen/abqRMvR>
 
 
