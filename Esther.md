@@ -209,28 +209,30 @@ Uiteindelijk besloot ik dat de gridmethode de meest geschikte optie was voor mij
 
 
 
->  .work section:nth-of-type(2) {
->     display: grid;
->     grid-template-columns: repeat(9, 1fr);
->     grid-template-rows: repeat(20, 0.15fr);
+```CSS
+  .work section:nth-of-type(2) {
+     display: grid;
+     grid-template-columns: repeat(9, 1fr);
+     grid-template-rows: repeat(20, 0.15fr);
 
-> }
+ }
 
-> .work section:nth-of-type(2) figure:nth-of-type(1) {
->     grid-area: 1 / 1 / 5 / 7;
->  
->     object-fit: cover;
-> }
+ .work section:nth-of-type(2) figure:nth-of-type(1) {
+     grid-area: 1 / 1 / 5 / 7;
+  
+     object-fit: cover;
+ }
 
-> .work section:nth-of-type(2) figure:nth-of-type(2) {
->     grid-area: 6 / 5 / 10 / 14;
->    
-> }
+ .work section:nth-of-type(2) figure:nth-of-type(2) {
+     grid-area: 6 / 5 / 10 / 14;
+    
+ }
 
-> .work section:nth-of-type(2) figure:nth-of-type(3) {
->     grid-area: 8 / 1 / 12 / 4;
->    
-> }
+ .work section:nth-of-type(2) figure:nth-of-type(3) {
+     grid-area: 8 / 1 / 12 / 4;
+    
+ }
+```
 
 ## Hover met tekst 
 > https://bennettfeely.com/clippy/
@@ -252,7 +254,7 @@ Eerst heb ik samen met micheal gekeken naar een goede oplossing. Hij stuurde dez
 https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollLeft
 
 mijn code was toen dit geworden: 
-
+```Javascript
 let origineleScrollPositie = 0;
 const workClick = () => {
 button.style.left = '0';
@@ -286,6 +288,7 @@ const jobsClick = () => {
 };
 buttonJobs.addEventListener("click", jobsClick);
 buttonWork.addEventListener("click", workClick);
+```
 
 
 De behaviour smooth methode werkte niet. Dat wou ik graag oplossen dus ik ging meer onderzoeken. Uiteindelijk had ik onderzocht dat je naast de scroll left ook andere manieren had om te zorgen dat het van links naar rechts gaat. 
@@ -294,13 +297,14 @@ verschillende functies:
 
 scrollIntoView(): Deze functie gebruik je  wanneer je een element volledig op je scherm wilt laten verschijnen. Het  zorgt ervoor dat het element zichtbaar wordt. Een nadeel is dat  het soms lastig zijn omdat je niet exact kunt voorspellen waar op het scherm het element zal verschijnen. Deze manier is net zoals display flex waarmee je iets kan positioneren naar verschillende kanten. Je kan hier ook true en false voor gebruiken om het dus heen en weer te laten gaan. 
 
-Javascript
+```Javascript
 const element = document.getElementById("box");
 
  element.scrollIntoView();
  element.scrollIntoView(false);
  element.scrollIntoView({ block: "end" });
  element.scrollIntoView({ behavior: "smooth", block: "end", inline: "nearest" });
+```
 
 > <https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollIntoView>
 
