@@ -519,3 +519,104 @@ Uiteindelijk besloot ik dat de gridmethode de meest geschikte optie was voor mij
 > https://bennettfeely.com/clippy/
 
 
+***
+
+#Scrol functie portfolio pagina
+
+Ik heb voor scrollen gekozen omdat de transform translate x & y voor fouten zorgde in mijn code. Het was niet semantisch en beschadigde andere stukken van mijn code. Hierdoor werkte het scroll functie ook niet voor telefoon gebruik. 
+
+***
+
+## Scroll methodes
+
+***
+
+Eerst heb ik samen met micheal gekeken naar een goede oplossing. Hij stuurde deze link: 
+https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollLeft
+
+mijn code was toen dit geworden: 
+
+**> let origineleScrollPositie = 0;**
+
+> const workClick = () => {
+>     button.style.left = '0';
+>     // divContainer.classList.remove('moveJobs');
+> //   document.getElementById(".animationSlide").scrollLeft += 90;
+> //   divContainer.scrollleft -= 1200;
+> // document.querySelector("animationSlide") = divContainer;
+> //   console.log("hallo");
+**> button.style.left = '0';**
+**> divContainer.behavior = "smooth";**
+**> divContainer.scrollLeft = origineleScrollPositie; // Terug naar de oorspronkelijke positie scrollen**
+> console.log("Hallo");
+>     // elementJobs.classList.add('hidden');
+> };
+
+> const jobsClick = () => {
+> //     button.style.left = '5em';
+> //     // divContainer.classList.add('moveJobs');
+> //     // console.log("tesdjsklfjasdklfa;jsjt")
+> // //  divContainer.scrollright = ;
+> // divContainer.scrollLeft += 1400;
+> // // .animationSlide = divContainer;
+> //   console.log("doei");
+> button.style.left = '5em';
+**> origineleScrollPositie = divContainer.scrollLeft;**
+**> // divContainer.behavior = "smooth"; **
+**> // Opslaan van de oorspronkelijke scrollpositie**
+**> divContainer.scrollLeft +=  elementWork.offsetWidth; // Scrollen naar rechts**
+> console.log(elementWork.offsetWidth);
+
+>     // elementJobs.classList.remove('hidden');
+> };
+
+buttonJobs.addEventListener("click", jobsClick);
+buttonWork.addEventListener("click", workClick);
+
+
+De behaviour smooth methode werkte niet. Dat wou ik graag oplossen dus ik ging meer onderzoeken. Uiteindelijk had ik onderzocht dat je naast de scroll left ook andere manieren had om te zorgen dat het van links naar rechts gaat. 
+
+verschillende functies: 
+
+scrollIntoView(): Deze functie gebruik je  wanneer je een element volledig op je scherm wilt laten verschijnen. Het  zorgt ervoor dat het element zichtbaar wordt. Een nadeel is dat  het soms lastig zijn omdat je niet exact kunt voorspellen waar op het scherm het element zal verschijnen. Deze manier is net zoals display flex waarmee je iets kan positioneren naar verschillende kanten. Je kan hier ook true en false voor gebruiken om het dus heen en weer te laten gaan. 
+
+> const element = document.getElementById("box");
+
+> element.scrollIntoView();
+> element.scrollIntoView(false);
+> element.scrollIntoView({ block: "end" });
+> element.scrollIntoView({ behavior: "smooth", block: "end", inline: "nearest" });
+
+> https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollIntoView
+
+Ik heb op codepen opgezocht hoe andere dit gebruikte: 
+
+> https://codepen.io/jonkab/pen/zYXYBXW
+> https://codepen.io/Esther-Zoetelief/pen/ZEZrYBq
+> https://codepen.io/gregrickaby/pen/abqRMvR
+
+
+scrollTo(): Met deze methode kun je nauwkeurig scrollen naar een specifieke positie, zowel horizontaal als verticaal. Het is handig als je echt specifiek wilt zijn over waar je naartoe wilt scrollen. Het het kost meer werk dan scrollIntoView(), maar het geeft wel meer controle. Ik denk dat dit een soort position absolute is waarmee je gewoon met pixels of andere maten het precies afmeet. 
+
+> scroll(x-coord, y-coord)
+> scroll(options)
+
+> https://developer.mozilla.org/en-US/docs/Web/API/Window/scroll
+
+scrollLeft: Als je alleen horizontaal wilt scrollen, is dit de methode die je moet gebruiken. Het is zeer specifiek voor horizontaal scrollen. Het enige nadeel is dat het alleen werkt voor horizontaal scrollen en niet voor verticaal scrollen.
+> https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollLeft
+
+
+
+
+
+
+
+
+
+
+## transform translate
+
+## left & right 
+
+
