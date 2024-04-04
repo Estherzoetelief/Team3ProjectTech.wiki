@@ -1,11 +1,32 @@
 # Mike
-## Mijn persoonlijke notities
+## Persoonlijke wiki
 
-## Vragen Feedbacksessie 
+### Vragen Feedbacksessie 
 1 Maart
- >_Hoe ver zouden we nu eigenlijk al moeten zijn?_
- >_Account aanmaken maar wat zou in ons concept nog meer backend zijn waar we aan kunnen werken?_
+ Hoe ver zouden we nu eigenlijk al moeten zijn?_
+ Account aanmaken maar wat zou in ons concept nog meer backend zijn waar we aan kunnen werken?_
 
+## A. Oriënteren en begrijpen
+### Multer
+Multer is echt handig als je bezig met afbeeldingen afhandelen, je upload gemakkelijk en kunt een storage functie schrijven om het helemaal naar eigen wens te planten. Tijdens de les kwamen we Multer tegen en Ivo was er zelf niet helemaal zeker van of het prettig was om te gebruiken. Maar na wat onderzoek kwam ik erachter dat Multer eigenlijk best goed is, veiliger dan sommige andere opties die er zijn.
+
+>_ Artikel dat mij geholpen heeft: [Artikel van Medium](https://medium.com/@livajorge7/a-comprehensive-guide-to-uploading-and-saving-images-with-node-js-express-js-and-javascript-69137e227c4d)
+
+Het is superbelangrijk dat die foto's veilig worden geüpload en bewaard, toch? Nou, daar komt Multer best wel van pas. Het zorgt ervoor dat het uploaden van foto's soepel verloopt en dat ze op een veilige manier worden opgeslagen. Dus, hoewel Ivo twijfels had, blijkt uit mijn onderzoek dat Multer eigenlijk best cool is en perfect voor ons project.
+
+
+
+
+
+
+
+
+-
+
+
+
+
+ 
 ## Logboek
 ### Week 1
 Ik heb oefeningen gedaan met JS. Om het wat op te frissen. Ging eigenlijk vrij goed, het was weer even wennen, alles is gedaan en ben benieuwd wat we gaan kunnen maken._
