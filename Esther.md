@@ -313,9 +313,11 @@ Ik heb op codepen opgezocht hoe andere dit gebruikte:
 
 scrollTo(): Met deze methode kun je nauwkeurig scrollen naar een specifieke positie, zowel horizontaal als verticaal. Het is handig als je echt specifiek wilt zijn over waar je naartoe wilt scrollen. Het het kost meer werk dan scrollIntoView(), maar het geeft wel meer controle. Ik denk dat dit een soort position absolute is waarmee je gewoon met pixels of andere maten het precies afmeet. 
 
-Javascript
+
+```Javascript
 scroll(x-coord, y-coord)
  scroll(options)
+```
 
 > <https://developer.mozilla.org/en-US/docs/Web/API/Window/scroll>
 
