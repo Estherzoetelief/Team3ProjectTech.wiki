@@ -1,11 +1,6 @@
 # Mike
 ## Persoonlijke wiki
 
-### Vragen Feedbacksessie 
-1 Maart
- 1. Hoe ver zouden we nu eigenlijk al moeten zijn?
- 2. Account aanmaken maar wat zou in ons concept nog meer backend zijn waar we aan kunnen werken?
-
 ## A. Oriënteren en begrijpen
 ### Multer
 Multer is echt handig als je bezig met afbeeldingen afhandelen, je upload gemakkelijk en kunt een storage functie schrijven om het helemaal naar eigen wens te planten. Tijdens de les kwamen we Multer tegen en Ivo was er zelf niet helemaal zeker van of het prettig was om te gebruiken. Maar na wat onderzoek kwam ik erachter dat Multer eigenlijk best goed is, veiliger dan sommige andere opties die er zijn.
@@ -28,6 +23,11 @@ Het is superbelangrijk dat die foto's veilig worden geüpload en bewaard, toch? 
 
  
 ## Logboek
+
+### Vragen Feedbacksessie 
+1 Maart
+ 1. Hoe ver zouden we nu eigenlijk al moeten zijn?
+ 2. Account aanmaken maar wat zou in ons concept nog meer backend zijn waar we aan kunnen werken?
 ### Week 1
 Ik heb oefeningen gedaan met JS. Om het wat op te frissen. Ging eigenlijk vrij goed, het was weer even wennen, alles is gedaan en ben benieuwd wat we gaan kunnen maken._
 
