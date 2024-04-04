@@ -253,38 +253,24 @@ https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollLeft
 
 mijn code was toen dit geworden: 
 
- ```javascript
-let origineleScrollPositie = 0;
+ ```let origineleScrollPositie = 0;
 const workClick = () => {
 button.style.left = '0';
-
-     // divContainer.classList.remove('moveJobs');
-
-
- document.getElementById(".animationSlide").scrollLeft += 90;
-
-  divContainer.scrollleft -= 1200;
-
- document.querySelector("animationSlide") = divContainer;
-
-  console.log("hallo");
-
- button.style.left = '0';
-
- divContainer.behavior = "smooth";
-
- divContainer.scrollLeft = origineleScrollPositie; // Terug naar de oorspronkelijke positie scrollen
-
- console.log("Hallo");
-
+//divContainer.classList.remove('moveJobs');
+document.getElementById(".animationSlide").scrollLeft += 90;
+divContainer.scrollleft -= 1200;
+document.querySelector("animationSlide") = divContainer;
+console.log("hallo");
+button.style.left = '0';
+divContainer.behavior = "smooth";
+divContainer.scrollLeft = origineleScrollPositie; // Terug naar de oorspronkelijke positie scrollen
+console.log("Hallo");
  // elementJobs.classList.add('hidden');
-
- };
+};
 const jobsClick = () => {
+//  button.style.left = '5em';
 
- //     button.style.left = '5em';
-
- //     // divContainer.classList.add('moveJobs');
+ // divContainer.classList.add('moveJobs');
  //     // console.log("tesdjsklfjasdklfa;jsjt")
  // //  divContainer.scrollright = ;
  // divContainer.scrollLeft += 1400;
@@ -327,7 +313,7 @@ Ik heb op codepen opgezocht hoe andere dit gebruikte:
 
 scrollTo(): Met deze methode kun je nauwkeurig scrollen naar een specifieke positie, zowel horizontaal als verticaal. Het is handig als je echt specifiek wilt zijn over waar je naartoe wilt scrollen. Het het kost meer werk dan scrollIntoView(), maar het geeft wel meer controle. Ik denk dat dit een soort position absolute is waarmee je gewoon met pixels of andere maten het precies afmeet. 
 
- ```Javascript
+```Javascript
 scroll(x-coord, y-coord)
  scroll(options)```
 
