@@ -253,24 +253,37 @@ https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollLeft
 
 mijn code was toen dit geworden: 
 
-**> let origineleScrollPositie = 0;**
+ ```javascript
+let origineleScrollPositie = 0;
+const workClick = () => {
+button.style.left = '0';```
 
-> const workClick = () => {
->     button.style.left = '0';
->     // divContainer.classList.remove('moveJobs');
-> //   document.getElementById(".animationSlide").scrollLeft += 90;
-> //   divContainer.scrollleft -= 1200;
-> // document.querySelector("animationSlide") = divContainer;
-> //   console.log("hallo");
-**> button.style.left = '0';**
-**> divContainer.behavior = "smooth";**
-**> divContainer.scrollLeft = origineleScrollPositie; // Terug naar de oorspronkelijke positie scrollen**
-> console.log("Hallo");
->     // elementJobs.classList.add('hidden');
-> };
+     // divContainer.classList.remove('moveJobs');
 
- `const jobsClick = () => {
+  ```javascript
+ document.getElementById(".animationSlide").scrollLeft += 90;
+
+  divContainer.scrollleft -= 1200;
+
+ document.querySelector("animationSlide") = divContainer;
+
+  console.log("hallo");
+
+ button.style.left = '0';
+
+ divContainer.behavior = "smooth";
+
+ divContainer.scrollLeft = origineleScrollPositie; // Terug naar de oorspronkelijke positie scrollen
+
+ console.log("Hallo");
+
+ // elementJobs.classList.add('hidden');```
+
+ };
+const jobsClick = () => {
+
  //     button.style.left = '5em';
+
  //     // divContainer.classList.add('moveJobs');
  //     // console.log("tesdjsklfjasdklfa;jsjt")
  // //  divContainer.scrollright = ;
@@ -283,10 +296,8 @@ mijn code was toen dit geworden:
  // Opslaan van de oorspronkelijke scrollpositie**
  divContainer.scrollLeft +=  elementWork.offsetWidth; // Scrollen naar rechts**
  console.log(elementWork.offsetWidth);
-
-    // elementJobs.classList.remove('hidden');
+// elementJobs.classList.remove('hidden');
 };
-
 buttonJobs.addEventListener("click", jobsClick);
 buttonWork.addEventListener("click", workClick);`
 
