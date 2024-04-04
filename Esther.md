@@ -1,0 +1,337 @@
+# Esther
+
+## Mijn persoonlijke notities
+> hier informatie 
+
+## Vragen Feedbacksessie 
+>  hier informatie 
+
+## Logboek
+### Week 1
+
+
+> Tijdens deze les heb ik de formulier pagina aangemaakt. Hierbij heb ik het formulier gekoppeld aan de database. Ik heb het stappenplan in de github van de klas heel nauwkeurig gevolgd. Alles wat ik niet begreep heb ik opgezocht en meer over gelezen totdat ik heb begreep. Zo heb ik de hele code zelf geschreven en kan ik nu naast het uitleggen ook aanpassen. 
+
+https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
+https://www.altcademy.com/?ref=blog
+https://developer.mozilla.org/en-US/docs/Web/API/fetch
+
+
+### Week 4 
+> Deze week ben ik eerst begonnen met het oefenen van animaties. 
+Daarna ben ik gaan brainstormen met mijn groepje
+Daarna heb ik mijn wireframes gaan uitwerken. 
+
+> Naast de portfolio en landing pagina ben ik ook verantwoordelijk voor de toggle butten en de match knop.
+<img width="200" alt="Scherm­afbeelding 2024-03-08 om 13 04 59" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/7aed0ef7-b0b9-4824-bb33-9357c6b501f2">
+<img width="200" alt="Scherm­afbeelding 2024-03-08 om 13 04 47" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/1fcd0c40-19ea-4967-b645-d72aeac29ad9">
+<img width="200" alt="Scherm­afbeelding 2024-03-08 om 13 04 43" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/0bb6ac57-9b4a-4cbb-a340-8626d6b96d04">
+
+
+### Week 6
+> Deze week heb ik de jobs pagina gemaakt en ben ik begonnen met de match button. Ik heb geleerd van micheal hoe wanneer je position sticky, fixed en absolute gebruikt. Ook heb ik nog een paar tips gekregen van micheal: zoals bijvoorbeeld naast bij de css code ook bij de JS code goede benamingen kan opschrijven zodat je alles overzichtelijk houdt en makkelijk kan terugvinden. En hij heeft mij een tip gegeven om een extra animatie toe te voegen om het wat dynamischer over te laten komen. Ik heb in het begin van de week wel een fout gemaakt door samen met mike alle twee in de zelfde branch te gaan werken. Hierdoor was ik mijn werk kwijt geraakt. Gelukkig was ik die dag veel bezig met oefenen op code pen. Dit heeft ervoor gezorgd dat ik wat werk nog kon terug vinden en nog veel wist. 
+
+> https://www.youtube.com/watch?v=YKPkDFs5DGY&list=PLVGpQnv1Jm4yxKcPhC0p2pv0k-eulDxhy
+>https://codepen.io/Esther-Zoetelief/pen/qBwrqOB
+>https://www.w3schools.com/howto/howto_js_popup_form.asp
+>https://www.youtube.com/watch?v=ItyKJNyKQEU
+ >https://www.youtube.com/watch?v=6-QoF1qY9Bw
+https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_popup_form
+
+functie uitleg voor de animation slide
+
+Eerst heb ik gekozen voor een transform translate X methode.
+Dvm width: 200vw en display flex zette ik de twee secties naast elkaar. 
+Met een knop zorgde ik ervoor dat de JS code mbv transform translate x de secties heen en weer schoof. Ik had dit gedaan omdat je hierdoor een mooi bewegings effect kan creeëren. 
+
+Omdat ik er later achter kwam dat de transform translate x invloed had op de rest van de code omdat het dus later wordt ingeschakeld en daardoor dus geen rekening meer houdt met de z-index. Moest ik gaan veranderen. Ik kon kiezen tussen de methode: left/right, dat werkt het zelfde als voorheen alleen dan dus left en right gebruiken. Of de scroll left. Ik heb voor het laatste gekozen omdat dit ervoor zorgt dat je naast de knop ook kan scrollen met je vinger. Dit zorgt voor een grotere toegankelijkheid. Omdat het goed responsive moet blijven. De "scroll.left" functie werkte snel en gemakkelijk. Om te zorgen dat hij ook weer terug ging scrollen heb ik in JS eerst verteld wat de standaard posisite is van de section. Daarna heb ik zodra je weer terug wou gezegd dat het weer terug moet naar die positie: 
+divContainer.scrollLeft = origineleScrollPositie; // Terug naar de oorspronkelijke positie scrollen. 
+
+Uiteindelijk werkt hierdoor dus weer de z-index endus de blur, de scroll en de knoppen. 
+
+functie uitleg voor de matchknop 
+
+const height = 100;
+'${}' zorgt ervoor dat je functies makkelijk kan aanroepen, dit is de es6 methode. Dit  is makkelijker omdat je na de {} waar de functie instaat alles erachter kan typen wat dan gelijk wordt gezien js code. 
+const style = `height: ${height}px;`;
+console.log(style); // Output: height: 100px;
+
+
+Landing page
+
+Ik ben begonnen met het toevoegen van een loading page component. Dit heb ik gedaan met behulp 
+
+
+
+Code pen:
+
+
+Ik heb dit project voor het eerst gewerkt met code pen en heb daar veel van geleerd. Dit is een fijn programma omdat je er makkelijk lastige animaties over andere effecten kan uitproberen zonder dat het invloed heeft op de rest van de code. Ik vind het fijner dan andere programma's of een nieuw VSC bestand aan te maken omdat je hier makkelijk je werk kan terug zien en het automatisch op slaat. 
+
+Ook heb ik een aantal filmpjes gekeken om mij beter te verdiepen met hoe het werkt en hoe je het kan gebruiken. 
+
+
+***
+
+
+# Page transistion:
+
+***
+
+## Wat doet de transistion nou precies?
+
+Nadat ik de loading transistion heb gemaakt wou ik graag aan de slag met de page transistion. Eerst ben ik mij gaan verdiepen in hoe dat nou precies werkt. 
+
+als je een page trainsistion wilt uitvoeren moet je verschillende dingen doen: 
+
+* Zorg voor het laden en positioneren van de oude en nieuwe inhoud.
+* Animeer de oude en nieuwe staten om de transitie te creëren.
+* Voorkom dat onbedoelde gebruikersinteracties met de oude inhoud problemen veroorzaken.
+* Verwijder de oude inhoud zodra de transitie is voltooid.
+
+https://developer.mozilla.org/en-US/docs/Web/API/View_Transitions_API
+
+## Methode 1: Jquery: 
+
+### theorie van Jquery
+
+een Jquery is een bekende liberary die je kan gebruiken in JS. Het zorgt ervoor dat je makkelijk met de html kan samenwerken en de dom kan manipuleren. 
+
+Zo kan je als je Jquery gebruikt: 
+> $("roepenVanDeHtml")
+
+gemakkelijk html oproepen. Je kan daarachter gelijk met een punt aangeven wat dat element moet doen zoals bijvoorbeeld: 
+>  $(".loader").fadeIn() en $(".loader").fadeOut() 
+
+hierbij geef je het element die je gelijk uit de html roept de functie fadeIN of fadeOut. 
+Bij deze functie willen we inhoud in en uit laden. Dat kan je doen met behulp van AJAX. 
+AJAX zorgt er dus echt expliciet voor om inhoud in een pagina in en uit te laden zonder dat de pagina refreshed. Dit is anders dan JSON die wisselt gegevens uit met bijvoorbeeld een api. 
+
+
+
+Barba.js is een JavaScript-bibliotheek die wordt gebruikt voor het beheren van paginatransities in een single-page applicatie (SPA)-achtige omgeving.
+Het maakt gebruik van AJAX-technologie onder de motorkap om inhoud van de server te laden en soepel tussen pagina's te navigeren zonder de volledige pagina te vernieuwen.
+Barba.js biedt een gestructureerde manier om paginatransities te definiëren, inclusief overgangen, animaties en hooks voor het uitvoeren van aangepaste code tijdens verschillende fasen van de overgang.
+
+
+AJAX is een techniek voor het asynchroon uitwisselen van gegevens tussen een webpagina en een server zonder de hele pagina te vernieuwen.
+Het maakt gebruik van JavaScript om HTTP-verzoeken naar de server te sturen en de ontvangen gegevens te verwerken, waardoor dynamische en interactieve webpagina's mogelijk worden.
+
+
+
+
+
+Ik ging verder op onderzoek uit en vroeg tijdens een interview of ik dit zelf kon doen. Deze persoon raadde mij het af omdat het heel erg ingewikkeld was. Je moet namelijk de content dynamisch en en uit laden vertelde hij. Toch was ik erg nieuwsgierig toe hoe ver ik kon komen en hoeveel ik kon leren. 
+
+Ik ging veel artikelen lezen en kwam uiteindelijk uit op dit: 
+> https://code.tutsplus.com/how-to-load-in-and-animate-content-with-jquery--net-26t
+
+Hiervandaan heb ik mijn eigen code pen geschreven met behulp van de tutorial. Toch vond ik dat de overgang nog niet soepel genoeg was en vond ik de code niet helemaal correct geschreven hoe ik het zou schrijven. Ik wou dus verder gaan zoeken of ik een betere methode had. 
+> https://codepen.io/Esther-Zoetelief/pen/GRLypBZ
+
+Ik zocht wat tutorials en kwam bij deze uit. 
+
+> https://www.youtube.com/watch?v=l2N8Xrsg2y4
+
+In de video wordt een plugin barba gebruikt. De link heb ik opgezocht en kwam ik hieruit. 
+
+> https://unpkg.com/browse/@barba/core@2.4.0/
+
+Ik vond het lastig om te begrijpen wat ik hiermee moest doen. Ik heb wel vaker pluginss gebruikt maar weet nog niet altijd goed hoe ik het moet gebruiken. Daarom zocht ik op hoe je deze plugin moest gebruiken en kwam ik hieruit. 
+
+> https://unpkg.com/pouchdb@3.2.1/docs/_site/getting-started.html
+
+Deze link had een video erbij en liet zien hoe ik zon npm moest instaleren. Ik heb dit zorgvuldig bekeken en veel geleerd, vooral dat mensen dit 10 jaar geleden al begrepen. Maar helaas was ik nog niet heel veel verder gekomen wat ik met de barba moest doen. 
+
+> https://www.youtube.com/watch?v=-Z7UF2TuSp0&t=3002s
+
+Toen ging ik de readme lezen van de barba en kwam ik eral snel achter dat je een npm moest instaleren en een link in je script moest zetten. Ik heb in mijn terminal de npm geinstalleerd. 
+Toen ben ik de code half gaan schrijven met mijn eigen code en een paar toegevoegde tabladen. Ik kwam er al snel achter dat je beter code pen kan gebruiken zodat geen andere code je werk beinvloed aangezien we 1 css pagina hebben voor alle tabladen. 
+
+***
+
+
+# Portfolio Work side 
+
+***
+
+### Flexbox
+
+Ik heb verschillende manieren geprobeerd om mijn fotocollage te maken voordat ik uiteindelijk voor de gridmethode koos.
+
+ Eerst dacht ik aan Flexbox, dit maakt flexibele lay-outs. Ik gaf elk element de display: flex; eigenschap,
+Hierdoor werden mijn afbeeldingen buiten het scherm weergegeven als er niet genoeg ruimte was, wat resulteerde in een rommelige lay-out.
+
+bij nader onderzoek ben ik erachter gekomen dat je met flex-wrap toe te voegen om ervoor te zorgt dat de elementen zich aanpasten aan verschillende schermformaten. Ik ben nu blij met de keuze die ik heb gemaakt, maar kan dit zeker gebruiken voor de volgende keer.
+
+
+
+
+> section {
+>   display: flex;
+> }
+
+> figure {
+>   margin: 10px; /* Ruimte tussen de figuren */
+> }
+
+
+
+### Floats 
+Vervolgens experimenteerde ik met floats, In veel artikelen stond dat dit een oudere techniek is maar nog steeds bruikbaar. Ik probeerde de figuren naast elkaar te laten drijven door de float: left; eigenschap toe te voegen, maar toen ik elke figuur een breedte van 50% gaf, overlapten ze elkaar deels en leken ze niet goed naast elkaar te passen. Het zorgde voor een rommelige en onduidelijke lay-out die niet aan mijn verwachtingen voldeed.
+
+
+
+> figure {
+>   float: left;
+>   width: 50%; /* Elke figuur neemt 50% van de beschikbare breedte in beslag */
+>   margin: 10px; /* Ruimte tussen de figuren */
+> }
+
+### Posistion absolute
+Daarna overwoog ik absolute positionering, omdat je hiermee precies alles kan bepalen over de positie van elk element. Maar ik merkte al snel dat het beheren van de responsiviteit en het voorkomen van overlap een groot probleem was. Bovendien vereiste het veel extra werk om ervoor te zorgen dat de afbeeldingen goed werden weergegeven op verschillende schermformaten mbv mediaquery's , wat erg tijdrovend en complex was.
+
+
+
+> section {
+>   position: relative;
+> }
+
+> figure {
+>   position: absolute;
+>   top: 0;
+>   left: 0;
+> }
+
+### Conclusie keuze display grid
+
+Uiteindelijk besloot ik dat de gridmethode de meest geschikte optie was voor mijn fotocollage. Het biedt de perfecte balans tussen flexibiliteit en responsiviteit, waardoor ik mijn afbeeldingen gemakkelijk kon ordenen en de lay-out op een consistente manier kon beheren op verschillende apparaten. Met grid kan ik de grootte, positie en volgorde van mijn afbeeldingen nauwkeurig bepalen, waardoor ik een goeie collage kon maken. 
+
+
+
+>  .work section:nth-of-type(2) {
+>     display: grid;
+>     grid-template-columns: repeat(9, 1fr);
+>     grid-template-rows: repeat(20, 0.15fr);
+
+> }
+
+> .work section:nth-of-type(2) figure:nth-of-type(1) {
+>     grid-area: 1 / 1 / 5 / 7;
+>  
+>     object-fit: cover;
+> }
+
+> .work section:nth-of-type(2) figure:nth-of-type(2) {
+>     grid-area: 6 / 5 / 10 / 14;
+>    
+> }
+
+> .work section:nth-of-type(2) figure:nth-of-type(3) {
+>     grid-area: 8 / 1 / 12 / 4;
+>    
+> }
+
+## Hover met tekst 
+> https://bennettfeely.com/clippy/
+
+
+***
+
+#Scrol functie portfolio pagina
+
+Ik heb voor scrollen gekozen omdat de transform translate x & y voor fouten zorgde in mijn code. Het was niet semantisch en beschadigde andere stukken van mijn code. Hierdoor werkte het scroll functie ook niet voor telefoon gebruik. 
+
+***
+
+## Scroll methodes
+
+***
+
+Eerst heb ik samen met micheal gekeken naar een goede oplossing. Hij stuurde deze link: 
+https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollLeft
+
+mijn code was toen dit geworden: 
+
+**> let origineleScrollPositie = 0;**
+
+> const workClick = () => {
+>     button.style.left = '0';
+>     // divContainer.classList.remove('moveJobs');
+> //   document.getElementById(".animationSlide").scrollLeft += 90;
+> //   divContainer.scrollleft -= 1200;
+> // document.querySelector("animationSlide") = divContainer;
+> //   console.log("hallo");
+**> button.style.left = '0';**
+**> divContainer.behavior = "smooth";**
+**> divContainer.scrollLeft = origineleScrollPositie; // Terug naar de oorspronkelijke positie scrollen**
+> console.log("Hallo");
+>     // elementJobs.classList.add('hidden');
+> };
+
+> const jobsClick = () => {
+> //     button.style.left = '5em';
+> //     // divContainer.classList.add('moveJobs');
+> //     // console.log("tesdjsklfjasdklfa;jsjt")
+> // //  divContainer.scrollright = ;
+> // divContainer.scrollLeft += 1400;
+> // // .animationSlide = divContainer;
+> //   console.log("doei");
+> button.style.left = '5em';
+**> origineleScrollPositie = divContainer.scrollLeft;**
+**> // divContainer.behavior = "smooth"; **
+**> // Opslaan van de oorspronkelijke scrollpositie**
+**> divContainer.scrollLeft +=  elementWork.offsetWidth; // Scrollen naar rechts**
+> console.log(elementWork.offsetWidth);
+
+>     // elementJobs.classList.remove('hidden');
+> };
+
+buttonJobs.addEventListener("click", jobsClick);
+buttonWork.addEventListener("click", workClick);
+
+
+De behaviour smooth methode werkte niet. Dat wou ik graag oplossen dus ik ging meer onderzoeken. Uiteindelijk had ik onderzocht dat je naast de scroll left ook andere manieren had om te zorgen dat het van links naar rechts gaat. 
+
+verschillende functies: 
+
+scrollIntoView(): Deze functie gebruik je  wanneer je een element volledig op je scherm wilt laten verschijnen. Het  zorgt ervoor dat het element zichtbaar wordt. Een nadeel is dat  het soms lastig zijn omdat je niet exact kunt voorspellen waar op het scherm het element zal verschijnen. Deze manier is net zoals display flex waarmee je iets kan positioneren naar verschillende kanten. Je kan hier ook true en false voor gebruiken om het dus heen en weer te laten gaan. 
+
+> const element = document.getElementById("box");
+
+> element.scrollIntoView();
+> element.scrollIntoView(false);
+> element.scrollIntoView({ block: "end" });
+> element.scrollIntoView({ behavior: "smooth", block: "end", inline: "nearest" });
+
+> https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollIntoView
+
+Ik heb op codepen opgezocht hoe andere dit gebruikte: 
+
+> https://codepen.io/jonkab/pen/zYXYBXW
+> https://codepen.io/Esther-Zoetelief/pen/ZEZrYBq
+> https://codepen.io/gregrickaby/pen/abqRMvR
+
+
+scrollTo(): Met deze methode kun je nauwkeurig scrollen naar een specifieke positie, zowel horizontaal als verticaal. Het is handig als je echt specifiek wilt zijn over waar je naartoe wilt scrollen. Het het kost meer werk dan scrollIntoView(), maar het geeft wel meer controle. Ik denk dat dit een soort position absolute is waarmee je gewoon met pixels of andere maten het precies afmeet. 
+
+ `scroll(x-coord, y-coord)
+ scroll(options)`
+
+> <https://developer.mozilla.org/en-US/docs/Web/API/Window/scroll>
+
+scrollLeft: Als je alleen horizontaal wilt scrollen, is dit de methode die je moet gebruiken. Het is zeer specifiek voor horizontaal scrollen. Het enige nadeel is dat het alleen werkt voor horizontaal scrollen en niet voor verticaal scrollen.
+> https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollLeft
+
+
+
+
+
+
+
+
+
+
+## transform translate
+
+## left & right 
