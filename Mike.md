@@ -3,8 +3,8 @@
 
 ### Vragen Feedbacksessie 
 1 Maart
- Hoe ver zouden we nu eigenlijk al moeten zijn?
- Account aanmaken maar wat zou in ons concept nog meer backend zijn waar we aan kunnen werken?
+ 1. Hoe ver zouden we nu eigenlijk al moeten zijn?
+ 2. Account aanmaken maar wat zou in ons concept nog meer backend zijn waar we aan kunnen werken?
 
 ## A. Oriënteren en begrijpen
 ### Multer
