@@ -25,9 +25,26 @@ Het is superbelangrijk dat die foto's veilig worden geüpload en bewaard, toch? 
 ![](https://private-user-images.githubusercontent.com/144062046/317011917-72422757-e165-471a-b152-7dd8796270f8.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTIyNzAwNDksIm5iZiI6MTcxMjI2OTc0OSwicGF0aCI6Ii8xNDQwNjIwNDYvMzE3MDExOTE3LTcyNDIyNzU3LWUxNjUtNDcxYS1iMTUyLTdkZDg3OTYyNzBmOC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNDA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDQwNFQyMjI5MDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0xMDFiZGEwMjA3ODUwZDE3NzY3MTE3MDI4MmZlYzczOGJlYjUwZThjNGRmNDBkN2NlNjU0ZDBlN2Q4MmM4MzRmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.18eS0JELwEcyaXrIj8XuJHjViKxNnktlNxkK5jclFUQ)
 
 
+## B. Verbeelden en conceptualiseren
+### Brainstorming items van mijn team
+* Vakantie land / maatje vinden
+* Recept zoeken op basis van voorkeuren en ingrediënten
+* Passende film voor jou en je vrienden
 
+### Mijn inbreng
+* Platform voor gepassioneerde ontwerpers die elkaar kunnen helpen en ondersteunen in het vinden en doen van opdrachten voor grote klanten, om zo gezamelijke individueel te groeien.
 
+> Na wat brianstorming heb ik de volgende tekst voor ons concept uitgeschreven (een wat commercieler stukje)
 
+Bent u een gepassioneerde ontwerper die op zoek is naar nieuwe mogelijkheden om uw talent te laten zien en uw portfolio uit te breiden? Stel je voor dat je een wereld van creatieve samenwerking binnen handbereik hebt, waar designers elkaar ondersteunen en inspireren. Maak kennis met SPARK - dé app die ontwerpers samenbrengt voor grensverleggende projecten en ongekende groeikansen.
+
+SPARK is de ultieme ontmoetingsplaats voor ontwerpers van alle niveaus en disciplines. Meld je aan en ontdek een levendige gemeenschap van gelijkgestemde creatievelingen die klaar staan om hun vaardigheden te delen en samen te werken aan prachtige kansen/projecten. Of je nu een ervaren professional bent die op zoek is naar nieuwe uitdagingen of een beginnende ontwerper die wil leren en groeien, je vindt hier altijd een plek om je talent te laten schitteren.
+
+Met SPARK kunt u uw eigen portfolio gemakkelijk beheren en presenteren aan een groot publiek van potentiele samenwerkingspartners (designers) en met één druk op de knop kun je je profiel delen op andere kanalen om zo potentiële klanten te bereiken. Laat uw creatieve werk schitteren op uw persoonlijke portfolio-pagina en laat anderen kennismaken met uw unieke stijl en expertise. Of het nu gaat om grafisch ontwerp, illustratie, webdesign of iets daartussenin, uw portfolio zal zeker opvallen. Wij zorgen er wel voor dat andere jouw werk te zien krijgen.
+
+Ontdek een eindeloze stroom van inspiratie op de "Voor Jou" pagina van Spark. Blader door boeiende portfolio-items van andere ontwerpers en laat je creativiteit de vrije loop terwijl je nieuwe ideeën opdoet en trends ontdekt. En wie weet, misschien kom je wel een project tegen dat perfect aansluit bij jouw vaardigheden en interesses, of (nog beter) andersom. Misschien wordt jij wel benaderd.
+
+> Platformen die mij geholpen hebben, ter inspiratie: TikTok, Cosmos.so, Indeed, Unsplash & LinkedIn.
 
 -
 
