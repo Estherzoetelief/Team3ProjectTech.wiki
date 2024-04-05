@@ -9,6 +9,8 @@ Multer is echt handig als je bezig met afbeeldingen afhandelen, je upload gemakk
 
 Het is superbelangrijk dat die foto's veilig worden geüpload en bewaard, toch? Nou, daar komt Multer best wel van pas. Het zorgt ervoor dat het uploaden van foto's soepel verloopt en dat ze op een veilige manier worden opgeslagen. Dus, hoewel Ivo twijfels had, blijkt uit mijn onderzoek dat Multer eigenlijk best cool is en perfect voor ons project.
 
+> Video die mij geholpen heeft: [Video van James Q.Q.](https://youtu.be/i8yxx6V9UdM?si=0QGKxvDjHXEsp_8B)
+
 ![](https://private-user-images.githubusercontent.com/144062046/317011917-72422757-e165-471a-b152-7dd8796270f8.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTIyNzAwNDksIm5iZiI6MTcxMjI2OTc0OSwicGF0aCI6Ii8xNDQwNjIwNDYvMzE3MDExOTE3LTcyNDIyNzU3LWUxNjUtNDcxYS1iMTUyLTdkZDg3OTYyNzBmOC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNDA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDQwNFQyMjI5MDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0xMDFiZGEwMjA3ODUwZDE3NzY3MTE3MDI4MmZlYzczOGJlYjUwZThjNGRmNDBkN2NlNjU0ZDBlN2Q4MmM4MzRmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.18eS0JELwEcyaXrIj8XuJHjViKxNnktlNxkK5jclFUQ)
 
 
