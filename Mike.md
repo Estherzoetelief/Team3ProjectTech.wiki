@@ -11,6 +11,17 @@ Het is superbelangrijk dat die foto's veilig worden geüpload en bewaard, toch? 
 
 > Video die mij geholpen heeft: [Video van James Q.Q.](https://youtu.be/i8yxx6V9UdM?si=0QGKxvDjHXEsp_8B)
 
+
+#### Mijn voordelige punten van Multer
+
+* Bestandsuploadfunctionaliteit: Multer maakt het gemakkelijk om bestanden te uploaden vanuit HTML-formulieren naar je Node.js-server. Dit is handig als je een applicatie ontwikkelt waar gebruikers afbeeldingen, video's of andere soorten bestanden moeten kunnen uploaden.
+
+* Beheer van bestandsuploads: Multer biedt handige opties voor het beheren van bestandsuploads, zoals het specificeren van de bestemming waar de bestanden moeten worden opgeslagen, het instellen van bestandsnamen en het limiteren van de grootte van uploads. Dit helpt bij het organiseren en beheren van de geüploade bestanden op je server.
+
+* Validatie en beveiliging: Multer biedt mogelijkheden voor het valideren van geüploade bestanden, zoals het controleren van het bestandstype of het uitvoeren van aangepaste validaties. Dit helpt bij het waarborgen van de integriteit en veiligheid van de geüploade bestanden.
+
+* Middleware-functionaliteit: Multer kan eenvoudig worden geïntegreerd als middleware in je Express.js-applicatie, waardoor het naadloos kan worden toegepast binnen je bestaande serverlogica.
+
 ![](https://private-user-images.githubusercontent.com/144062046/317011917-72422757-e165-471a-b152-7dd8796270f8.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTIyNzAwNDksIm5iZiI6MTcxMjI2OTc0OSwicGF0aCI6Ii8xNDQwNjIwNDYvMzE3MDExOTE3LTcyNDIyNzU3LWUxNjUtNDcxYS1iMTUyLTdkZDg3OTYyNzBmOC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNDA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDQwNFQyMjI5MDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0xMDFiZGEwMjA3ODUwZDE3NzY3MTE3MDI4MmZlYzczOGJlYjUwZThjNGRmNDBkN2NlNjU0ZDBlN2Q4MmM4MzRmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.18eS0JELwEcyaXrIj8XuJHjViKxNnktlNxkK5jclFUQ)
 
 
