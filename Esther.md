@@ -32,16 +32,7 @@ Daarna heb ik mijn wireframes gaan uitwerken.
  >https://www.youtube.com/watch?v=6-QoF1qY9Bw
 https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_popup_form
 
-functie uitleg voor de animation slide
 
-Eerst heb ik gekozen voor een transform translate X methode.
-Dvm width: 200vw en display flex zette ik de twee secties naast elkaar. 
-Met een knop zorgde ik ervoor dat de JS code mbv transform translate x de secties heen en weer schoof. Ik had dit gedaan omdat je hierdoor een mooi bewegings effect kan creeëren. 
-
-Omdat ik er later achter kwam dat de transform translate x invloed had op de rest van de code omdat het dus later wordt ingeschakeld en daardoor dus geen rekening meer houdt met de z-index. Moest ik gaan veranderen. Ik kon kiezen tussen de methode: left/right, dat werkt het zelfde als voorheen alleen dan dus left en right gebruiken. Of de scroll left. Ik heb voor het laatste gekozen omdat dit ervoor zorgt dat je naast de knop ook kan scrollen met je vinger. Dit zorgt voor een grotere toegankelijkheid. Omdat het goed responsive moet blijven. De "scroll.left" functie werkte snel en gemakkelijk. Om te zorgen dat hij ook weer terug ging scrollen heb ik in JS eerst verteld wat de standaard posisite is van de section. Daarna heb ik zodra je weer terug wou gezegd dat het weer terug moet naar die positie: 
-divContainer.scrollLeft = origineleScrollPositie; // Terug naar de oorspronkelijke positie scrollen. 
-
-Uiteindelijk werkt hierdoor dus weer de z-index endus de blur, de scroll en de knoppen. 
 
 functie uitleg voor de matchknop 
 
@@ -87,14 +78,15 @@ Ook heb ik een aantal filmpjes gekeken om mij beter te verdiepen met hoe het wer
 
 Ik ben begonnen met het toevoegen van een loading page component. Dit heb ik gedaan met behulp 
 
-##Form component
+## Form component
 
-##Faqs component 
+## FAQs component 
 
 ### onderzoek 
 
 ### Resultaat 
 
+```Javascript 
 document.addEventListener("DOMContentLoaded", function () {
   var toggles = document.querySelectorAll(".ladingPageFaqs_faq__question-toggle");
   var answers = document.querySelectorAll(".ladingPageFaqs_faq__answer");
@@ -120,6 +112,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 });
+```
 
 
 ### conclusie ontwerp keuzes 
@@ -303,6 +296,16 @@ Uiteindelijk besloot ik dat de gridmethode de meest geschikte optie was voor mij
 
 #Scrol functie portfolio pagina
 
+Dit component heeft mij veel moeite en denkwerk gekost maar dat vond ik 
+
+>Eerst heb ik gekozen voor een transform translate X methode.
+Dvm width: 200vw en display flex zette ik de twee secties naast elkaar. 
+Met een knop zorgde ik ervoor dat de JS code mbv transform translate x de secties heen en weer schoof. Ik had dit gedaan omdat je hierdoor een mooi bewegings effect kan creeëren. 
+
+>Omdat ik er later achter kwam dat de transform translate x invloed had op de rest van de code omdat het dus later wordt ingeschakeld en daardoor dus geen rekening meer houdt met de z-index. Moest ik gaan veranderen. Ik kon kiezen tussen de methode: left/right, dat werkt het zelfde als voorheen alleen dan dus left en right gebruiken. Of de scroll left. Ik heb voor het laatste gekozen omdat dit ervoor zorgt dat je naast de knop ook kan scrollen met je vinger. Dit zorgt voor een grotere toegankelijkheid. Omdat het goed responsive moet blijven. De "scroll.left" functie werkte snel en gemakkelijk. Om te zorgen dat hij ook weer terug ging scrollen heb ik in JS eerst verteld wat de standaard posisite is van de section. Daarna heb ik zodra je weer terug wou gezegd dat het weer terug moet naar die positie: 
+divContainer.scrollLeft = origineleScrollPositie; // Terug naar de oorspronkelijke positie scrollen. 
+Uiteindelijk werkt hierdoor dus weer de z-index endus de blur, de scroll en de knoppen. 
+
 Ik heb voor scrollen gekozen omdat de transform translate x & y voor fouten zorgde in mijn code. Het was niet semantisch en beschadigde andere stukken van mijn code. Hierdoor werkte het scroll functie ook niet voor telefoon gebruik. 
 
 ***
@@ -310,6 +313,12 @@ Ik heb voor scrollen gekozen omdat de transform translate x & y voor fouten zorg
 ## Scroll methodes
 
 ***
+
+
+## transform translate
+
+
+## left & right 
 
 Eerst heb ik samen met micheal gekeken naar een goede oplossing. Hij stuurde deze link: 
 https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollLeft
@@ -362,6 +371,25 @@ De behaviour smooth methode werkte niet. Dat wou ik graag oplossen dus ik ging m
 
 ***
 
+## scrollTo()
+
+> Met deze methode kun je nauwkeurig scrollen naar een specifieke positie, zowel horizontaal als verticaal. Het is handig als je echt specifiek wilt zijn over waar je naartoe wilt scrollen. Het het kost meer werk dan scrollIntoView(), maar het geeft wel meer controle. Ik denk dat dit een soort position absolute is waarmee je gewoon met pixels of andere maten het precies afmeet. 
+
+
+```Javascript
+scroll(x-coord, y-coord)
+ scroll(options)
+```
+
+> <https://developer.mozilla.org/en-US/docs/Web/API/Window/scroll>
+
+## scrollLeft
+
+> Als je alleen horizontaal wilt scrollen, is dit de methode die je moet gebruiken. Het is zeer specifiek voor horizontaal scrollen. Het enige nadeel is dat het alleen werkt voor horizontaal scrollen en niet voor verticaal scrollen. 
+
+> https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollLeft
+
+
 
 ## scrollIntoView()
 
@@ -402,31 +430,6 @@ btn.addEventListener('click', function () {
     el.scrollIntoView({behavior: 'smooth'});
 });
 
-
-
-## scrollTo()
-
-> Met deze methode kun je nauwkeurig scrollen naar een specifieke positie, zowel horizontaal als verticaal. Het is handig als je echt specifiek wilt zijn over waar je naartoe wilt scrollen. Het het kost meer werk dan scrollIntoView(), maar het geeft wel meer controle. Ik denk dat dit een soort position absolute is waarmee je gewoon met pixels of andere maten het precies afmeet. 
-
-
-```Javascript
-scroll(x-coord, y-coord)
- scroll(options)
-```
-
-> <https://developer.mozilla.org/en-US/docs/Web/API/Window/scroll>
-
-## scrollLeft
-
-> Als je alleen horizontaal wilt scrollen, is dit de methode die je moet gebruiken. Het is zeer specifiek voor horizontaal scrollen. Het enige nadeel is dat het alleen werkt voor horizontaal scrollen en niet voor verticaal scrollen.
-
-> https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollLeft
-
-
-## transform translate
-
-
-## left & right 
 
 ***
 
