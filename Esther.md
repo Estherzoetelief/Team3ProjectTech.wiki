@@ -1,8 +1,8 @@
 # Esther
 
-## Logboek
-### Week 1
+# Extra oefenen en lesstof: 
 
+# Formulier aanmaken en fetchen met een data base 
 
 > Tijdens deze les heb ik de formulier pagina aangemaakt. Hierbij heb ik het formulier gekoppeld aan de database. Ik heb het stappenplan in de github van de klas heel nauwkeurig gevolgd. Alles wat ik niet begreep heb ik opgezocht en meer over gelezen totdat ik heb begreep. Zo heb ik de hele code zelf geschreven en kan ik nu naast het uitleggen ook aanpassen. 
 
@@ -10,8 +10,8 @@ https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
 https://www.altcademy.com/?ref=blog
 https://developer.mozilla.org/en-US/docs/Web/API/fetch
 
+# Toggle animaties
 
-### Week 4 
 > Deze week ben ik eerst begonnen met het oefenen van animaties. 
 Daarna ben ik gaan brainstormen met mijn groepje
 Daarna heb ik mijn wireframes gaan uitwerken. 
@@ -22,24 +22,26 @@ Daarna heb ik mijn wireframes gaan uitwerken.
 <img width="200" alt="Scherm­afbeelding 2024-03-08 om 13 04 43" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/0bb6ac57-9b4a-4cbb-a340-8626d6b96d04">
 
 
+
+## Logboek
+
+In mijn logboek heb ik alles per component uitgelegd. Dit omdat je zo het hele proces zit waar ik soms wel weken mee bezig ben van een klein stuk code. Het geeft meer logica en overzicht dan het per week te doen. In de competentie verslag zijn de informatie stukken tekst van de componenten op gesplitst en over verschillende competenties verdeeld. 
+
+
+
+
+
+
+
+
+# Feedback en verbetering 
+
+Feedback van: Micheal
+
+> Ik heb geleerd van micheal hoe wanneer je position sticky, fixed en absolute gebruikt. Ook heb ik nog een paar tips gekregen van micheal: zoals bijvoorbeeld naast bij de css code ook bij de JS code goede benamingen kan opschrijven zodat je alles overzichtelijk houdt en makkelijk kan terugvinden. En hij heeft mij een tip gegeven om een extra animatie toe te voegen om het wat dynamischer over te laten komen. Ik heb in het begin van de week wel een fout gemaakt door samen met mike alle twee in de zelfde branch te gaan werken. Hierdoor was ik mijn werk kwijt geraakt. Gelukkig was ik die dag veel bezig met oefenen op code pen. Dit heeft ervoor gezorgd dat ik wat werk nog kon terug vinden en nog veel wist. 
+
 ### Week 6
-> Deze week heb ik de jobs pagina gemaakt en ben ik begonnen met de match button. Ik heb geleerd van micheal hoe wanneer je position sticky, fixed en absolute gebruikt. Ook heb ik nog een paar tips gekregen van micheal: zoals bijvoorbeeld naast bij de css code ook bij de JS code goede benamingen kan opschrijven zodat je alles overzichtelijk houdt en makkelijk kan terugvinden. En hij heeft mij een tip gegeven om een extra animatie toe te voegen om het wat dynamischer over te laten komen. Ik heb in het begin van de week wel een fout gemaakt door samen met mike alle twee in de zelfde branch te gaan werken. Hierdoor was ik mijn werk kwijt geraakt. Gelukkig was ik die dag veel bezig met oefenen op code pen. Dit heeft ervoor gezorgd dat ik wat werk nog kon terug vinden en nog veel wist. 
 
-> https://www.youtube.com/watch?v=YKPkDFs5DGY&list=PLVGpQnv1Jm4yxKcPhC0p2pv0k-eulDxhy
->https://codepen.io/Esther-Zoetelief/pen/qBwrqOB
->https://www.w3schools.com/howto/howto_js_popup_form.asp
->https://www.youtube.com/watch?v=ItyKJNyKQEU
- >https://www.youtube.com/watch?v=6-QoF1qY9Bw
-https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_popup_form
-
-
-
-functie uitleg voor de matchknop 
-
-const height = 100;
-'${}' zorgt ervoor dat je functies makkelijk kan aanroepen, dit is de es6 methode. Dit  is makkelijker omdat je na de {} waar de functie instaat alles erachter kan typen wat dan gelijk wordt gezien js code. 
-const style = `height: ${height}px;`;
-console.log(style); // Output: height: 100px;
 
 ## Code pen:
 
@@ -51,8 +53,6 @@ Ook heb ik een aantal filmpjes gekeken om mij beter te verdiepen met hoe het wer
 
 
 
-***
-
 
 ***
 
@@ -60,31 +60,35 @@ Ook heb ik een aantal filmpjes gekeken om mij beter te verdiepen met hoe het wer
 
 ***
 
-***
-
-
-
-
-
-
-
-***
-
 # Landing page
 
 ***
 
-##loading page 
+# loading page 
+
+## Idee en visualisatie 
+
+## onderzoek 
+
+## Prototypen en itereren
+
+## Resultaat 
+
+## beargumenteren ontwerp en codeer keuzes. 
 
 Ik ben begonnen met het toevoegen van een loading page component. Dit heb ik gedaan met behulp 
 
-## Form component
+*** 
 
-## FAQs component 
+# Form component
 
-### onderzoek 
+## Idee en visualisatie 
 
-### Resultaat 
+## onderzoek 
+
+## Prototypen en itereren
+
+## Resultaat 
 
 ```Javascript 
 document.addEventListener("DOMContentLoaded", function () {
@@ -114,27 +118,38 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 ```
 
-
-### conclusie ontwerp keuzes 
-
-
-
-
-
-
-
-
-
-
-# Page transistion:
+## beargumenteren ontwerp en codeer keuzes. 
 
 ***
 
-## Wat doet de transistion nou precies?
+# FAQs component 
+
+## Idee en visualisatie 
+
+## onderzoek 
+
+## Prototypen en itereren
+
+## Resultaat 
+
+## beargumenteren ontwerp en codeer keuzes. 
+
+***
+
+# Page transistion:
+
+
+## Idee en visualisatie 
+
+> Mijn idee was om de website een geheel nog meer te maken. Hiervoor heb ik al de loading page gemaakt en heb ik daar een animatie gemaakt. Om meer consistentie te behalen en dus je als gebruiker meer de look en feel van onze huisstijl wil geven wou ik dit toevoegen tussen de pagina's door. Het zelfde effect met de bewegende rechthoeken die na elkaar omhoog gaan. 
+
+## onderzoek 
+
+### Wat doet de transistion nou precies?
 
 > Nadat ik de loading transistion heb gemaakt wou ik graag aan de slag met de page transistion. Eerst ben ik mij gaan verdiepen in hoe dat nou precies werkt. 
 
-### als je een page trainsistion wilt uitvoeren moet je verschillende dingen doen: 
+### Eisen van een goeie werkende page transistion: 
 
 > * Zorg voor het laden en positioneren van de oude en nieuwe inhoud.
 > * Animeer de oude en nieuwe staten om de transitie te creëren.
@@ -142,8 +157,6 @@ document.addEventListener("DOMContentLoaded", function () {
 > * Verwijder de oude inhoud zodra de transitie is voltooid.
 
 Bron: https://developer.mozilla.org/en-US/docs/Web/API/View_Transitions_API
-
-## Methode 1: Jquery: 
 
 ### theorie van Jquery
 
@@ -161,23 +174,25 @@ Bron: https://developer.mozilla.org/en-US/docs/Web/API/View_Transitions_API
  $(".loader").fadeIn() en $(".loader").fadeOut() 
 ```
 
+
 > hierbij geef je het element die je gelijk uit de html roept de functie fadeIN of fadeOut. 
 Bij deze functie willen we inhoud in en uit laden. Dat kan je doen met behulp van AJAX. 
 AJAX zorgt er dus echt expliciet voor om inhoud in een pagina in en uit te laden zonder dat de pagina refreshed. Dit is anders dan JSON die wisselt gegevens uit met bijvoorbeeld een api. 
 
 
 
-## Barba.js
+### Barba.js
 > is een JavaScript-bibliotheek die wordt gebruikt voor het beheren van paginatransities in een single-page applicatie (SPA)-achtige omgeving.
 Het maakt gebruik van AJAX-technologie onder de motorkap om inhoud van de server te laden en soepel tussen pagina's te navigeren zonder de volledige pagina te vernieuwen.
 Barba.js biedt een gestructureerde manier om paginatransities te definiëren, inclusief overgangen, animaties en hooks voor het uitvoeren van aangepaste code tijdens verschillende fasen van de overgang.
 
 
-## AJAX 
+### AJAX 
 > is een techniek voor het asynchroon uitwisselen van gegevens tussen een webpagina en een server zonder de hele pagina te vernieuwen.
 Het maakt gebruik van JavaScript om HTTP-verzoeken naar de server te sturen en de ontvangen gegevens te verwerken, waardoor dynamische en interactieve webpagina's mogelijk worden.
 
 
+## Prototypen en itereren
 
 ### Stappenplan met onderzoek: 
 
@@ -200,6 +215,26 @@ https://unpkg.com/browse/@barba/core@2.4.0/
 > 8. Deze link had een video erbij en liet zien hoe ik zon npm moest instaleren. Ik heb dit zorgvuldig bekeken en veel geleerd, vooral dat mensen dit 10 jaar geleden al begrepen. Maar helaas was ik nog niet heel veel verder gekomen wat ik met de barba moest doen.  https://www.youtube.com/watch?v=-Z7UF2TuSp0&t=3002s
 
 > 9. Toen ging ik de readme lezen van de barba en kwam ik eral snel achter dat je een npm moest instaleren en een link in je script moest zetten. Ik heb in mijn terminal de npm geinstalleerd. Toen ben ik de code half gaan schrijven met mijn eigen code en een paar toegevoegde tabladen. Ik kwam er al snel achter dat je beter code pen kan gebruiken zodat geen andere code je werk beinvloed aangezien we 1 css pagina hebben voor alle tabladen. 
+
+
+> Ik heb twee kleine redenen waarom het niet meer is gelukt:
+> Ik kon nergens vinden hoe je een tweede codepen html pagina kon aanmaken. Ik heb echt een uur gezoct. En ik werk het liefst met codepen. Maar ik kon het dus niet vinden. En als je dus geen twee verschillende pagina's hebt kan je ook niet goed experimenteren. 
+
+
+## Resultaat 
+
+> Helaas is het resultaat niet meer terug gekomen in de website. Ik heb hiervoor gekozen omdat ik mijn prioriteiten eerst wou leggen op het helemaal afmaken van alle nodige buttons en andere belangrijke formulieren of elementen. 
+Wel kan je mijn probeersels hier terug zien in codepen: 
+
+https://codepen.io/Esther-Zoetelief/pen/GRLypBZ
+
+
+## beargumenteren ontwerp en codeer keuzes. 
+
+
+> Als ik het verder ga uitwerken ga ik zeker kiezen om met BARBA plugin te werken. Dit zorgt ervoor dat je veel minder zelf na hoeft te denken over het manipuleren van de dom en het in en uit laden van de content. Deze plugin neemt met behulp van AJAX een groot deel reken en denkwerk van je over en gaat er dus sowieso niks mis in dat gedeelte. 
+
+
 
 ***
 
@@ -436,6 +471,24 @@ btn.addEventListener('click', function () {
 #Portfolio page Jobs side
 
 #Matchbutton 
+
+> Deze week heb ik de jobs pagina gemaakt en ben ik begonnen met de match button. 
+
+> https://www.youtube.com/watch?v=YKPkDFs5DGY&list=PLVGpQnv1Jm4yxKcPhC0p2pv0k-eulDxhy
+>https://codepen.io/Esther-Zoetelief/pen/qBwrqOB
+>https://www.w3schools.com/howto/howto_js_popup_form.asp
+>https://www.youtube.com/watch?v=ItyKJNyKQEU
+ >https://www.youtube.com/watch?v=6-QoF1qY9Bw
+https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_popup_form
+
+
+
+functie uitleg voor de matchknop 
+
+const height = 100;
+'${}' zorgt ervoor dat je functies makkelijk kan aanroepen, dit is de es6 methode. Dit  is makkelijker omdat je na de {} waar de functie instaat alles erachter kan typen wat dan gelijk wordt gezien js code. 
+const style = `height: ${height}px;`;
+console.log(style); // Output: height: 100px;
 
 Samenwerken: 
 
