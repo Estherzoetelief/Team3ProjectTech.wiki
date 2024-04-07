@@ -119,6 +119,11 @@ Toen liep ik Donderdag (dag 4) tegen het probleem aan. Dat mijn multer functiona
 <img width="867" alt="Back-enders project tech B3 image (1)" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/d9822e52-a634-4ebe-8f88-28e6aae005e3">
 
 ### Week 7
+Inmiddels heb ik redelijke kennis en ervaring met multer (vooral minder leuke ervaringen). Ik ben een dag flink vroeg naar school gegaan. Oortjes in en knallen. Ik heb op papier gezet wat ik constateerde als fouten (om zo mezelf eens goed in alle rust uit te leggen wat er nou fout ging en dat gaf mezelf eigenlijk steeds weer mooie inzichten en mogelijkheden - hier mijn notaties van de dag)
+
+![IMG_0678](https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/dbe870ae-7803-4154-8ee3-b6ba0e737631)
+
+
 Ik heb meegeholpen in het mergen. Niels deed grotendeels het werk en ik assisteerde. Heb kunnen helpen met diepe errors om er samen uit te komen. Samen speelden wij eigenlijk een vrij grote belangrijke rol in dit project. Deze week was nodig om alles bijeen te brengen en alle puntjes op de i te zetten.
 
 Ik heb een linter over alle JS files heen gehaald.
