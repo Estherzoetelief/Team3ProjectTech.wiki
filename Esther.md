@@ -1,11 +1,5 @@
 # Esther
 
-## Mijn persoonlijke notities
-> hier informatie 
-
-## Vragen Feedbacksessie 
->  hier informatie 
-
 ## Logboek
 ### Week 1
 
@@ -56,14 +50,7 @@ const height = 100;
 const style = `height: ${height}px;`;
 console.log(style); // Output: height: 100px;
 
-
-Landing page
-
-Ik ben begonnen met het toevoegen van een loading page component. Dit heb ik gedaan met behulp 
-
-
-
-Code pen:
+## Code pen:
 
 
 Ik heb dit project voor het eerst gewerkt met code pen en heb daar veel van geleerd. Dit is een fijn programma omdat je er makkelijk lastige animaties over andere effecten kan uitproberen zonder dat het invloed heeft op de rest van de code. Ik vind het fijner dan andere programma's of een nieuw VSC bestand aan te maken omdat je hier makkelijk je werk kan terug zien en het automatisch op slaat. 
@@ -71,7 +58,36 @@ Ik heb dit project voor het eerst gewerkt met code pen en heb daar veel van gele
 Ook heb ik een aantal filmpjes gekeken om mij beter te verdiepen met hoe het werkt en hoe je het kan gebruiken. 
 
 
+
+
 ***
+
+
+***
+
+# Componenten uitleg 
+
+***
+
+***
+
+
+
+
+
+
+
+***
+
+# Landing page
+
+***
+
+
+Ik ben begonnen met het toevoegen van een loading page component. Dit heb ik gedaan met behulp 
+
+
+
 
 
 # Page transistion:
@@ -96,32 +112,39 @@ https://developer.mozilla.org/en-US/docs/Web/API/View_Transitions_API
 ### theorie van Jquery
 
 een Jquery is een bekende liberary die je kan gebruiken in JS. Het zorgt ervoor dat je makkelijk met de html kan samenwerken en de dom kan manipuleren. 
-
 Zo kan je als je Jquery gebruikt: 
-> $("roepenVanDeHtml")
 
-gemakkelijk html oproepen. Je kan daarachter gelijk met een punt aangeven wat dat element moet doen zoals bijvoorbeeld: 
->  $(".loader").fadeIn() en $(".loader").fadeOut() 
+```Javasript
+ $("roepenVanDeHtml")
+```
 
-hierbij geef je het element die je gelijk uit de html roept de functie fadeIN of fadeOut. 
+> gemakkelijk html oproepen. Je kan daarachter gelijk met een punt aangeven wat dat element moet doen zoals bijvoorbeeld: 
+
+```Javasript
+ $(".loader").fadeIn() en $(".loader").fadeOut() 
+```
+
+> hierbij geef je het element die je gelijk uit de html roept de functie fadeIN of fadeOut. 
 Bij deze functie willen we inhoud in en uit laden. Dat kan je doen met behulp van AJAX. 
 AJAX zorgt er dus echt expliciet voor om inhoud in een pagina in en uit te laden zonder dat de pagina refreshed. Dit is anders dan JSON die wisselt gegevens uit met bijvoorbeeld een api. 
 
 
 
-Barba.js is een JavaScript-bibliotheek die wordt gebruikt voor het beheren van paginatransities in een single-page applicatie (SPA)-achtige omgeving.
+## Barba.js
+> is een JavaScript-bibliotheek die wordt gebruikt voor het beheren van paginatransities in een single-page applicatie (SPA)-achtige omgeving.
 Het maakt gebruik van AJAX-technologie onder de motorkap om inhoud van de server te laden en soepel tussen pagina's te navigeren zonder de volledige pagina te vernieuwen.
 Barba.js biedt een gestructureerde manier om paginatransities te definiëren, inclusief overgangen, animaties en hooks voor het uitvoeren van aangepaste code tijdens verschillende fasen van de overgang.
 
 
-AJAX is een techniek voor het asynchroon uitwisselen van gegevens tussen een webpagina en een server zonder de hele pagina te vernieuwen.
+## AJAX 
+> is een techniek voor het asynchroon uitwisselen van gegevens tussen een webpagina en een server zonder de hele pagina te vernieuwen.
 Het maakt gebruik van JavaScript om HTTP-verzoeken naar de server te sturen en de ontvangen gegevens te verwerken, waardoor dynamische en interactieve webpagina's mogelijk worden.
 
 
 
 
 
-Ik ging verder op onderzoek uit en vroeg tijdens een interview of ik dit zelf kon doen. Deze persoon raadde mij het af omdat het heel erg ingewikkeld was. Je moet namelijk de content dynamisch en en uit laden vertelde hij. Toch was ik erg nieuwsgierig toe hoe ver ik kon komen en hoeveel ik kon leren. 
+> Ik ging verder op onderzoek uit en vroeg tijdens een interview of ik dit zelf kon doen. Deze persoon raadde mij het af omdat het heel erg ingewikkeld was. Je moet namelijk de content dynamisch en en uit laden vertelde hij. Toch was ik erg nieuwsgierig toe hoe ver ik kon komen en hoeveel ik kon leren. 
 
 Ik ging veel artikelen lezen en kwam uiteindelijk uit op dit: 
 > https://code.tutsplus.com/how-to-load-in-and-animate-content-with-jquery--net-26t
@@ -155,55 +178,55 @@ Toen ben ik de code half gaan schrijven met mijn eigen code en een paar toegevoe
 
 ***
 
-### Flexbox
+## Flexbox
 
-Ik heb verschillende manieren geprobeerd om mijn fotocollage te maken voordat ik uiteindelijk voor de gridmethode koos.
-
- Eerst dacht ik aan Flexbox, dit maakt flexibele lay-outs. Ik gaf elk element de display: flex; eigenschap,
+>Ik heb verschillende manieren geprobeerd om mijn fotocollage te maken voordat ik uiteindelijk voor de gridmethode koos.
+Eerst dacht ik aan Flexbox, dit maakt flexibele lay-outs. Ik gaf elk element de display: flex; eigenschap,
 Hierdoor werden mijn afbeeldingen buiten het scherm weergegeven als er niet genoeg ruimte was, wat resulteerde in een rommelige lay-out.
-
 bij nader onderzoek ben ik erachter gekomen dat je met flex-wrap toe te voegen om ervoor te zorgt dat de elementen zich aanpasten aan verschillende schermformaten. Ik ben nu blij met de keuze die ik heb gemaakt, maar kan dit zeker gebruiken voor de volgende keer.
 
+ ```CSS
+section {
+   display: flex;
+ }
+
+ figure {
+   margin: 10px; /* Ruimte tussen de figuren */
+ }
+```
 
 
 
-> section {
->   display: flex;
-> }
-
-> figure {
->   margin: 10px; /* Ruimte tussen de figuren */
-> }
+## Floats 
+> Vervolgens experimenteerde ik met floats, In veel artikelen stond dat dit een oudere techniek is maar nog steeds bruikbaar. Ik probeerde de figuren naast elkaar te laten drijven door de float: left; eigenschap toe te voegen, maar toen ik elke figuur een breedte van 50% gaf, overlapten ze elkaar deels en leken ze niet goed naast elkaar te passen. Het zorgde voor een rommelige en onduidelijke lay-out die niet aan mijn verwachtingen voldeed.
 
 
 
-### Floats 
-Vervolgens experimenteerde ik met floats, In veel artikelen stond dat dit een oudere techniek is maar nog steeds bruikbaar. Ik probeerde de figuren naast elkaar te laten drijven door de float: left; eigenschap toe te voegen, maar toen ik elke figuur een breedte van 50% gaf, overlapten ze elkaar deels en leken ze niet goed naast elkaar te passen. Het zorgde voor een rommelige en onduidelijke lay-out die niet aan mijn verwachtingen voldeed.
+```CSS 
+figure {
+   float: left;
+ width: 50%; /* Elke figuur neemt 50% van de beschikbare breedte in beslag */
+   margin: 10px; /* Ruimte tussen de figuren */
+ }
+```
+
+## Posistion absolute
+> Daarna overwoog ik absolute positionering, omdat je hiermee precies alles kan bepalen over de positie van elk element. Maar ik merkte al snel dat het beheren van de responsiviteit en het voorkomen van overlap een groot probleem was. Bovendien vereiste het veel extra werk om ervoor te zorgen dat de afbeeldingen goed werden weergegeven op verschillende schermformaten mbv mediaquery's , wat erg tijdrovend en complex was.
 
 
 
-> figure {
->   float: left;
->   width: 50%; /* Elke figuur neemt 50% van de beschikbare breedte in beslag */
->   margin: 10px; /* Ruimte tussen de figuren */
-> }
+```CSS section {
+  position: relative;
+}
 
-### Posistion absolute
-Daarna overwoog ik absolute positionering, omdat je hiermee precies alles kan bepalen over de positie van elk element. Maar ik merkte al snel dat het beheren van de responsiviteit en het voorkomen van overlap een groot probleem was. Bovendien vereiste het veel extra werk om ervoor te zorgen dat de afbeeldingen goed werden weergegeven op verschillende schermformaten mbv mediaquery's , wat erg tijdrovend en complex was.
+ figure {
+  position: absolute;
+   top: 0;
+   left: 0;
+}
+```
 
-
-
-> section {
->   position: relative;
-> }
-
-> figure {
->   position: absolute;
->   top: 0;
->   left: 0;
-> }
-
-### Conclusie keuze display grid
+## Conclusie keuze display grid
 
 Uiteindelijk besloot ik dat de gridmethode de meest geschikte optie was voor mijn fotocollage. Het biedt de perfecte balans tussen flexibiliteit en responsiviteit, waardoor ik mijn afbeeldingen gemakkelijk kon ordenen en de lay-out op een consistente manier kon beheren op verschillende apparaten. Met grid kan ik de grootte, positie en volgorde van mijn afbeeldingen nauwkeurig bepalen, waardoor ik een goeie collage kon maken. 
 
@@ -239,6 +262,7 @@ Uiteindelijk besloot ik dat de gridmethode de meest geschikte optie was voor mij
 
 
 ***
+
 
 #Scrol functie portfolio pagina
 
@@ -293,9 +317,18 @@ buttonWork.addEventListener("click", workClick);
 
 De behaviour smooth methode werkte niet. Dat wou ik graag oplossen dus ik ging meer onderzoeken. Uiteindelijk had ik onderzocht dat je naast de scroll left ook andere manieren had om te zorgen dat het van links naar rechts gaat. 
 
-verschillende functies: 
+***
 
-scrollIntoView(): Deze functie gebruik je  wanneer je een element volledig op je scherm wilt laten verschijnen. Het  zorgt ervoor dat het element zichtbaar wordt. Een nadeel is dat  het soms lastig zijn omdat je niet exact kunt voorspellen waar op het scherm het element zal verschijnen. Deze manier is net zoals display flex waarmee je iets kan positioneren naar verschillende kanten. Je kan hier ook true en false voor gebruiken om het dus heen en weer te laten gaan. 
+
+## verschillende functies: 
+
+
+***
+
+
+## scrollIntoView()
+
+ Deze functie gebruik je  wanneer je een element volledig op je scherm wilt laten verschijnen. Het  zorgt ervoor dat het element zichtbaar wordt. Een nadeel is dat  het soms lastig zijn omdat je niet exact kunt voorspellen waar op het scherm het element zal verschijnen. Deze manier is net zoals display flex waarmee je iets kan positioneren naar verschillende kanten. Je kan hier ook true en false voor gebruiken om het dus heen en weer te laten gaan. 
 
 ```Javascript
 const element = document.getElementById("box");
@@ -334,7 +367,9 @@ btn.addEventListener('click', function () {
 
 
 
-scrollTo(): Met deze methode kun je nauwkeurig scrollen naar een specifieke positie, zowel horizontaal als verticaal. Het is handig als je echt specifiek wilt zijn over waar je naartoe wilt scrollen. Het het kost meer werk dan scrollIntoView(), maar het geeft wel meer controle. Ik denk dat dit een soort position absolute is waarmee je gewoon met pixels of andere maten het precies afmeet. 
+# scrollTo()
+
+> Met deze methode kun je nauwkeurig scrollen naar een specifieke positie, zowel horizontaal als verticaal. Het is handig als je echt specifiek wilt zijn over waar je naartoe wilt scrollen. Het het kost meer werk dan scrollIntoView(), maar het geeft wel meer controle. Ik denk dat dit een soort position absolute is waarmee je gewoon met pixels of andere maten het precies afmeet. 
 
 
 ```Javascript
@@ -344,18 +379,19 @@ scroll(x-coord, y-coord)
 
 > <https://developer.mozilla.org/en-US/docs/Web/API/Window/scroll>
 
-scrollLeft: Als je alleen horizontaal wilt scrollen, is dit de methode die je moet gebruiken. Het is zeer specifiek voor horizontaal scrollen. Het enige nadeel is dat het alleen werkt voor horizontaal scrollen en niet voor verticaal scrollen.
+# scrollLeft
+
+> Als je alleen horizontaal wilt scrollen, is dit de methode die je moet gebruiken. Het is zeer specifiek voor horizontaal scrollen. Het enige nadeel is dat het alleen werkt voor horizontaal scrollen en niet voor verticaal scrollen.
+
 > https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollLeft
-
-
-
-
-
-
-
-
 
 
 ## transform translate
 
+
 ## left & right 
+
+
+***
+
+***
