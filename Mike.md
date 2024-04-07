@@ -143,7 +143,7 @@ De setup ging was hobbelig, maar het is gelukt.
 
 >Ik ben alle files langsgegaan van mijn teamgenoten en tot op zekere hoogte de fouten en regels gefixt. Niet iedereen bleek zich even strict te houden aan onze developer-rules, maar dat is natuurlijk geen probleem, want daar kan ESlint bij helpen. Ik heb veel met autofix kunnen oplossen en hier en daar waren wat manual changes nodig (bijv met lege values, never reads, never declared, etc.) maar echt op functioneel vlak heb ik niets aangepast omdat dat met de werking van stukken code van anderen gaat klooien en dat moet ik niet hebben. Ik heb mijn taak uitgevoerd en de overige problemen gerapporteerd naar het team.
 
-ESlint is erg nuttig en zeker als je dit zou masteren erg funcitoneel. Er zit potentie is en goed om mijn eerste indruk er alvast mee gemaakt te hebben.
+ESlint is erg nuttig en zeker als je dit zou master-en erg functioneel. Er zit potentie in en het is goed om zo mijn eerste indruk/ervaring alvast op te hebben gedaan.
 
 <img width="1146" alt="Screenshot 2024-04-07 at 23 35 28" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/872b9119-701d-4d31-b98f-54db0d5cb177">
 
