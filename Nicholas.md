@@ -1,3 +1,5 @@
+# Nicholas
+
 ## Mijn persoonlijke notities
 > 
 
@@ -23,4 +25,12 @@
 ### Week 6
 > Deze week ben ik vooral bezig geweest met het herschrijven en samenvoegen van mijn code. Mijn CSS was namelijk verdeeld over twee bestanden, dus deze heb ik samengevoegd. Ook gebruikte ik nog te veel div's, terwijl dit sections moesten zijn. Verder was mijn Javascript in ES5 geschreven, dus dit heb ik omgezet naar ES6.
 
-> Daarnaast ben ik bezig geweest met de like-functie. Wanneer je nu over een afbeelding hovert van de discoverpagina, verschijnt er in die afbeelding rechtsboven een like-button. Wanneer je hier op klikt, laat de like-icon in de navbar een kleine animatie zien. Ik wil hier nog aan toevoegen dat wanneer je op like-button klikt dat deze veranderd, zodat je kan zien dat deze afbeelding is geliket.
+> Daarnaast ben ik bezig geweest met de like-functie. Wanneer je nu over een afbeelding hovert van de discoverpagina, verschijnt er in die afbeelding rechtsboven een like-button. Wanneer je hier op klikt, wordt het hart icoon in de navbar rood en groter voor een seconde. Ik wil hier nog aan toevoegen dat wanneer je op like-button klikt dat het icoon verandert, zodat je kan zien dat deze afbeelding is geliket.
+
+### Week 7
+> Deze week heb ik mijn pagina's responsive gemaakt. Op de discoverpagina werden de afbeeldingen al responsive getoond. Het ging hier dus vooral om de navbar. De navbar heb ik responsive gemaakt door bij het breekpunt van een tablet, 'width: 1024px', alleen het logo Spark te laten staan en de rest van de links op 'display: none;' gezet. Het hamburger icoon heb ik juist weer op 'display: block;' gezet. Ik heb een tweede menu gemaakt voor tablet formaat of kleiner, en deze 'translateX: -110%;', zodat je deze niet ziet. Wanneer je op het hamburger icoon klikt 'translateX: 0;', zodat het menu wordt getoond. Ik heb hier de links met het iconen verticaal gecentreerd met bovenaan het profiel.
+
+> Verder heb ik op de detailpagina de imageContainer en de textContainer bij het breekpunt van een mobiel, 'width: 768px;' onder elkaar gezet i.p.v. naast elkaar.
+
+### Week 8
+> Deze week ben ik verder gegaan op deze like-functie. Eerst had ik het zo gemaakt dat wanneer op de like-button van een afbeelding klikt, dat de like-button veranderde van een hart icoon naar een check icoon, zodat je weet dat je 'm hebt geselecteerd. Deze veranderde weer terug naar een hart icoon als je 'm deselecteert. Ook kreeg het hart icoon in de navbar een kleine animatie. Dit heb ik een beetje aangepast, want ik vond de animatie van het hart icoon in de navbar niet passen bij de uitstraling van onze applicatie. 
