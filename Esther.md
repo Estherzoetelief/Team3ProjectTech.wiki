@@ -1,8 +1,13 @@
-# Esther
+## Logboek
+
+In mijn logboek heb ik alles per component uitgelegd. Dit omdat je zo het hele proces zit waar ik soms wel weken mee bezig ben van een klein stuk code. Het geeft meer logica en overzicht dan het per week te doen. In de competentie verslag zijn de informatie stukken tekst van de componenten op gesplitst en over verschillende competenties verdeeld. 
+
+***
+
 
 # Extra oefenen en lesstof: 
 
-# Formulier aanmaken en fetchen met een data base 
+## Formulier aanmaken en fetchen met een data base 
 
 > Tijdens deze les heb ik de formulier pagina aangemaakt. Hierbij heb ik het formulier gekoppeld aan de database. Ik heb het stappenplan in de github van de klas heel nauwkeurig gevolgd. Alles wat ik niet begreep heb ik opgezocht en meer over gelezen totdat ik heb begreep. Zo heb ik de hele code zelf geschreven en kan ik nu naast het uitleggen ook aanpassen. 
 
@@ -10,7 +15,7 @@ https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
 https://www.altcademy.com/?ref=blog
 https://developer.mozilla.org/en-US/docs/Web/API/fetch
 
-# Toggle animaties
+## Toggle animaties
 
 > Deze week ben ik eerst begonnen met het oefenen van animaties. 
 Daarna ben ik gaan brainstormen met mijn groepje
@@ -21,28 +26,6 @@ Daarna heb ik mijn wireframes gaan uitwerken.
 <img width="200" alt="Scherm­afbeelding 2024-03-08 om 13 04 47" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/1fcd0c40-19ea-4967-b645-d72aeac29ad9">
 <img width="200" alt="Scherm­afbeelding 2024-03-08 om 13 04 43" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/0bb6ac57-9b4a-4cbb-a340-8626d6b96d04">
 
-
-
-## Logboek
-
-In mijn logboek heb ik alles per component uitgelegd. Dit omdat je zo het hele proces zit waar ik soms wel weken mee bezig ben van een klein stuk code. Het geeft meer logica en overzicht dan het per week te doen. In de competentie verslag zijn de informatie stukken tekst van de componenten op gesplitst en over verschillende competenties verdeeld. 
-
-
-
-
-
-
-
-
-# Feedback en verbetering 
-
-Feedback van: Micheal
-
-> Ik heb geleerd van micheal hoe wanneer je position sticky, fixed en absolute gebruikt. Ook heb ik nog een paar tips gekregen van micheal: zoals bijvoorbeeld naast bij de css code ook bij de JS code goede benamingen kan opschrijven zodat je alles overzichtelijk houdt en makkelijk kan terugvinden. En hij heeft mij een tip gegeven om een extra animatie toe te voegen om het wat dynamischer over te laten komen. Ik heb in het begin van de week wel een fout gemaakt door samen met mike alle twee in de zelfde branch te gaan werken. Hierdoor was ik mijn werk kwijt geraakt. Gelukkig was ik die dag veel bezig met oefenen op code pen. Dit heeft ervoor gezorgd dat ik wat werk nog kon terug vinden en nog veel wist. 
-
-### Week 6
-
-
 ## Code pen:
 
 
@@ -50,9 +33,14 @@ Ik heb dit project voor het eerst gewerkt met code pen en heb daar veel van gele
 
 Ook heb ik een aantal filmpjes gekeken om mij beter te verdiepen met hoe het werkt en hoe je het kan gebruiken. 
 
+***
 
 
+# Feedback en verbetering 
 
+Feedback van: Micheal
+
+> Ik heb geleerd van micheal hoe wanneer je position sticky, fixed en absolute gebruikt. Ook heb ik nog een paar tips gekregen van micheal: zoals bijvoorbeeld naast bij de css code ook bij de JS code goede benamingen kan opschrijven zodat je alles overzichtelijk houdt en makkelijk kan terugvinden. En hij heeft mij een tip gegeven om een extra animatie toe te voegen om het wat dynamischer over te laten komen. Ik heb in het begin van de week wel een fout gemaakt door samen met mike alle twee in de zelfde branch te gaan werken. Hierdoor was ik mijn werk kwijt geraakt. Gelukkig was ik die dag veel bezig met oefenen op code pen. Dit heeft ervoor gezorgd dat ik wat werk nog kon terug vinden en nog veel wist. 
 
 ***
 
@@ -464,13 +452,14 @@ const el = document.querySelector('.findme');
 btn.addEventListener('click', function () {
     el.scrollIntoView({behavior: 'smooth'});
 });
+```
 
 
 ***
 
 #Portfolio page Jobs side
 
-#Matchbutton 
+# Matchbutton 
 
 > Deze week heb ik de jobs pagina gemaakt en ben ik begonnen met de match button. 
 
@@ -487,10 +476,13 @@ functie uitleg voor de matchknop
 
 const height = 100;
 '${}' zorgt ervoor dat je functies makkelijk kan aanroepen, dit is de es6 methode. Dit  is makkelijker omdat je na de {} waar de functie instaat alles erachter kan typen wat dan gelijk wordt gezien js code. 
+
+```javascript
 const style = `height: ${height}px;`;
 console.log(style); // Output: height: 100px;
+```
 
-Samenwerken: 
+# Samenwerken
 
 
 Toen we ons project begonnen, hadden we eigenlijk geen duidelijke rollen afgebakend. Maar na verloop van tijd nam iedereen vanzelf bepaalde taken op zich. Als ik er nu op terugkijk, realiseer ik me dat ik eigenlijk een beetje van alles deed binnen ons team. Ik organiseerde de teamvergaderingen en zorgde ervoor dat iedereen zich op zijn gemak voelde door af en toe te peilen hoe het met iedereen ging. En ja, ik was ook altijd aanwezig tijdens de lessen. Niet alleen om aantekeningen te maken, maar ook om de discussies te leiden en ervoor te zorgen dat we allemaal op dezelfde pagina zaten.
