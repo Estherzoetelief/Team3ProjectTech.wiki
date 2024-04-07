@@ -5,9 +5,9 @@
 ### Multer
 Multer is echt handig als je bezig met afbeeldingen afhandelen, je upload gemakkelijk en kunt een storage functie schrijven om het helemaal naar eigen wens te planten. Tijdens de les kwamen we Multer tegen en Ivo was er zelf niet helemaal zeker van of het prettig was om te gebruiken. Maar na wat onderzoek kwam ik erachter dat Multer eigenlijk best goed is, veiliger dan sommige andere opties die er zijn.
 
-> Artikel dat mij geholpen heeft: [Artikel van Medium](https://medium.com/@livajorge7/a-comprehensive-guide-to-uploading-and-saving-images-with-node-js-express-js-and-javascript-69137e227c4d)
+> Artikel dat mij geholpen heeft (dit gaat over de samenhang en voor- en nadelen): [Artikel van Medium](https://medium.com/@livajorge7/a-comprehensive-guide-to-uploading-and-saving-images-with-node-js-express-js-and-javascript-69137e227c4d)
 
-> Artikel over uploads Multer: [File upload multer article dev.to](https://dev.to/itsvinayak/file-uploads-made-easy-with-multer-package-in-nodejs-3mo0)
+> Leerzaam artikel over uploads via Multer: [File upload multer article dev.to](https://dev.to/itsvinayak/file-uploads-made-easy-with-multer-package-in-nodejs-3mo0)
 
 
 Het is superbelangrijk dat die foto's veilig worden geüpload en bewaard, toch? Nou, daar komt Multer best wel van pas. Het zorgt ervoor dat het uploaden van foto's soepel verloopt en dat ze op een veilige manier worden opgeslagen. Dus, hoewel Ivo twijfels had, blijkt uit mijn onderzoek dat Multer eigenlijk best cool is en perfect voor ons project.
