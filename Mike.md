@@ -15,7 +15,7 @@ Het is superbelangrijk dat die foto's veilig worden geüpload en bewaard, toch? 
 > Video die mij geholpen heeft: [Video van James Q.Q.](https://youtu.be/i8yxx6V9UdM?si=0QGKxvDjHXEsp_8B)
 
 
-#### Mijn voordelige punten van Multer
+#### Naar mijn mening de voordelige punten van Multer
 
 * Bestandsuploadfunctionaliteit: Multer maakt het gemakkelijk om bestanden te uploaden vanuit HTML-formulieren naar je Node.js-server. Dit is handig als je een applicatie ontwikkelt waar gebruikers afbeeldingen, video's of andere soorten bestanden moeten kunnen uploaden.
 
