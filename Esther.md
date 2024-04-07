@@ -434,6 +434,16 @@ scroll(x-coord, y-coord)
 
 #Matchbutton 
 
+Samenwerken: 
+
+
+Toen we ons project begonnen, hadden we eigenlijk geen duidelijke rollen afgebakend. Maar na verloop van tijd nam iedereen vanzelf bepaalde taken op zich. Als ik er nu op terugkijk, realiseer ik me dat ik eigenlijk een beetje van alles deed binnen ons team. Ik organiseerde de teamvergaderingen en zorgde ervoor dat iedereen zich op zijn gemak voelde door af en toe te peilen hoe het met iedereen ging. En ja, ik was ook altijd aanwezig tijdens de lessen. Niet alleen om aantekeningen te maken, maar ook om de discussies te leiden en ervoor te zorgen dat we allemaal op dezelfde pagina zaten.
+
+Een van mijn belangrijkste taken was het opstellen en bijhouden van onze projectplanning. Tijdens onze teambijeenkomsten stuurde ik de gesprekken aan om ervoor te zorgen dat we duidelijke afspraken maakten en dat iedereen wist wat er van hen werd verwacht. Daarnaast zorgde ik ervoor dat onze wiki-structuur goed georganiseerd was en dat alle informatie op de juiste plek stond, zodat iedereen gemakkelijk kon vinden wat ze nodig hadden.
+
+In onze groepschat was ik behoorlijk actief en had ik regelmatig overleg met mijn teamgenoten. Op die manier was ik altijd goed op de hoogte van wat er speelde en kon ik snel ingrijpen als dat nodig was. Maar het ging niet alleen om de organisatie; ik was ook betrokken bij het vormgeven van ons projectidee. Ik heb alle ruwe schetsen gemaakt en de lijst met vereisten opgesteld, zodat we wisten wat we moesten doen.
+
+Dus ja, ik was misschien wel de lijm die ons team bij elkaar hield. Ik zorgde ervoor dat alle technische aspecten soepel verliepen door de code en documentatie bij te houden, maar ik was ook degene die ervoor zorgde dat we als team goed functioneerden. Mijn inzet en toewijding aan ons project waren essentieel voor ons succes.
 
 
 
