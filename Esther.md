@@ -320,35 +320,20 @@ Uiteindelijk besloot ik dat de gridmethode de meest geschikte optie was voor mij
 ***
 
 
-#Scrol functie portfolio pagina
+# Scrol functie portfolio pagina
+
+## Idee en visualisatie 
 
 <img width="250" alt="Scherm­afbeelding 2024-04-08 om 00 23 55" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/44cbd335-6b18-4e57-a81e-9b93256741bf">
 <img width="250" alt="Scherm­afbeelding 2024-04-08 om 00 23 36" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/5c17d282-c68e-4dbb-85e6-71ab1bf11ce3">
 <img width="200" alt="Scherm­afbeelding 2024-03-08 om 13 04 43" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/0bb6ac57-9b4a-4cbb-a340-8626d6b96d04">
 
-Dit component heeft mij veel moeite en denkwerk gekost maar dat vond ik 
-
->Eerst heb ik gekozen voor een transform translate X methode.
-Dvm width: 200vw en display flex zette ik de twee secties naast elkaar. 
-Met een knop zorgde ik ervoor dat de JS code mbv transform translate x de secties heen en weer schoof. Ik had dit gedaan omdat je hierdoor een mooi bewegings effect kan creeëren. 
-
->Omdat ik er later achter kwam dat de transform translate x invloed had op de rest van de code omdat het dus later wordt ingeschakeld en daardoor dus geen rekening meer houdt met de z-index. Moest ik gaan veranderen. Ik kon kiezen tussen de methode: left/right, dat werkt het zelfde als voorheen alleen dan dus left en right gebruiken. Of de scroll left. Ik heb voor het laatste gekozen omdat dit ervoor zorgt dat je naast de knop ook kan scrollen met je vinger. Dit zorgt voor een grotere toegankelijkheid. Omdat het goed responsive moet blijven. De "scroll.left" functie werkte snel en gemakkelijk. Om te zorgen dat hij ook weer terug ging scrollen heb ik in JS eerst verteld wat de standaard posisite is van de section. Daarna heb ik zodra je weer terug wou gezegd dat het weer terug moet naar die positie: 
-divContainer.scrollLeft = origineleScrollPositie; // Terug naar de oorspronkelijke positie scrollen. 
-Uiteindelijk werkt hierdoor dus weer de z-index endus de blur, de scroll en de knoppen. 
-
-Ik heb voor scrollen gekozen omdat de transform translate x & y voor fouten zorgde in mijn code. Het was niet semantisch en beschadigde andere stukken van mijn code. Hierdoor werkte het scroll functie ook niet voor telefoon gebruik. 
-
-***
-
-## Scroll methodes
-
-***
-
+## onderzoek 
 
 ## transform translate
 
 
-## left & right 
+### Scroll: left & right 
 
 Eerst heb ik samen met micheal gekeken naar een goede oplossing. Hij stuurde deze link: 
 https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollLeft
@@ -390,18 +375,9 @@ buttonJobs.addEventListener("click", jobsClick);
 buttonWork.addEventListener("click", workClick);
 ```
 
+> De behaviour smooth methode werkte niet. Dat wou ik graag oplossen dus ik ging meer onderzoeken. Uiteindelijk had ik onderzocht dat je naast de scroll left ook andere manieren had om te zorgen dat het van links naar rechts gaat. 
 
-De behaviour smooth methode werkte niet. Dat wou ik graag oplossen dus ik ging meer onderzoeken. Uiteindelijk had ik onderzocht dat je naast de scroll left ook andere manieren had om te zorgen dat het van links naar rechts gaat. 
-
-***
-
-
-## verschillende functies: 
-
-
-***
-
-## scrollTo()
+### scrollTo()
 
 > Met deze methode kun je nauwkeurig scrollen naar een specifieke positie, zowel horizontaal als verticaal. Het is handig als je echt specifiek wilt zijn over waar je naartoe wilt scrollen. Het het kost meer werk dan scrollIntoView(), maar het geeft wel meer controle. Ik denk dat dit een soort position absolute is waarmee je gewoon met pixels of andere maten het precies afmeet. 
 
@@ -421,7 +397,7 @@ scroll(x-coord, y-coord)
 
 
 
-## scrollIntoView()
+### scrollIntoView()
 
  Deze functie gebruik je  wanneer je een element volledig op je scherm wilt laten verschijnen. Het  zorgt ervoor dat het element zichtbaar wordt. Een nadeel is dat  het soms lastig zijn omdat je niet exact kunt voorspellen waar op het scherm het element zal verschijnen. Deze manier is net zoals display flex waarmee je iets kan positioneren naar verschillende kanten. Je kan hier ook true en false voor gebruiken om het dus heen en weer te laten gaan. 
 
@@ -460,6 +436,27 @@ btn.addEventListener('click', function () {
     el.scrollIntoView({behavior: 'smooth'});
 });
 ```
+
+
+
+
+## Prototypen en itereren
+
+
+> Eerst heb ik gekozen voor een transform translate X methode.
+Dvm width: 200vw en display flex zette ik de twee secties naast elkaar. 
+Met een knop zorgde ik ervoor dat de JS code mbv transform translate x de secties heen en weer schoof. Ik had dit gedaan omdat je hierdoor een mooi bewegings effect kan creeëren. 
+
+> Omdat ik er later achter kwam dat de transform translate x invloed had op de rest van de code omdat het dus later wordt ingeschakeld en daardoor dus geen rekening meer houdt met de z-index. Moest ik gaan veranderen. Ik kon kiezen tussen de methode: left/right, dat werkt het zelfde als voorheen alleen dan dus left en right gebruiken. Of de scroll left. Ik heb voor het laatste gekozen omdat dit ervoor zorgt dat je naast de knop ook kan scrollen met je vinger. Dit zorgt voor een grotere toegankelijkheid. Omdat het goed responsive moet blijven. De "scroll.left" functie werkte snel en gemakkelijk. Om te zorgen dat hij ook weer terug ging scrollen heb ik in JS eerst verteld wat de standaard posisite is van de section. Daarna heb ik zodra je weer terug wou gezegd dat het weer terug moet naar die positie: 
+divContainer.scrollLeft = origineleScrollPositie; // Terug naar de oorspronkelijke positie scrollen. 
+Uiteindelijk werkt hierdoor dus weer de z-index endus de blur, de scroll en de knoppen. 
+
+> Ik heb voor scrollen gekozen omdat de transform translate x & y voor fouten zorgde in mijn code. Het was niet semantisch en beschadigde andere stukken van mijn code. Hierdoor werkte het scroll functie ook niet voor telefoon gebruik. 
+
+## Resultaat 
+
+## beargumenteren ontwerp en codeer keuzes. 
+
 
 
 ***
