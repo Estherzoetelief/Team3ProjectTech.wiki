@@ -11,6 +11,24 @@ Een belangrijke functionaliteit bij het aanmaken van een project op onze website
 
 <img width="420" alt="Screenshot 2024-03-26 at 20 26 33" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/72422757-e165-471a-b152-7dd8796270f8">
 
+Multer heb ik gebruikt bij het kiezen van een profielfoto en bij het aanmaken van een nieuw project. 
+
+Bij de profielfoto ging dat vrij eenvoudig via deze twee regels code. 
+`profile_picture: req.file.filename`
+`<input type="file" name="profilePicture" id="profile-picture" required>`
+###
+Bij het aanmaken van het project ging het om meerdere foto's en dat ging op een iets andere manier:
+`<input type="file" name="images" accept="image/*" required multiple>`
+`.post('/send-request', upload2.array('images', 6) ,addRequest)`
+`const images = req.files.map(file => file.filename);`
+
+Het resultaat ziet er zo uit in de MongoDB database:
+<img width="955" alt="Screenshot 2024-04-07 at 20 49 17" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/4ce52317-dfac-4f74-92fb-29c667fb640d">
+
+
+
+
+
 ***
 
 #### Performance 
@@ -121,8 +139,7 @@ uit te werken
 
 ### Schermschetsen
 
-Voordat we in de code zijn gedoken, hebben we als team in Figma schermschetsen gemaakt waarin we de structuur, layout en functionaliteit van de website hebben vastgesteld. Gedurende het project hebben we Figma ook gebruikt om te gemakkelijk experimenteren met nieuwe pagina's, vormgeving of content. Hieronder zie je voorbeelden van schermontwerpen. Voor een volledige weergave, gebruik de volgende link:
-[...link naar figma file toevoegen...]
+Voordat we in de code zijn gedoken, hebben we als team in Figma schermschetsen gemaakt waarin we de structuur, layout en functionaliteit van de website hebben vastgesteld. Gedurende het project hebben we Figma ook gebruikt om te gemakkelijk experimenteren met nieuwe pagina's, vormgeving of content. Hieronder zie je voorbeelden van schermontwerpen. Voor een volledige weergave, gebruik de volgende link: [Figma File](https://www.figma.com/file/L8zYhrHdHj6mJAQhZMukHX/Het-WonderTeam---App?type=design&node-id=0-1&mode=design&t=Fk7aEY9FajODry4U-0)
 
 
 <img width="275" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/0227b92b-54bf-4412-99ae-5a37f6d6be83">
@@ -362,11 +379,11 @@ Voor de verschillende componenten maakte we aparte branches aan en gingen deze m
 ###  
 <img width="794" alt="Screenshot 2024-04-03 at 21 05 34" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/1b969cad-d8da-44c4-8fdd-a9c8d825fae5">
 
-
+Zoals je hierboven kunt zien hebben we als team goed gewerkt via GitHub, waarbij we veel hebben gebranched (25 in totaal dacht ik), consistent zijn geweest met commit(messages), meerdere pull requests zijn goedgekeurd en ook merge conflicts zijn opgelost. 
 
 ### Mijn rol 
 
-Naast dat iedereen zijn eigen component(en) had gekregen, hadden we als team niet specieke rollen opgesteld. Toch merk je dat gedurende het project teamgenoten bepaalde taken op zich nemen. Als ik terugkijk naar de afgelopen weken denk ik dat hetzelfde voor mij geldt. Ik denk dat ik een beetje de 'samenvoeger' van ons groepje was, die het uploaden van je nieuwste features naar github stimuleerde en ervoor zorgde dat de code van de verschillende teamgenoten samenkwamen tot één geheel. Dit was voor iedereen fijn en voor mij in het specifiek omdat voor het gebruik van sessions of andere back-end code, het prettig was om door de verschillende pagina's te kunnen navigeren. Daarnaast merkte ik dat ik door deze 'rol' erg betrokken en geïnteresseerd was in het werk van mijn teamgenoten. 
+Naast dat iedereen zijn eigen component(en) had gekregen, hadden we als team niet specieke rollen opgesteld. Toch merk je dat gedurende het project teamgenoten bepaalde taken op zich nemen. Als ik terugkijk naar de afgelopen weken denk ik dat hetzelfde voor mij geldt. Ik denk dat ik een beetje de 'samenvoeger' van ons groepje was, die het uploaden van je nieuwste features naar github stimuleerde en ervoor zorgde dat de code van de verschillende teamgenoten samenkwamen tot één geheel. Dit was voor iedereen fijn en voor mij in het specifiek omdat voor het gebruik van sessions of andere back-end code, het prettig was om door de verschillende pagina's te kunnen navigeren. Daarnaast merkte ik dat ik door deze 'rol' erg betrokken en geïnteresseerd was in het werk van mijn teamgenoten. Op deze manier heb ik het "merge-proces" geprobeerd te coördineren om zo bij te dragen aan ons team en het eindproduct. 
 
 
 
