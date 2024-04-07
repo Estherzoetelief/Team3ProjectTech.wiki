@@ -391,6 +391,8 @@ Voor de verschillende componenten maakte we aparte branches aan en gingen deze m
 
 Zoals je hierboven kunt zien hebben we als team goed gewerkt via GitHub, waarbij we veel hebben gebranched (25 in totaal dacht ik), consistent zijn geweest met commit(messages), meerdere pull requests zijn goedgekeurd en ook merge conflicts zijn opgelost. 
 
+***
+
 ### Mijn rol 
 
 Naast dat iedereen zijn eigen component(en) had gekregen, hadden we als team niet specieke rollen opgesteld. Toch merk je dat gedurende het project teamgenoten bepaalde taken op zich nemen. Als ik terugkijk naar de afgelopen weken denk ik dat hetzelfde voor mij geldt. Ik denk dat ik een beetje de 'samenvoeger' van ons groepje was, die het uploaden van je nieuwste features naar github stimuleerde en ervoor zorgde dat de code van de verschillende teamgenoten samenkwamen tot één geheel. Dit was voor iedereen fijn en voor mij in het specifiek omdat voor het gebruik van sessions of andere back-end code, het prettig was om door de verschillende pagina's te kunnen navigeren. Daarnaast merkte ik dat ik door deze 'rol' erg betrokken en geïnteresseerd was in het werk van mijn teamgenoten. Op deze manier heb ik het "merge-proces" geprobeerd te coördineren om zo bij te dragen aan ons team en het eindproduct. 
