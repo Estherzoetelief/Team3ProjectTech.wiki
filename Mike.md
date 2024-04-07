@@ -189,4 +189,20 @@ Toen liep ik Donderdag (dag 4) tegen het probleem aan. Dat mijn multer functiona
 <img width="709" alt="Back-enders project tech B3" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/db9d3242-2810-444f-91f8-853eef543d7c">
 <img width="867" alt="Back-enders project tech B3 image (1)" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/d9822e52-a634-4ebe-8f88-28e6aae005e3">
 
+### Week 7
+Ik heb meegeholpen in het mergen. Niels deed grotendeels het werk en ik assisteerde. Heb kunnen helpen met diepe errors om er samen uit te komen. Samen speelden wij eigenlijk een vrij grote belangrijke rol in dit project. Deze week was nodig om alles bijeen te brengen en alle puntjes op de i te zetten.
+
+Ik heb een linter over alle JS files heen gehaald.
+De setup ging was hobbelig, maar het is gelukt.
+<img width="1800" alt="Screenshot 2024-04-07 at 22 26 10" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/6c063347-ec81-4796-ad5e-f7d80ffb33e2">
+<img width="1800" alt="Screenshot 2024-04-07 at 22 42 43" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/7dd12491-b3ed-428b-b8ee-0ec4eb0414e7">
+<img width="762" alt="Screenshot 2024-04-07 at 22 42 58" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/9abafbfc-76f2-45c3-a187-62a94e24d6c3">
+<img width="762" alt="Screenshot 2024-04-07 at 22 47 07" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/f8da0712-caa0-45af-b63e-26c0dee7e82c">
+<img width="1146" alt="Screenshot 2024-04-07 at 22 49 14" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/0f5621e1-7004-4243-83bd-38a30208fe55">
+<img width="1146" alt="Screenshot 2024-04-07 at 22 50 23" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/e150e7cb-9404-4715-a7dc-d6b76bf605d5">
+<img width="1781" alt="Screenshot 2024-04-07 at 23 05 13" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/59b9e88f-b2da-437a-9f1a-daa7bfc767c9">
+<img width="1146" alt="Screenshot 2024-04-07 at 23 33 28" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/61623fac-e21b-4197-bfa3-f52bc440d017">
+<img width="1146" alt="Screenshot 2024-04-07 at 23 34 24" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/7693ed21-1bc4-40e4-9c39-14e4f79a856c">
+<img width="1146" alt="Screenshot 2024-04-07 at 23 35 28" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/872b9119-701d-4d31-b98f-54db0d5cb177">
+
 
