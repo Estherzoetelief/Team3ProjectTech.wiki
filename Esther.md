@@ -22,9 +22,7 @@ Daarna ben ik gaan brainstormen met mijn groepje
 Daarna heb ik mijn wireframes gaan uitwerken. 
 
 > Naast de portfolio en landing pagina ben ik ook verantwoordelijk voor de toggle butten en de match knop.
-<img width="200" alt="Scherm­afbeelding 2024-03-08 om 13 04 59" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/7aed0ef7-b0b9-4824-bb33-9357c6b501f2">
-<img width="200" alt="Scherm­afbeelding 2024-03-08 om 13 04 47" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/1fcd0c40-19ea-4967-b645-d72aeac29ad9">
-<img width="200" alt="Scherm­afbeelding 2024-03-08 om 13 04 43" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/0bb6ac57-9b4a-4cbb-a340-8626d6b96d04">
+
 
 ## Code pen:
 
@@ -56,8 +54,7 @@ Feedback van: Micheal
 
 ## Idee en visualisatie 
 
-
-<img width="250" alt="Scherm­afbeelding 2024-04-08 om 00 24 00" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/10af38af-2a3b-4515-bf15-405ad6a651e2">
+<img width="300" alt="Scherm­afbeelding 2024-04-08 om 01 10 25" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/f68e6bae-3e53-4900-887d-665ca593058f">
 
 ## onderzoek 
 
@@ -233,6 +230,9 @@ https://codepen.io/Esther-Zoetelief/pen/GRLypBZ
 # Portfolio Work side 
 
 ***
+<img width="200" alt="Scherm­afbeelding 2024-03-08 om 13 04 59" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/7aed0ef7-b0b9-4824-bb33-9357c6b501f2">
+<img width="200" alt="Scherm­afbeelding 2024-03-08 om 13 04 47" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/1fcd0c40-19ea-4967-b645-d72aeac29ad9">
+
 
 ## Flexbox
 
@@ -324,6 +324,7 @@ Uiteindelijk besloot ik dat de gridmethode de meest geschikte optie was voor mij
 
 <img width="250" alt="Scherm­afbeelding 2024-04-08 om 00 23 55" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/44cbd335-6b18-4e57-a81e-9b93256741bf">
 <img width="250" alt="Scherm­afbeelding 2024-04-08 om 00 23 36" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/5c17d282-c68e-4dbb-85e6-71ab1bf11ce3">
+<img width="200" alt="Scherm­afbeelding 2024-03-08 om 13 04 43" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/0bb6ac57-9b4a-4cbb-a340-8626d6b96d04">
 
 Dit component heeft mij veel moeite en denkwerk gekost maar dat vond ik 
 
@@ -467,6 +468,8 @@ btn.addEventListener('click', function () {
 
 # Matchbutton 
 
+<img width="250" alt="Scherm­afbeelding 2024-04-08 om 00 24 00" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/10af38af-2a3b-4515-bf15-405ad6a651e2">
+
 > Deze week heb ik de jobs pagina gemaakt en ben ik begonnen met de match button. 
 
 > https://www.youtube.com/watch?v=YKPkDFs5DGY&list=PLVGpQnv1Jm4yxKcPhC0p2pv0k-eulDxhy
@@ -499,7 +502,7 @@ In onze groepschat was ik behoorlijk actief en had ik regelmatig overleg met mij
 
 Dus ja, ik was misschien wel de lijm die ons team bij elkaar hield. Ik zorgde ervoor dat alle technische aspecten soepel verliepen door de code en documentatie bij te houden, maar ik was ook degene die ervoor zorgde dat we als team goed functioneerden. Mijn inzet en toewijding aan ons project waren essentieel voor ons succes.
 
-<img width="300" alt="Scherm­afbeelding 2024-04-08 om 01 10 25" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/f68e6bae-3e53-4900-887d-665ca593058f">
+
 <img width="300" alt="Scherm­afbeelding 2024-04-08 om 01 10 19" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/36536d61-96be-4f1f-83e2-32e0cb43cdd8">
 
 
