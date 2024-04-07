@@ -458,7 +458,61 @@ Uiteindelijk werkt hierdoor dus weer de z-index endus de blur, de scroll en de k
 
 > Ik heb voor scrollen gekozen omdat de transform translate x & y voor fouten zorgde in mijn code. Het was niet semantisch en beschadigde andere stukken van mijn code. Hierdoor werkte het scroll functie ook niet voor telefoon gebruik. 
 
+Code met scrolleft(): 
+
+```Javascript
+let origineleScrollPositie = 0;
+const workClick = () => {
+    button.style.left = '0';
+divContainer.behavior = "smooth";
+divContainer.scrollLeft = origineleScrollPositie; // Terug naar de oorspronkelijke positie scrollen
+console.log("Hallo");
+
+};
+
+const jobsClick = () => {
+button.style.left = '5em';
+origineleScrollPositie = divContainer.scrollLeft; 
+divContainer.scrollLeft +=  elementWork.offsetWidth; // Scrollen naar rechts
+console.log(elementWork.offsetWidth);
+};
+```
+
 ## Resultaat 
+
+// variable voor de Animationslide 
+
+```Javascript
+ const elementJobs = document.getElementById("jobsElement");
+ const elementWork = document.getElementById("workElement");
+ const button = document.getElementById('animationButton');
+ const buttonJobs = document.getElementById("buttonJobs");
+ const buttonWork = document.getElementById("buttonWork");
+ const divContainer = document.querySelector(".animationSlide");
+
+
+
+// functie voor de Animationslide 
+
+ const workClick = () => {
+ button.style.left = '0';
+ elementWork.scrollIntoView({ behavior: 'smooth' }); 
+ console.log("Hallo");
+
+ };
+
+ const jobsClick = () => {
+ button.style.left = '5em';
+ elementJobs.scrollIntoView({ behavior: 'smooth' }); 
+ };
+
+// activeren van de functie voor de Animationslide 
+
+ buttonJobs.addEventListener("click", jobsClick);
+ buttonWork.addEventListener("click", workClick);
+```
+
+
 
 ## beargumenteren ontwerp en codeer keuzes. 
 
