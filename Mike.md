@@ -123,6 +123,11 @@ Ik heb meegeholpen in het mergen. Niels deed grotendeels het werk en ik assistee
 
 Ik heb een linter over alle JS files heen gehaald.
 De setup ging was hobbelig, maar het is gelukt.
+
+>Ik heb uiteraard het standaard artikel gebruikt: [Getting Started](https://eslint.org/docs/latest/use/getting-started)
+
+>maar ook heb ik video's gekeken om mij de basics te leren en hoe je er het beste mee om kan gaan, en waar het allemaal wel niet goed voor is. [Video van Olli](https://www.youtube.com/watch?v=fslNny60HzI)
+
 <img width="1800" alt="Screenshot 2024-04-07 at 22 26 10" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/6c063347-ec81-4796-ad5e-f7d80ffb33e2">
 <img width="1800" alt="Screenshot 2024-04-07 at 22 42 43" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/7dd12491-b3ed-428b-b8ee-0ec4eb0414e7">
 <img width="762" alt="Screenshot 2024-04-07 at 22 42 58" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/9abafbfc-76f2-45c3-a187-62a94e24d6c3">
