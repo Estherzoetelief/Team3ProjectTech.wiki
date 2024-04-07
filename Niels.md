@@ -332,15 +332,24 @@ Alle drie de toevoegingen die ik hierboven heb besproken zijn terug te vinden in
 > (1) Evalueert of het prototype beantwoordt aan randvoorwaarden <br>
 > (2) Is bekend met evaluatiemethoden en -technieken en zet deze in overleg in om een ontwerp te verfijnen en valideren.
 
-Hieronder staan vragen die ik mijzelf op verschillende momenten  tijdens het project heb gesteld om te kijken of ons product beantwoord  op de randvoorwaarden.
-* kan de code eenvoudiger geschreven worden?
-* zijn alle pagina’s responsive?
-* is de website / de data van de gebruikers veilig?
-* is dit de beste oplossing voor dit specieke doeleinde?
-* draagt deze functionaliteit bij aan het doel van de gebruiker?
-* zijn er geen ongebruikte stukjes code? 
-* past deze vormgeving bij de doelgroep?
-* voldoet de code aan de code standards van ons groepje
+Tijdens het project hebben we ons regelmatig afgevraagd of ons prototype voldoet aan de gestelde randvoorwaarden. Hieronder staan de vragen die we onszelf op verschillende momenten hebben gesteld om te beoordelen of ons product aan deze voorwaarden voldoet:
+
+* Kan de code eenvoudiger geschreven worden?
+* Zijn alle pagina's responsive?
+* Is de website / de data van de gebruikers veilig?
+* Is dit de beste oplossing voor dit specifieke doeleinde?
+* Draagt deze functionaliteit bij aan het doel van de gebruiker?
+* Zijn er geen ongebruikte stukjes code?
+* Past deze vormgeving bij de doelgroep?
+* Voldoet de code aan de code standaarden van ons groepje?
+
+Daarnaast hebben we gedurende het project gebruik gemaakt van verschillende evaluatiemethoden en -technieken om ons ontwerp te verfijnen en te valideren. Voorbeelden hiervan zijn: 
+
+* Peer reviews: Door elkaars werk te bekijken en te bespreken konden we waardevolle tips geven en verbeteringen toepassen.
+* Code reviews: Door regelmatig elkaars code te controleren konden we ervoor zorgen dat deze aan onze code standaarden voldeed en dat mogelijke fouten werden opgezocht en opgelost.
+
+Door deze evaluatiemethoden en -technieken in te zetten hebben we ons ontwerp kunnen verfijnen en valideren, en hebben we ervoor gezorgd dat ons prototype aan de gestelde eisen en verwachtingen voldoet.
+
 
 ###
 
@@ -365,7 +374,8 @@ Hieronder staan vragen die ik mijzelf op verschillende momenten  tijdens het p
 
 * leg niet te veel nadruk op semantische code (wel mee beginnen daarna zijn classes prima)
 * begin met een goede mappenstructuur en begin vanuit daar te branchen
-* 
+* zorg voor een goede git-strategie door regelmatig te committen en te branchen / mergen
+* stel duidelijke code-standaarden op binnen het team
 
 ***
 
