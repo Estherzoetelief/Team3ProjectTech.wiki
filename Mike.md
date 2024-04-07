@@ -140,6 +140,11 @@ De setup ging was hobbelig, maar het is gelukt.
 <img width="1781" alt="Screenshot 2024-04-07 at 23 05 13" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/59b9e88f-b2da-437a-9f1a-daa7bfc767c9">
 <img width="1146" alt="Screenshot 2024-04-07 at 23 33 28" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/61623fac-e21b-4197-bfa3-f52bc440d017">
 <img width="1146" alt="Screenshot 2024-04-07 at 23 34 24" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/7693ed21-1bc4-40e4-9c39-14e4f79a856c">
+
+>Ik ben alle files langsgegaan van mijn teamgenoten en tot op zekere hoogte de fouten en regels gefixt. Niet iedereen bleek zich even strict te houden aan onze developer-rules, maar dat is natuurlijk geen probleem, want daar kan ESlint bij helpen. Ik heb veel met autofix kunnen oplossen en hier en daar waren wat manual changes nodig (bijv met lege values, never reads, never declared, etc.) maar echt op functioneel vlak heb ik niets aangepast omdat dat met de werking van stukken code van anderen gaat klooien en dat moet ik niet hebben. Ik heb mijn taak uitgevoerd en de overige problemen gerapporteerd naar het team.
+
+ESlint is erg nuttig en zeker als je dit zou masteren erg funcitoneel. Er zit potentie is en goed om mijn eerste indruk er alvast mee gemaakt te hebben.
+
 <img width="1146" alt="Screenshot 2024-04-07 at 23 35 28" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/872b9119-701d-4d31-b98f-54db0d5cb177">
 
 
