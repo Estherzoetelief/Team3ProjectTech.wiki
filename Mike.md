@@ -65,11 +65,17 @@ stijlblad
 
 
 ## D. Evalueren
-### Schermschetsen
+### Mijn evaluatiemethoden
 
--
+* kan de code efficienter gemaakt worden?
+* begrijp ik wat er gebeurd en kan ik het desnoods herschrijven?
+* draagt deze functie bij aan het doel van de gebruiker?
+* zijn er geen unread values, undeclared stukjes, of andere onhandigheden? 
+* voldoet alle de code aan de code rules/standards van ons team
 
 
+## E. Samen ontwerpen
+### Mijn evaluatiemethoden
 
 
  
