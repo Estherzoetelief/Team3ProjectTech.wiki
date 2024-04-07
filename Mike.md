@@ -49,6 +49,24 @@ Ontdek een eindeloze stroom van inspiratie op de "Voor Jou" pagina van Spark. Bl
 
 > Platformen die mij geholpen hebben, ter inspiratie: TikTok, Cosmos.so, Indeed, Unsplash & LinkedIn.
 
+
+## C. Prototypen en uitwerken
+### Schermschetsen
+Voordat we in de code zijn gedoken, hebben we als team in Figma schermschetsen gemaakt waarin we de structuur, layout en functionaliteit van de website hebben vastgesteld. Gedurende het project hebben we Figma ook gebruikt om te gemakkelijk experimenteren met nieuwe pagina's, vormgeving of content. Hieronder zie je voorbeelden van schermontwerpen. Voor een volledige weergave, gebruik de volgende link: [Figma File](https://www.figma.com/file/L8zYhrHdHj6mJAQhZMukHX/Het-WonderTeam---App?type=design&node-id=0-1&mode=design&t=Fk7aEY9FajODry4U-0)
+
+mijn schetsen:
+
+<img width="813" alt="image" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/07a6b200-37dc-4a02-a774-07ee1e355058">
+
+<img width="813" alt="image" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/4d463157-7c51-4954-aa7b-5f924830bc15">
+
+stijlblad
+![stijlblad.figma](https://private-user-images.githubusercontent.com/144062046/317731652-9af59901-ee60-474d-8ca4-86cd1472e128.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTI1MTY2MjAsIm5iZiI6MTcxMjUxNjMyMCwicGF0aCI6Ii8xNDQwNjIwNDYvMzE3NzMxNjUyLTlhZjU5OTAxLWVlNjAtNDc0ZC04Y2E0LTg2Y2QxNDcyZTEyOC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNDA3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDQwN1QxODU4NDBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02Y2MyMmE4OGUxOTBkMzMwN2I3NjE0MzJkYWNiYjVmN2RkMzE4YjViMDU5MGRkNWIyNDBiMmQ4ZjhiNmRmNmY4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.ox27oSjpELd36ftb7fTOoFkKGknHpb_XVrr0ux1ue_g)
+
+
+## D. Evalueren
+### Schermschetsen
+
 -
 
 
