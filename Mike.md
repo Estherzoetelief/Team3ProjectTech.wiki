@@ -78,18 +78,8 @@ Ik ben bezig geweest met code om afbeeldingen op te slaan in de webserver. Want 
 
 > // Deze gaan we niet gebruiken want we willen afbeeldingen op schijf opslaan, webserver.
 AFBEELDINGEN TOEVOEGEN AAN DE DATABASE
-const photosCollection = db.collection('photos');
 
-app.post('/api/portfolio/photos', (req, res) => {
-    const { userId, photoData } = req.body;
-
-Opslaan van de foto in de database
-photosCollection.insertOne({ userId, photoData }, (err, result) => {
- if (err) return res.status(500).send(err);
-   res.status(201).send('Photo added to portfolio successfully');
-   });
- });
-
+<img width="725" alt="image" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/8654c8d6-b83d-4dbe-8924-f3cdeea8bc49">
 
 
 ik dacht voor de toekomst misschien de afbeeldingen kunnen verwijderen, dus ik het een stukje theorie geschreven zodat we de fs functie eventueel kunnen gebruiken, op een later stadium.
@@ -103,74 +93,13 @@ ik dacht voor de toekomst misschien de afbeeldingen kunnen verwijderen, dus ik h
 
 
 Code voor opslaan fotos in webserver.
- const multer = require('multer')
- const storage = multer.diskStorage({
-    destination: function (req, file, cb) {
-      cb(null, './uploads')
-    },
-    filename: function (req, file, cb) {
-      cb(null, file.originalname)
-    }
-})
-const upload = multer({ storage: storage })
+ 
+<img width="526" alt="image" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/443083cb-8a70-4e39-827a-3fffa264f7e4">
 
-
-app.use('/a',express.static('/b'));
-Above line would serve all files/folders inside of the 'b' directory
-And make them accessible through http://localhost:3000/a.
-
-app.use(express.static(__dirname + '/public'));
-app.use('/uploads', express.static('uploads'));
-
-app.post('/profile-upload-single', upload.single('profile-file'), function (req, res, next) {
-  // req.file is the `profile-file` file
-  // req.body will hold the text fields, if there were any
-  console.log(JSON.stringify(req.file))
-  var response = '<a href="/">Home</a><br>'
-  response += "Files uploaded successfully.<br>"
-  response += `<img src="${req.file.path}" /><br>`
-  return res.send(response)
-})
-
-app.post('/profile-upload-multiple', upload.array('profile-files', 12), function (req, res, next) {
-    // req.files is array of `profile-files` files
-    // req.body will contain the text fields, if there were any
-    var response = '<a href="/">Home</a><br>'
-    response += "Files uploaded successfully.<br>"
-    for(var i=0;i<req.files.length;i++){
-        response += `<img src="${req.files[i].path}" /><br>`
-    }
-    
-    return res.send(response)
-})
-   
-
-app.listen(port,() => console.log(`Server running on port ${port}!`))_
 
 Hier schrijf ik nu het deel van de images van esther haar portfolio pagina vervangen of toevoegen met de images die geupload zijn in mijn deel.
 
-const path = require('path');
-const fs = require('fs');
-
-app.use(express.static('public'));
-
-app.get('/images', (req, res) => {
-    const imageDir = path.join(__dirname, 'uploads');
-    fs.readdir(imageDir, (err, files) => {
-        if (err) {
-            console.error('Error reading directory:', err);
-            res.status(500).send('Error reading directory');
-            return;
-        }
-
-        const images = files.filter(file => file.endsWith('.png') || file.endsWith('.jpg'));
-        res.json(images);
-    });
-});
-
-app.listen(port, () => {
-    console.log(`Server listening at http://localhost:${port}`);
-});
+<img width="848" alt="image" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/a55877c3-f83b-413e-97d5-35f262a128ac">
 
 
 ### Week 6
