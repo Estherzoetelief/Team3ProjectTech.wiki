@@ -324,7 +324,14 @@ Uiteindelijk besloot ik dat de gridmethode de meest geschikte optie was voor mij
 
 ## Idee en visualisatie 
 
-Vanaf het begin toen we hadden bedacht dat we een portfolio wouden ipv een profiel was ik al erg enthousiast. Tijdens het brainstormen had ik bedacht om bij een portfolio afgescheiden van elkaar het werk van diegene te kunnen zien maar ook de requests. Ik kwam op dit idee omdat dit natuurlijk overal wordt gebruikt. Deze manier werkt dus goed en mensen kennen het. Dat zorgt voor famil
+> Vanaf het begin toen we hadden bedacht dat we een portfolio wouden ipv een profiel was ik al erg enthousiast. Tijdens het brainstormen had ik bedacht om bij een portfolio afgescheiden van elkaar het werk van diegene te kunnen zien maar ook de requests. Ik kwam op dit idee omdat dit natuurlijk overal wordt gebruikt. Deze manier werkt dus goed en mensen kennen het. Dat zorgt voor familiarity: 
+<img width="301" alt="Scherm­afbeelding 2024-04-08 om 01 30 21" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/019d94db-4fe2-43a0-9abe-c1bbd7dfe4ac">
+<img width="300" alt="Scherm­afbeelding 2024-04-08 om 01 27 20" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/fb225243-47cb-4078-a4e4-a5edb81ab026">
+
+Ook had ik van te voren wel al bedacht dat de knop een mooie animatie moest krijgen. 
+
+https://medium.com/@belindakoech01/the-principle-of-familiarity-6be9dc11ee98
+
 <img width="250" alt="Scherm­afbeelding 2024-04-08 om 00 23 55" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/44cbd335-6b18-4e57-a81e-9b93256741bf">
 <img width="250" alt="Scherm­afbeelding 2024-04-08 om 00 23 36" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/5c17d282-c68e-4dbb-85e6-71ab1bf11ce3">
 <img width="200" alt="Scherm­afbeelding 2024-03-08 om 13 04 43" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/0bb6ac57-9b4a-4cbb-a340-8626d6b96d04">
@@ -424,9 +431,6 @@ Ik heb op codepen opgezocht hoe andere dit gebruikte:
 
 > <https://codepen.io/francisco1990Web/pen/qBVWBdL>
 
-Ik heb dus gekozen voor ScrollintoView omdat dit en de beste semantische code is waarbij je kan blijven scrollen maar waar je ook de smooth behaviour kan gebruiken. Ik heb een code van code pen opnieuw opgeschreven naar mijn eigen code.  
-
-
 ```Javascript 
 const exampleScroll = document.querySelector('.example');
 
@@ -457,6 +461,8 @@ Uiteindelijk werkt hierdoor dus weer de z-index endus de blur, de scroll en de k
 ## Resultaat 
 
 ## beargumenteren ontwerp en codeer keuzes. 
+
+Ik heb dus gekozen voor ScrollintoView omdat dit en de beste semantische code is waarbij je kan blijven scrollen maar waar je ook de smooth behaviour kan gebruiken. Ik heb een code van code pen opnieuw opgeschreven naar mijn eigen code.  
 
 
 
