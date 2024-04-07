@@ -129,11 +129,11 @@ De setup ging was hobbelig, maar het is gelukt.
 >maar ook heb ik video's gekeken om mij de basics te leren en hoe je er het beste mee om kan gaan, en waar het allemaal wel niet goed voor is. [Video van Olli](https://www.youtube.com/watch?v=fslNny60HzI)
 
 <img width="1800" alt="Screenshot 2024-04-07 at 22 26 10" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/6c063347-ec81-4796-ad5e-f7d80ffb33e2">
+<img width="1800" alt="Screenshot 2024-04-07 at 22 42 43" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/7dd12491-b3ed-428b-b8ee-0ec4eb0414e7">
+<img width="762" alt="Screenshot 2024-04-07 at 22 42 58" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/9abafbfc-76f2-45c3-a187-62a94e24d6c3">
 
 >Ik wilde eerste zelf mijn rules gaan schrijven aan de hand van linter.org, maar helaas moest ik dit stopzetten door een terugkomen error die ik kreeg. (ik kon de eslint niet runnen) Om die reden ben ik gaan troubleshooten en door 'npm eslint init' te runnen en de vragenlijst in te vullen hielp al een hoop, na een fresh re-install van eslint etc.
 
-<img width="1800" alt="Screenshot 2024-04-07 at 22 42 43" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/7dd12491-b3ed-428b-b8ee-0ec4eb0414e7">
-<img width="762" alt="Screenshot 2024-04-07 at 22 42 58" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/9abafbfc-76f2-45c3-a187-62a94e24d6c3">
 <img width="762" alt="Screenshot 2024-04-07 at 22 47 07" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/f8da0712-caa0-45af-b63e-26c0dee7e82c">
 <img width="1146" alt="Screenshot 2024-04-07 at 22 49 14" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/0f5621e1-7004-4243-83bd-38a30208fe55">
 <img width="1146" alt="Screenshot 2024-04-07 at 22 50 23" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144069925/e150e7cb-9404-4715-a7dc-d6b76bf605d5">
