@@ -83,8 +83,51 @@ Ook heb ik een aantal filmpjes gekeken om mij beter te verdiepen met hoe het wer
 
 ***
 
+##loading page 
 
 Ik ben begonnen met het toevoegen van een loading page component. Dit heb ik gedaan met behulp 
+
+##Form component
+
+##Faqs component 
+
+### onderzoek 
+
+### Resultaat 
+
+document.addEventListener("DOMContentLoaded", function () {
+  var toggles = document.querySelectorAll(".ladingPageFaqs_faq__question-toggle");
+  var answers = document.querySelectorAll(".ladingPageFaqs_faq__answer");
+  var questions = document.querySelectorAll(".ladingPageFaqs_faq__question");
+
+  // Toggle functie
+  function toggleAnswer(index) {
+    toggles[index].classList.toggle("minus");
+    answers[index].classList.toggle("visible");
+  }
+
+  // Click eventlistener toevoegen aan toggles
+  toggles.forEach(function (toggle, index) {
+    toggle.addEventListener("click", function () {
+      toggleAnswer(index);
+    });
+  });
+
+  // Click eventlistener toevoegen aan vragen
+  questions.forEach(function (question, index) {
+    question.addEventListener("click", function () {
+      toggleAnswer(index);
+    });
+  });
+});
+
+
+### conclusie ontwerp keuzes 
+
+
+
+
+
 
 
 
@@ -96,29 +139,30 @@ Ik ben begonnen met het toevoegen van een loading page component. Dit heb ik ged
 
 ## Wat doet de transistion nou precies?
 
-Nadat ik de loading transistion heb gemaakt wou ik graag aan de slag met de page transistion. Eerst ben ik mij gaan verdiepen in hoe dat nou precies werkt. 
+> Nadat ik de loading transistion heb gemaakt wou ik graag aan de slag met de page transistion. Eerst ben ik mij gaan verdiepen in hoe dat nou precies werkt. 
 
-als je een page trainsistion wilt uitvoeren moet je verschillende dingen doen: 
+### als je een page trainsistion wilt uitvoeren moet je verschillende dingen doen: 
 
-* Zorg voor het laden en positioneren van de oude en nieuwe inhoud.
-* Animeer de oude en nieuwe staten om de transitie te creëren.
-* Voorkom dat onbedoelde gebruikersinteracties met de oude inhoud problemen veroorzaken.
-* Verwijder de oude inhoud zodra de transitie is voltooid.
+> * Zorg voor het laden en positioneren van de oude en nieuwe inhoud.
+> * Animeer de oude en nieuwe staten om de transitie te creëren.
+> * Voorkom dat onbedoelde gebruikersinteracties met de oude inhoud problemen veroorzaken.
+> * Verwijder de oude inhoud zodra de transitie is voltooid.
 
-https://developer.mozilla.org/en-US/docs/Web/API/View_Transitions_API
+Bron: https://developer.mozilla.org/en-US/docs/Web/API/View_Transitions_API
 
 ## Methode 1: Jquery: 
 
 ### theorie van Jquery
 
-een Jquery is een bekende liberary die je kan gebruiken in JS. Het zorgt ervoor dat je makkelijk met de html kan samenwerken en de dom kan manipuleren. 
-Zo kan je als je Jquery gebruikt: 
+> een Jquery is een bekende liberary die je kan gebruiken in JS. Het zorgt ervoor dat je makkelijk met de html kan samenwerken en de dom kan manipuleren. 
+
+### Zo gebruik je jquery: 
 
 ```Javasript
  $("roepenVanDeHtml")
 ```
 
-> gemakkelijk html oproepen. Je kan daarachter gelijk met een punt aangeven wat dat element moet doen zoals bijvoorbeeld: 
+> Je kan gemakkelijk html oproepen. Je kan daarachter gelijk met een punt aangeven wat dat element moet doen zoals bijvoorbeeld: 
 
 ```Javasript
  $(".loader").fadeIn() en $(".loader").fadeOut() 
@@ -142,34 +186,27 @@ Het maakt gebruik van JavaScript om HTTP-verzoeken naar de server te sturen en d
 
 
 
+### Stappenplan met onderzoek: 
 
+> 1. Ik ging verder op onderzoek uit en vroeg tijdens een interview of ik dit zelf kon doen. Deze persoon raadde mij het af omdat het heel erg ingewikkeld was. Je moet namelijk de content dynamisch en en uit laden vertelde hij. Toch was ik erg nieuwsgierig toe hoe ver ik kon komen en hoeveel ik kon leren. 
+> 2. Ik ging veel artikelen lezen en kwam uiteindelijk uit op dit: 
+ https://code.tutsplus.com/how-to-load-in-and-animate-content-with-jquery--net-26t
 
-> Ik ging verder op onderzoek uit en vroeg tijdens een interview of ik dit zelf kon doen. Deze persoon raadde mij het af omdat het heel erg ingewikkeld was. Je moet namelijk de content dynamisch en en uit laden vertelde hij. Toch was ik erg nieuwsgierig toe hoe ver ik kon komen en hoeveel ik kon leren. 
+> 3. Hiervandaan heb ik mijn eigen code pen geschreven met behulp van de tutorial. 
+> 4. Toch vond ik dat de overgang nog niet soepel genoeg was en vond ik de code niet helemaal correct geschreven hoe ik het zou schrijven. 
+> 5. Ik wou dus verder gaan zoeken of ik een betere methode had. 
+ https://codepen.io/Esther-Zoetelief/pen/GRLypBZ
 
-Ik ging veel artikelen lezen en kwam uiteindelijk uit op dit: 
-> https://code.tutsplus.com/how-to-load-in-and-animate-content-with-jquery--net-26t
+> 6. Ik zocht wat tutorials en kwam bij deze uit. In de video wordt een plugin barba gebruikt. De link heb ik opgezocht en kwam ik hieruit.  
+https://www.youtube.com/watch?v=l2N8Xrsg2y4
+https://unpkg.com/browse/@barba/core@2.4.0/
 
-Hiervandaan heb ik mijn eigen code pen geschreven met behulp van de tutorial. Toch vond ik dat de overgang nog niet soepel genoeg was en vond ik de code niet helemaal correct geschreven hoe ik het zou schrijven. Ik wou dus verder gaan zoeken of ik een betere methode had. 
-> https://codepen.io/Esther-Zoetelief/pen/GRLypBZ
+> 7. Ik vond het lastig om te begrijpen wat ik hiermee moest doen. Ik heb wel vaker pluginss gebruikt maar weet nog niet altijd goed hoe ik het moet gebruiken. Daarom zocht ik op hoe je deze plugin moest gebruiken en kwam ik hieruit. 
+ https://unpkg.com/pouchdb@3.2.1/docs/_site/getting-started.html
 
-Ik zocht wat tutorials en kwam bij deze uit. 
+> 8. Deze link had een video erbij en liet zien hoe ik zon npm moest instaleren. Ik heb dit zorgvuldig bekeken en veel geleerd, vooral dat mensen dit 10 jaar geleden al begrepen. Maar helaas was ik nog niet heel veel verder gekomen wat ik met de barba moest doen.  https://www.youtube.com/watch?v=-Z7UF2TuSp0&t=3002s
 
-> https://www.youtube.com/watch?v=l2N8Xrsg2y4
-
-In de video wordt een plugin barba gebruikt. De link heb ik opgezocht en kwam ik hieruit. 
-
-> https://unpkg.com/browse/@barba/core@2.4.0/
-
-Ik vond het lastig om te begrijpen wat ik hiermee moest doen. Ik heb wel vaker pluginss gebruikt maar weet nog niet altijd goed hoe ik het moet gebruiken. Daarom zocht ik op hoe je deze plugin moest gebruiken en kwam ik hieruit. 
-
-> https://unpkg.com/pouchdb@3.2.1/docs/_site/getting-started.html
-
-Deze link had een video erbij en liet zien hoe ik zon npm moest instaleren. Ik heb dit zorgvuldig bekeken en veel geleerd, vooral dat mensen dit 10 jaar geleden al begrepen. Maar helaas was ik nog niet heel veel verder gekomen wat ik met de barba moest doen. 
-
-> https://www.youtube.com/watch?v=-Z7UF2TuSp0&t=3002s
-
-Toen ging ik de readme lezen van de barba en kwam ik eral snel achter dat je een npm moest instaleren en een link in je script moest zetten. Ik heb in mijn terminal de npm geinstalleerd. 
-Toen ben ik de code half gaan schrijven met mijn eigen code en een paar toegevoegde tabladen. Ik kwam er al snel achter dat je beter code pen kan gebruiken zodat geen andere code je werk beinvloed aangezien we 1 css pagina hebben voor alle tabladen. 
+> 9. Toen ging ik de readme lezen van de barba en kwam ik eral snel achter dat je een npm moest instaleren en een link in je script moest zetten. Ik heb in mijn terminal de npm geinstalleerd. Toen ben ik de code half gaan schrijven met mijn eigen code en een paar toegevoegde tabladen. Ik kwam er al snel achter dat je beter code pen kan gebruiken zodat geen andere code je werk beinvloed aangezien we 1 css pagina hebben voor alle tabladen. 
 
 ***
 
@@ -367,7 +404,7 @@ btn.addEventListener('click', function () {
 
 
 
-# scrollTo()
+## scrollTo()
 
 > Met deze methode kun je nauwkeurig scrollen naar een specifieke positie, zowel horizontaal als verticaal. Het is handig als je echt specifiek wilt zijn over waar je naartoe wilt scrollen. Het het kost meer werk dan scrollIntoView(), maar het geeft wel meer controle. Ik denk dat dit een soort position absolute is waarmee je gewoon met pixels of andere maten het precies afmeet. 
 
@@ -379,7 +416,7 @@ scroll(x-coord, y-coord)
 
 > <https://developer.mozilla.org/en-US/docs/Web/API/Window/scroll>
 
-# scrollLeft
+## scrollLeft
 
 > Als je alleen horizontaal wilt scrollen, is dit de methode die je moet gebruiken. Het is zeer specifiek voor horizontaal scrollen. Het enige nadeel is dat het alleen werkt voor horizontaal scrollen en niet voor verticaal scrollen.
 
@@ -391,7 +428,14 @@ scroll(x-coord, y-coord)
 
 ## left & right 
 
-
 ***
 
-***
+#Portfolio page Jobs side
+
+#Matchbutton 
+
+
+
+
+
+
