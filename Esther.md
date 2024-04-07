@@ -447,6 +447,33 @@ btn.addEventListener('click', function () {
 
 ## Prototypen en itereren
 
+Eerste code zonder het scrollen: 
+
+```javascript
+const button = document.getElementById('animationButton');
+const elementJobs = document.getElementById("jobsElement");
+const elementWork = document.getElementById("workElement");
+const buttonJobs = document.getElementById("buttonJobs");
+const buttonWork = document.getElementById("buttonWork");
+
+const workClick = () => {
+    button.style.left = '0';
+    elementJobs.style.display = 'none';
+    elementWork.style.display = 'block';
+};
+
+const jobsClick = () => {
+    button.style.left = '5em';
+    console.log("hallo");
+    elementJobs.style.display = 'block';
+    elementWork.style.display = 'none';
+};
+
+buttonJobs.addEventListener("click", jobsClick);
+buttonWork.addEventListener("click", workClick);
+``` 
+
+> Ik heb de bovenstaande code veranderd na aanleidng van feedback van Micheal. 
 
 > Eerst heb ik gekozen voor een transform translate X methode.
 Dvm width: 200vw en display flex zette ik de twee secties naast elkaar. 
