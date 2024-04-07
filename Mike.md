@@ -80,10 +80,10 @@ Ik ben bezig geweest met code om afbeeldingen op te slaan in de webserver. Want 
 AFBEELDINGEN TOEVOEGEN AAN DE DATABASE
 const photosCollection = db.collection('photos');
 
-> app.post('/api/portfolio/photos', (req, res) => {
+app.post('/api/portfolio/photos', (req, res) => {
     const { userId, photoData } = req.body;
 
-> Opslaan van de foto in de database
+Opslaan van de foto in de database
 photosCollection.insertOne({ userId, photoData }, (err, result) => {
  if (err) return res.status(500).send(err);
    res.status(201).send('Photo added to portfolio successfully');
@@ -102,7 +102,7 @@ ik dacht voor de toekomst misschien de afbeeldingen kunnen verwijderen, dus ik h
  verwijderen van bestanden, dan kan fs daarbij van pas komen.
 
 
->  Code voor opslaan fotos in webserver.
+Code voor opslaan fotos in webserver.
  const multer = require('multer')
  const storage = multer.diskStorage({
     destination: function (req, file, cb) {
@@ -115,14 +115,14 @@ ik dacht voor de toekomst misschien de afbeeldingen kunnen verwijderen, dus ik h
 const upload = multer({ storage: storage })
 
 
->app.use('/a',express.static('/b'));
+app.use('/a',express.static('/b'));
 Above line would serve all files/folders inside of the 'b' directory
 And make them accessible through http://localhost:3000/a.
 
->app.use(express.static(__dirname + '/public'));
+app.use(express.static(__dirname + '/public'));
 app.use('/uploads', express.static('uploads'));
 
->app.post('/profile-upload-single', upload.single('profile-file'), function (req, res, next) {
+app.post('/profile-upload-single', upload.single('profile-file'), function (req, res, next) {
   // req.file is the `profile-file` file
   // req.body will hold the text fields, if there were any
   console.log(JSON.stringify(req.file))
@@ -132,7 +132,7 @@ app.use('/uploads', express.static('uploads'));
   return res.send(response)
 })
 
->app.post('/profile-upload-multiple', upload.array('profile-files', 12), function (req, res, next) {
+app.post('/profile-upload-multiple', upload.array('profile-files', 12), function (req, res, next) {
     // req.files is array of `profile-files` files
     // req.body will contain the text fields, if there were any
     var response = '<a href="/">Home</a><br>'
@@ -145,11 +145,11 @@ app.use('/uploads', express.static('uploads'));
 })
    
 
-> app.listen(port,() => console.log(`Server running on port ${port}!`))_
+app.listen(port,() => console.log(`Server running on port ${port}!`))_
 
 Hier schrijf ik nu het deel van de images van esther haar portfolio pagina vervangen of toevoegen met de images die geupload zijn in mijn deel.
 
->const path = require('path');
+const path = require('path');
 const fs = require('fs');
 
 app.use(express.static('public'));
