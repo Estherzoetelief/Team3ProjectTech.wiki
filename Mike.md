@@ -78,6 +78,9 @@ stijlblad
 ### Mijn ervaring
 Ons team was veel op zich zelf bezig aan het begin. We hebben het wat closer kunnen maken. Iedereen werd bij elkaar betrokken en op een gegeven moment veel aan het helpen met ieders code en componenten. Ik heb een ontzettend groot deel van dit project samen gewerkt. Ik heb denk ik dit project 60% geholpen en 40% aan mijn eigen component gewerkt. Zeker het begin van dit project heb ik veel van mijn competentie 'E' laten zien. Maar dat beviel me wel hoor, we waren een goed team en iedereen kon elkaar aanvullen.
 
+Het samenkomen van de code ging meermaals verkeerd. Ik en Niels waren tot de conclusie gekomen dat de mappenstructuur niet overeen kan bij iedereen en dat zorgden voor veel problemen, althans dat was een van de oorzaken, er was logischerwijs wel meer aan de hand, maar dat kun je op dat moment niet plaatsen omdat je echt nog de ervaring mist als developer(s).
+
+Onze vervolgens besproken structuur:
 
  
 ## Logboek
