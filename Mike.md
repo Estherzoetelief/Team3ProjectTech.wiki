@@ -75,7 +75,8 @@ stijlblad
 
 
 ## E. Samen ontwerpen
-### Mijn evaluatiemethoden
+### Mijn ervaring
+Ons team was veel op zich zelf bezig aan het begin. We hebben het wat closer kunnen maken. Iedereen werd bij elkaar betrokken en op een gegeven moment veel aan het helpen met ieders code en componenten. Ik heb een ontzettend groot deel van dit project samen gewerkt. Ik heb denk ik dit project 60% geholpen en 40% aan mijn eigen component gewerkt. Zeker het begin van dit project heb ik veel van mijn competentie 'E' laten zien. Maar dat beviel me wel hoor, we waren een goed team en iedereen kon elkaar aanvullen.
 
 
  
