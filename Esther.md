@@ -51,15 +51,18 @@ Feedback van: Micheal
 ***
 
 # loading page 
-
 ## Idee en visualisatie 
+We wouden een professionele opening. En dat begint natuurlijk gelijk goed als je een loading page toevoegd.
+
 <img width="300" alt="Scherm­afbeelding 2024-04-08 om 01 10 25" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/f68e6bae-3e53-4900-887d-665ca593058f">
 
 <img width="300" alt="Scherm­afbeelding 2024-04-08 om 01 10 25" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/f68e6bae-3e53-4900-887d-665ca593058f">
 
 ## onderzoek 
+Ik ben lang bezig geweest met het zoeken van een goeie semantisce manier om tekst op te splitsen in aparte letters. uiteindelijk ben ik uitgekomen bij deze plug in: https://letteringjs.com/ ik wou deze eerst gebruiken voor een tekst die ik wou curven. Ik heb daar alle informatie over gelezen maar toch besloten om er niks mee te doen. Uiteindelijk kon ik deze plugin dus instaleren en alsnog gebruiken voor de loading page. 
 
 ## Prototypen en itereren
+
 
 ## Resultaat 
 
