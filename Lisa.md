@@ -152,7 +152,7 @@ Ik heb later in de code dee vormgeving nog een beetje aangepast, want het leek m
 ### Filteren ( 2 methodes )
 Voor zowel de requests page als de landing page heb ik de mogelijkheid om te filteren toegevoegd.  Filters maken de pagina's toegankelijker voor een breder scala aan gebruikers doordat ze de mogelijkheid bieden om de informatie op verschillende manieren te ordenen en te presenteren. Dit vergroot de bruikbaarheid van de pagina's voor gebruikers met diverse achtergronden, voorkeuren en doelen. Ook kunnen gebruikers snel specifieke informatie vinden zonder door overbodige of irrelevante inhoud te hoeven bladeren. Dit vermindert de cognitieve belasting en versnelt het proces van het vinden van relevante content, waardoor de algehele efficiëntie van de pagina wordt verbeterd.
 
-**Filter methode 1**
+### Filter methode 1
 Ik als front-ender had de taak op mij genomen om de filters te fixen. Ik heb twee verschillende methodes gebruikt om te kunnen filteren. De eerste methode was echter ongeschikt om te gebruiken omdat hij semantisch incorrect was.
 Ik gebruikte namelijk classes op de filter items om deze vervolgens op te roepen met de javascript en de overige een class met =: “hide” te geven. Met deze methode heb ik de functie van classes dus verkeerd toegepast aangezien je deze alleen mag gebruiken voor doeleinden die met de vormgeving te maken hebben.
 Dit was niet alleen de reden dat ik opzoek was naar een andere manier om te filteren, mijn docent Ivo had namelijk aangegeven dat het fijn is om met een extern JSON bestand te werken, om te filteren. Met deze feedback ben ik aan de slag gegaan om te werken aan de tweede filters methode.
