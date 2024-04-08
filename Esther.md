@@ -72,7 +72,7 @@ Naast gsap heb je ook andere alternatieven:
 
 Deze twee gebruiken in de code meer de stijl van jquery en gsap is helemaal anders en makkelijker: 
 
-*** Anime.js
+###  Anime.js
 ```javascript
 anime({
   targets: '.box',
@@ -82,7 +82,7 @@ anime({
   loop: true
 });
 ```
-***  Velocity.js
+###  Velocity.js
 ```javascript
 $('.box').velocity({
   translateX: 250
@@ -93,7 +93,7 @@ $('.box').velocity({
 });
 ```
 
-*** GSAP
+###  GSAP
 ```javascript
 gsap.to('.box', {
   x: 250,
@@ -102,8 +102,9 @@ gsap.to('.box', {
   repeat: -1,
   yoyo: true
 });
+```
 
-Ik ben lang bezig geweest met het zoeken van een goeie semantisce manier om tekst op te splitsen in aparte letters. uiteindelijk ben ik uitgekomen bij deze plug in: https://letteringjs.com/ ik wou deze eerst gebruiken voor een tekst die ik wou curven. Ik heb daar alle informatie over gelezen maar toch besloten om er niks mee te doen. Uiteindelijk kon ik deze plugin dus instaleren en alsnog gebruiken voor de loading page. 
+> Ik ben lang bezig geweest met het zoeken van een goeie semantisce manier om tekst op te splitsen in aparte letters. uiteindelijk ben ik uitgekomen bij deze plug in: https://letteringjs.com/ ik wou deze eerst gebruiken voor een tekst die ik wou curven. Ik heb daar alle informatie over gelezen maar toch besloten om er niks mee te doen. Uiteindelijk kon ik deze plugin dus instaleren en alsnog gebruiken voor de loading page. 
 
 ## Prototypen en itereren
 
