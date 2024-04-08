@@ -1024,13 +1024,13 @@ transform-origin: center center;
 # Samenwerken
 
 
-Toen we ons project begonnen, hadden we eigenlijk geen duidelijke rollen afgebakend. Maar na verloop van tijd nam iedereen vanzelf bepaalde taken op zich. Als ik er nu op terugkijk, realiseer ik me dat ik eigenlijk een beetje van alles deed binnen ons team. Ik organiseerde de teamvergaderingen en zorgde ervoor dat iedereen zich op zijn gemak voelde door af en toe te peilen hoe het met iedereen ging. En ja, ik was ook altijd aanwezig tijdens de lessen. Niet alleen om aantekeningen te maken, maar ook om de discussies te leiden en ervoor te zorgen dat we allemaal op dezelfde pagina zaten.
+> Toen we ons project begonnen, hadden we eigenlijk geen duidelijke rollen afgebakend. Maar na verloop van tijd nam iedereen vanzelf bepaalde taken op zich. Als ik er nu op terugkijk, realiseer ik me dat ik eigenlijk een beetje van alles deed binnen ons team. Ik organiseerde de teamvergaderingen en zorgde ervoor dat iedereen zich op zijn gemak voelde door af en toe te peilen hoe het met iedereen ging. En ja, ik was ook altijd aanwezig tijdens de lessen. Niet alleen om aantekeningen te maken, maar ook om de discussies te leiden en ervoor te zorgen dat we allemaal op dezelfde pagina zaten.
 
-Een van mijn belangrijkste taken was het opstellen en bijhouden van onze projectplanning. Tijdens onze teambijeenkomsten stuurde ik de gesprekken aan om ervoor te zorgen dat we duidelijke afspraken maakten en dat iedereen wist wat er van hen werd verwacht. Daarnaast zorgde ik ervoor dat onze wiki-structuur goed georganiseerd was en dat alle informatie op de juiste plek stond, zodat iedereen gemakkelijk kon vinden wat ze nodig hadden.
+> Een van mijn belangrijkste taken was het opstellen en bijhouden van onze projectplanning. Tijdens onze teambijeenkomsten stuurde ik de gesprekken aan om ervoor te zorgen dat we duidelijke afspraken maakten en dat iedereen wist wat er van hen werd verwacht. Daarnaast zorgde ik ervoor dat onze wiki-structuur goed georganiseerd was en dat alle informatie op de juiste plek stond, zodat iedereen gemakkelijk kon vinden wat ze nodig hadden.
 
-In onze groepschat was ik behoorlijk actief en had ik regelmatig overleg met mijn teamgenoten. Op die manier was ik altijd goed op de hoogte van wat er speelde en kon ik snel ingrijpen als dat nodig was. Maar het ging niet alleen om de organisatie; ik was ook betrokken bij het vormgeven van ons projectidee. Ik heb alle ruwe schetsen gemaakt en de lijst met vereisten opgesteld, zodat we wisten wat we moesten doen.
+> In onze groepschat was ik behoorlijk actief en had ik regelmatig overleg met mijn teamgenoten. Op die manier was ik altijd goed op de hoogte van wat er speelde en kon ik snel ingrijpen als dat nodig was. Maar het ging niet alleen om de organisatie; ik was ook betrokken bij het vormgeven van ons projectidee. Ik heb alle ruwe schetsen gemaakt en de lijst met vereisten opgesteld, zodat we wisten wat we moesten doen.
 
-Dus ja, ik was misschien wel de lijm die ons team bij elkaar hield. Ik zorgde ervoor dat alle technische aspecten soepel verliepen door de code en documentatie bij te houden, maar ik was ook degene die ervoor zorgde dat we als team goed functioneerden. Mijn inzet en toewijding aan ons project waren essentieel voor ons succes.
+> Dus ja, ik was misschien wel de lijm die ons team bij elkaar hield. Ik zorgde ervoor dat alle technische aspecten soepel verliepen door de code en documentatie bij te houden, maar ik was ook degene die ervoor zorgde dat we als team goed functioneerden. Mijn inzet en toewijding aan ons project waren essentieel voor ons succes.
 
 
 <img width="300" alt="Scherm­afbeelding 2024-04-08 om 01 10 19" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/36536d61-96be-4f1f-83e2-32e0cb43cdd8">
@@ -1040,71 +1040,67 @@ Dus ja, ik was misschien wel de lijm die ons team bij elkaar hield. Ik zorgde er
 
 ### Teamoverleg 1: Designkeuzes
 
-Tijdens ons teamoverleg hebben we besproken hoe we de style guide gaan opstellen voor ons project. We hebben de lesmaterialen doorgenomen en verschillende opties overwogen. Uiteindelijk hebben we besloten om ons te conformeren aan de richtlijnen van [Clean Code JavaScript](https://github.com/ryanmcdermott/clean-code-javascript).
-
-Daarnaast hebben we opnieuw gekeken naar het ontwerp in Figma en zijn we begonnen met het herzien van de user flow.
+> Tijdens ons teamoverleg hebben we besproken hoe we de style guide gaan opstellen voor ons project. We hebben de lesmaterialen doorgenomen en verschillende opties overwogen. Uiteindelijk hebben we besloten om ons te conformeren aan de richtlijnen van [Clean Code JavaScript](https://github.com/ryanmcdermott/clean-code-javascript). Daarnaast hebben we opnieuw gekeken naar het ontwerp in Figma en zijn we begonnen met het herzien van de user flow.
 
 **Belangrijke aandachtspunten die zijn besproken:**
 
 1. **Semantische opbouw van de website:**
-   We hebben benadrukt om rekening te houden met een semantische opbouw, waarbij we ons richten op het gebruik van em, rem en %. Voor titels zullen we gebruik maken van VW, terwijl de rest wordt opgebouwd met em en rem. Het gebruik van percentages wordt bij voorkeur vermeden.
+  > We hebben benadrukt om rekening te houden met een semantische opbouw, waarbij we ons richten op het gebruik van em, rem en %. Voor titels zullen we gebruik maken van VW, terwijl de rest wordt opgebouwd met em en rem. Het gebruik van percentages wordt bij voorkeur vermeden.
 
 2. **Mediaquery's en responsive design:**
-   We zullen mediaquery's gebruiken en beginnen met het ontwerpen voor mobiele apparaten, waarna we geleidelijk aan zullen werken naar grotere schermen. Alle elementen moeten responsive zijn, waarbij de nadruk ligt op desktop, terwijl tabletondersteuning later wordt toegevoegd. De afmetingen voor de mediaquery's worden opgenomen in de style guide.
+   >We zullen mediaquery's gebruiken en beginnen met het ontwerpen voor mobiele apparaten, waarna we geleidelijk aan zullen werken naar grotere schermen. Alle elementen moeten responsive zijn, waarbij de nadruk ligt op desktop, terwijl tabletondersteuning later wordt toegevoegd. De afmetingen voor de mediaquery's worden opgenomen in de style guide.
 
 3. **Keuze tussen flexbox en grid:**
-   Voor kleine elementen zullen we flexbox gebruiken, terwijl we voor grotere lay-outs grid zullen overwegen.
+  > Voor kleine elementen zullen we flexbox gebruiken, terwijl we voor grotere lay-outs grid zullen overwegen.
 
 4. **JavaScript-versie:**
-   We hebben besproken of we ES5 of ES6 willen gebruiken voor onze JavaScript-implementatie.
+  > We hebben besproken of we ES5 of ES6 willen gebruiken voor onze JavaScript-implementatie.
 
 5. **Toevoegen van functionaliteiten:**
-   We hebben overwogen of we een "vind ik leuk"-knop willen toevoegen en welke API's we nodig hebben voor filteren en sorteren.
+  > We hebben overwogen of we een "vind ik leuk"-knop willen toevoegen en welke API's we nodig hebben voor filteren en sorteren.
 
 6. **Interactiemogelijkheden:**
-   Het toevoegen van functionaliteiten zoals volgen, beoordelingen en het matchen van gebruikers voor samenwerking zijn besproken.
+  > Het toevoegen van functionaliteiten zoals volgen, beoordelingen en het matchen van gebruikers voor samenwerking zijn besproken.
 
 7. **Belangrijke pagina's en elementen:**
-   We hebben de belangrijke pagina's en elementen geïdentificeerd, zoals de portfolio pagina, persoonlijke request pagina, explore pagina, request pagina, inloggen/aanmelden, en de belangrijkste elementen zoals match, inloggen en aanmelden.
+  > We hebben de belangrijke pagina's en elementen geïdentificeerd, zoals de portfolio pagina, persoonlijke request pagina, explore pagina, request pagina, inloggen/aanmelden, en de belangrijkste elementen zoals match, inloggen en aanmelden.
 
 **Aanvullende notities:**
 
-- Het is belangrijk om ervoor te zorgen dat de code nog steeds functioneel is zonder CSS en JavaScript. Backend zal ervoor zorgen dat formulieren blijven werken, terwijl frontend ervoor zal zorgen dat afbeeldingen nog steeds worden weergegeven.
-- We zullen statische afbeeldingen gebruiken die worden geladen als CSS en JS niet beschikbaar zijn. Zodra JS wel werkt, zullen we deze statische afbeeldingen dynamisch maken.
-- Bij het opstellen van de style guide hebben we ook belangrijke elementen zoals de afmetingen van verschillende apparaten, basiskleuren, fontgroottes en families vastgelegd.
+> - Het is belangrijk om ervoor te zorgen dat de code nog steeds functioneel is zonder CSS en JavaScript. Backend zal ervoor zorgen dat formulieren blijven werken, terwijl frontend ervoor zal zorgen dat afbeeldingen nog steeds worden weergegeven.
+> - We zullen statische afbeeldingen gebruiken die worden geladen als CSS en JS niet beschikbaar zijn. Zodra JS wel werkt, zullen we deze statische afbeeldingen dynamisch maken.
+> - Bij het opstellen van de style guide hebben we ook belangrijke elementen zoals de afmetingen van verschillende apparaten, basiskleuren, fontgroottes en families vastgelegd.
 
-**Geschreven door Esther**
 
 [Video voor formulier POST](https://www.youtube.com/watch?v=DqyJFV7QJqc)
 
 ### Beveiliging op het Internet
 
-Het internet, ontstaan in de jaren '70, werd oorspronkelijk ontwikkeld voor academisch gebruik en was niet primair ontworpen met veiligheid in gedachten. Dit maakt het gemakkelijk voor kwaadwillenden om informatie te onderscheppen. Helaas is de beveiliging sindsdien niet significant verbeterd.
+> Het internet, ontstaan in de jaren '70, werd oorspronkelijk ontwikkeld voor academisch gebruik en was niet primair ontworpen met veiligheid in gedachten. Dit maakt het gemakkelijk voor kwaadwillenden om informatie te onderscheppen. Helaas is de beveiliging sindsdien niet significant verbeterd.
 
 **Belangrijke aandachtspunten voor veiligheid zijn:**
 
 1. **Preventie van SQL-injecties:**
-   Om SQL-injecties te voorkomen, is het essentieel om gebruikersinvoer grondig te controleren. Bijvoorbeeld door inputvalidatie en het gebruik van beveiligde inputtypen in formulieren. Het vermijden van directe SQL-query's en het gebruik van parameterized queries kan ook helpen.
+  >  Om SQL-injecties te voorkomen, is het essentieel om gebruikersinvoer grondig te controleren. Bijvoorbeeld door inputvalidatie en het gebruik van beveiligde inputtypen in formulieren. Het vermijden van directe SQL-query's en het gebruik van parameterized queries kan ook helpen.
 
 2. **Algemene beveiligingspraktijken:**
-   - Houd al je servers up-to-date om kwetsbaarheden te vermijden.
-   - Versleutel alle communicatie (encryptie) om gegevens te beschermen tegen onderschepping.
-   - Controleer alle variabelen die van buiten je programma komen, met name gebruikersinvoer.
-   - Sanitize gebruikersinvoer om schadelijke code te verwijderen en gebruik validators zoals `validator.js`.
-   - Voorkom het live zetten van informatie voor ontwikkelaars, zoals wachtwoorden en commentaar.
-   - Vermijd het plaatsen van links naar verborgen pagina's die mogelijk gevoelige informatie bevatten.
-   - Plaats geen wachtwoorden op openbare platforms zoals GitHub.
-   - Deel geen versies van software of systemen online.
-   - Verwerk en bewaar geen gegevens die niet nodig zijn en minimaliseer de verzameling van persoonlijke informatie.
+   > - Houd al je servers up-to-date om kwetsbaarheden te vermijden.
+  >  - Versleutel alle communicatie (encryptie) om gegevens te beschermen tegen onderschepping.
+  >  - Controleer alle variabelen die van buiten je programma komen, met name gebruikersinvoer.
+  >  - Sanitize gebruikersinvoer om schadelijke code te verwijderen en gebruik validators zoals `validator.js`.
+  >  - Voorkom het live zetten van informatie voor ontwikkelaars, zoals wachtwoorden en commentaar.
+  >  - Vermijd het plaatsen van links naar verborgen pagina's die mogelijk gevoelige informatie bevatten.
+  > - Plaats geen wachtwoorden op openbare platforms zoals GitHub.
+  >  - Deel geen versies van software of systemen online.
+ > - Verwerk en bewaar geen gegevens die niet nodig zijn en minimaliseer de verzameling van persoonlijke informatie.
 
 3. **Wachtwoordbeveiliging:**
-   In plaats van wachtwoorden in plaintext op te slaan, sla hashes op. Een hash is een unieke reeks tekens die wordt gegenereerd door een algoritme op basis van de oorspronkelijke tekst. Hierdoor blijven wachtwoorden veilig, zelfs als de database wordt gecompromitteerd. Voor het genereren en controleren van wachtwoordhashes kun je bibliotheken zoals Bcryptjs of [bcrypt.js](https://github.com/dcode10/bcrypt.js) gebruiken.
+  >  In plaats van wachtwoorden in plaintext op te slaan, sla hashes op. Een hash is een unieke reeks tekens die wordt gegenereerd door een algoritme op basis van de oorspronkelijke tekst. Hierdoor blijven wachtwoorden veilig, zelfs als de database wordt gecompromitteerd. Voor het genereren en controleren van wachtwoordhashes kun je bibliotheken zoals Bcryptjs of [bcrypt.js](https://github.com/dcode10/bcrypt.js) gebruiken.
 
-Door deze praktijken toe te passen, kunnen we de veiligheid van onze systemen en gegevens aanzienlijk verbeteren.
+> Door deze praktijken toe te passen, kunnen we de veiligheid van onze systemen en gegevens aanzienlijk verbeteren.
 
-Geschreven door Esther
 
-Brainstorm sessie
+## Brainstorm sessie
 Bedenk verschillende concepten voor een matching website
 
 Vakantie land / maatje vinden
@@ -1113,75 +1109,76 @@ Passende film voor jou en je vrienden
 Uiteindelijk concept
 Mike voorstel omschrijving:
 
-_Concept Omschrijving: 'Hier onze app naam - ik gebruik nu even 'spark'. (snel idee - komt van connectie, vonk, samenwerken)'
+## Concept Omschrijving:
+ 'Hier onze app naam - ik gebruik nu even 'spark'. (snel idee - komt van connectie, vonk, samenwerken)'
 
-Bent u een gepassioneerde ontwerper die op zoek is naar nieuwe mogelijkheden om uw talent te laten zien en uw portfolio uit te breiden? Stel je voor dat je een wereld van creatieve samenwerking binnen handbereik hebt, waar designers elkaar ondersteunen en inspireren. Maak kennis met SPARK - dé app die ontwerpers samenbrengt voor grensverleggende projecten en ongekende groeikansen.
+> Bent u een gepassioneerde ontwerper die op zoek is naar nieuwe mogelijkheden om uw talent te laten zien en uw portfolio uit te breiden? Stel je voor dat je een wereld van creatieve samenwerking binnen handbereik hebt, waar designers elkaar ondersteunen en inspireren. Maak kennis met SPARK - dé app die ontwerpers samenbrengt voor grensverleggende projecten en ongekende groeikansen.
 
-Ontdekken en Samenwerken: SPARK is de ultieme ontmoetingsplaats voor ontwerpers van alle niveaus en disciplines. Meld je aan en ontdek een levendige gemeenschap van gelijkgestemde creatievelingen die klaar staan om hun vaardigheden te delen en samen te werken aan prachtige kansen/projecten. Of je nu een ervaren professional bent die op zoek is naar nieuwe uitdagingen of een beginnende ontwerper die wil leren en groeien, je vindt hier altijd een plek om je talent te laten schitteren.
+> Ontdekken en Samenwerken: SPARK is de ultieme ontmoetingsplaats voor ontwerpers van alle niveaus en disciplines. Meld je aan en ontdek een levendige gemeenschap van gelijkgestemde creatievelingen die klaar staan om hun vaardigheden te delen en samen te werken aan prachtige kansen/projecten. Of je nu een ervaren professional bent die op zoek is naar nieuwe uitdagingen of een beginnende ontwerper die wil leren en groeien, je vindt hier altijd een plek om je talent te laten schitteren.
 
-Uitgebreide Portfolio's: Met SPARK kunt u uw eigen portfolio gemakkelijk beheren en presenteren aan een groot publiek van potentiele samenwerkingspartners (designers) en met één druk op de knop kun je je profiel delen op andere kanalen om zo potentiële klanten te bereiken. Laat uw creatieve werk schitteren op uw persoonlijke portfolio-pagina en laat anderen kennismaken met uw unieke stijl en expertise. Of het nu gaat om grafisch ontwerp, illustratie, webdesign of iets daartussenin, uw portfolio zal zeker opvallen. Wij zorgen er wel voor dat andere jouw werk te zien krijgen.
+> Uitgebreide Portfolio's: Met SPARK kunt u uw eigen portfolio gemakkelijk beheren en presenteren aan een groot publiek van potentiele samenwerkingspartners (designers) en met één druk op de knop kun je je profiel delen op andere kanalen om zo potentiële klanten te bereiken. Laat uw creatieve werk schitteren op uw persoonlijke portfolio-pagina en laat anderen kennismaken met uw unieke stijl en expertise. Of het nu gaat om grafisch ontwerp, illustratie, webdesign of iets daartussenin, uw portfolio zal zeker opvallen. Wij zorgen er wel voor dat andere jouw werk te zien krijgen.
 
-Voor Jou: Ontdek een eindeloze stroom van inspiratie op de "Voor Jou" pagina van Spark. Blader door boeiende portfolio-items van andere ontwerpers en laat je creativiteit de vrije loop terwijl je nieuwe ideeën opdoet en trends ontdekt. En wie weet, misschien kom je wel een project tegen dat perfect aansluit bij jouw vaardigheden en interesses, of (nog beter) andersom. Misschien wordt jij wel benaderd.
+> Voor Jou: Ontdek een eindeloze stroom van inspiratie op de "Voor Jou" pagina van Spark. Blader door boeiende portfolio-items van andere ontwerpers en laat je creativiteit de vrije loop terwijl je nieuwe ideeën opdoet en trends ontdekt. En wie weet, misschien kom je wel een project tegen dat perfect aansluit bij jouw vaardigheden en interesses, of (nog beter) andersom. Misschien wordt jij wel benaderd.
 
-(DEZE WAS MIJ NIET ZEKER - IDK OF WE CHATS GAAN DOEN? ZO WEL, HIER EEN STUKJE GESCHREVEN)
+> (DEZE WAS MIJ NIET ZEKER - IDK OF WE CHATS GAAN DOEN? ZO WEL, HIER EEN STUKJE GESCHREVEN)
 
-Directe Communicatie: Met SPARK kunt u gemakkelijk in contact komen met andere ontwerpers die uw aandacht hebben getrokken. Of het nu gaat om het delen van feedback, het bespreken van mogelijke samenwerkingsverbanden of gewoon om te netwerken, de ingebouwde communicatietools van de app maken het gemakkelijk om in contact te komen met gelijkgestemde professionals over de hele wereld.
+> Directe Communicatie: Met SPARK kunt u gemakkelijk in contact komen met andere ontwerpers die uw aandacht hebben getrokken. Of het nu gaat om het delen van feedback, het bespreken van mogelijke samenwerkingsverbanden of gewoon om te netwerken, de ingebouwde communicatietools van de app maken het gemakkelijk om in contact te komen met gelijkgestemde professionals over de hele wereld.
 
-Klaar om uw creatieve reis naar nieuwe hoogten te brengen? Sluit u vandaag nog aan bij SPARK en laat de vonk van inspiratie overslaan tot werk en ontdek een wereld van onbegrensde mogelijkheden voor ontwerpers zoals u.
+> Klaar om uw creatieve reis naar nieuwe hoogten te brengen? Sluit u vandaag nog aan bij SPARK en laat de vonk van inspiratie overslaan tot werk en ontdek een wereld van onbegrensde mogelijkheden voor ontwerpers zoals u.
 
-Door Designers, Voor Designers - Team SPARK
+> Door Designers, Voor Designers - Team SPARK
 
-Job stories
-Wanneer ik_ een ontwerper ben, wil ik mijn talent tonen en mijn portfolio uitbreiden, zodat ik nieuwe mogelijkheden kan ontdekken om te groeien en samen te werken met andere ontwerpers en creators op SPARK.
+## Job stories
+> Wanneer ik_ een ontwerper ben, wil ik mijn talent tonen en mijn portfolio uitbreiden, zodat ik nieuwe mogelijkheden kan ontdekken om te groeien en samen te werken met andere ontwerpers en creators op SPARK.
 
-Wanneer ik een ontwerper ben die op zoek is naar projecten, wil ik SPARK gebruiken om andere professionals te ontdekken en samen te werken aan projecten, op basis van mijn ervaringsniveau.
+> Wanneer ik een ontwerper ben die op zoek is naar projecten, wil ik SPARK gebruiken om andere professionals te ontdekken en samen te werken aan projecten, op basis van mijn ervaringsniveau.
 
-Wanneer ik een ontwerper met een uitgebreid portfolio heb,_ wil ik_ mijn werk gemakkelijk kunnen beheren en delen met potentiële samenwerkingspartners en klanten, zodat ik mijn stijl en expertise kan laten opvallen en de kans op een opdracht kan vergroten.
+> Wanneer ik een ontwerper met een uitgebreid portfolio heb,_ wil ik_ mijn werk gemakkelijk kunnen beheren en delen met potentiële samenwerkingspartners en klanten, zodat ik mijn stijl en expertise kan laten opvallen en de kans op een opdracht kan vergroten.
 
-Wanneer ik inspiratie zoek, wil ik de "For you" pagina op SPARK gebruiken om portfolio van andere ontwerpers te bekijken, nieuwe ideeën op te doen en mogelijk een project te ontdekken die bij mijn vaardigheden en interesses passen.
+> Wanneer ik inspiratie zoek, wil ik de "For you" pagina op SPARK gebruiken om portfolio van andere ontwerpers te bekijken, nieuwe ideeën op te doen en mogelijk een project te ontdekken die bij mijn vaardigheden en interesses passen.
 
-Wanneer ik opzoek ben naar een goeie communicatie middel voor ontwerpen, wil ik SPARK gebruiken om gemakkelijk in contact te komen met andere ontwerpers voor het delen van feedback, het bespreken van samenwerkingen en het opbouwen van een netwerk over de hele wereld.
+> Wanneer ik opzoek ben naar een goeie communicatie middel voor ontwerpen, wil ik SPARK gebruiken om gemakkelijk in contact te komen met andere ontwerpers voor het delen van feedback, het bespreken van samenwerkingen en het opbouwen van een netwerk over de hele wereld.
 
-Wanneer ik mijn ervaring wil vergroten, wil ik SPARK gebruiken om de vonk van inspiratie en motivaatie om te zetten in daadwerkelijk werk en echt daadwerkelijk opdrachten te kunnen vinden die echt bij mij passen.
+> Wanneer ik mijn ervaring wil vergroten, wil ik SPARK gebruiken om de vonk van inspiratie en motivaatie om te zetten in daadwerkelijk werk en echt daadwerkelijk opdrachten te kunnen vinden die echt bij mij passen.
 
-Programma van Eisen voor de SPARK-app:
-Gebruikersregistratie en Profiel:
+## Programma van Eisen voor de SPARK-app:
+### Gebruikersregistratie en Profiel:
 
-Gebruikers moeten zich kunnen registreren met een e-mailadres of via sociale media.
+> Gebruikers moeten zich kunnen registreren met een e-mailadres of via sociale media.
 Gebruikersprofielen moeten informatie bevatten over de ervaring, vaardigheden en specialisaties van de ontwerper.
 Mogelijkheid om een persoonlijk profiel te bewerken en aan te vullen met portfolio-items.
 Ontdekken en Samenwerken:
 
-Een gebruiksvriendelijke interface voor het ontdekken van andere ontwerpers, ongeacht ervaringsniveau of discipline.
+> Een gebruiksvriendelijke interface voor het ontdekken van andere ontwerpers, ongeacht ervaringsniveau of discipline.
 Functionaliteit voor het maken, zoeken en deelnemen aan samenwerkingsprojecten.
 Ingebouwde communicatietools om gemakkelijk te overleggen en te plannen binnen samenwerkingsprojecten.
 Portfolio Management:
 
-Mogelijkheid voor ontwerpers om hun portfolio gemakkelijk te beheren en aan te vullen.
+> Mogelijkheid voor ontwerpers om hun portfolio gemakkelijk te beheren en aan te vullen.
 mogelijkheid voor ontwerpers om makkelijk je portfolio te delen via andere social media kanalen.
 Inspiratie en Trends:
 
-Een "discover" pagina portfolio-items en trends.
+> Een "discover" pagina portfolio-items en trends.
 Mogelijkheid om favoriete ontwerpers te volgen en op de hoogte te blijven van hun recente werk. (willen we dat je mensen kan volgen? komt er dan sociale druk)
 Mogelijkheid om een werk geinteresseerd te vinden en dat andere mensen kunnen zien wat jij leuk vind
 Directe Communicatie:
 
-Het is belangrijk om een match knop te maken
+> Het is belangrijk om een match knop te maken
 Mogelijkheid om na het matchen een knop is waarbij je makkelijk elkaar contacten kunt toevoegen in de contacten app
 Notificaties en Alerts:
 
-Pushmeldingen voor nieuwe matches binnin de website.
+> Pushmeldingen voor nieuwe matches binnin de website.
 Veiligheid en Privacy:
 
-beveiligingsmaatregelen om de gegevens van gebruikers te beschermen.
+> beveiligingsmaatregelen om de gegevens van gebruikers te beschermen.
 Duidelijke privacy-instellingen waarmee gebruikers de zichtbaarheid van hun profiel en portfolio kunnen beheren. (maken we hier nog een component van en veranderd er ook iets echt daadwerkelijks in de code? )
 Feedback en Beoordelingen:
 
-Functionaliteit voor gebruikers om feedback te geven en elkaar te beoordelen na voltooide samenwerkingsprojecten.
+> Functionaliteit voor gebruikers om feedback te geven en elkaar te beoordelen na voltooide samenwerkingsprojecten.
 Transparante beoordelingssystemen om de reputatie van ontwerpers te benadrukken. A: feedback moet prive blijven.
 Ondersteuning en Hulp:
 
-Toegankelijke klantenondersteuning voor het oplossen van problemen en het beantwoorden van vragen. (help pagina maken )
+> Toegankelijke klantenondersteuning voor het oplossen van problemen en het beantwoorden van vragen. (help pagina maken )
 Duidelijke gebruikershandleidingen en tutorials om nieuwe functies te introduceren. (lading pagina, of doen we ook nog als iemand voor de eerste keer in ingelogt)
 geschreven door Esther
 
