@@ -36,9 +36,71 @@ Ook heb ik een aantal filmpjes gekeken om mij beter te verdiepen met hoe het wer
 
 # Feedback en verbetering 
 
-Feedback van: Micheal
+## Feedback van: Micheal
 
 > Ik heb geleerd van micheal hoe wanneer je position sticky, fixed en absolute gebruikt. Ook heb ik nog een paar tips gekregen van micheal: zoals bijvoorbeeld naast bij de css code ook bij de JS code goede benamingen kan opschrijven zodat je alles overzichtelijk houdt en makkelijk kan terugvinden. En hij heeft mij een tip gegeven om een extra animatie toe te voegen om het wat dynamischer over te laten komen. Ik heb in het begin van de week wel een fout gemaakt door samen met mike alle twee in de zelfde branch te gaan werken. Hierdoor was ik mijn werk kwijt geraakt. Gelukkig was ik die dag veel bezig met oefenen op code pen. Dit heeft ervoor gezorgd dat ik wat werk nog kon terug vinden en nog veel wist. 
+
+## Feedback van Binc 
+
+
+
+**Wat was jouw eerste indruk van de website?**
+Binc: zijn eerste indruk was over het algemeen positief. Het design zag er goed uit, maar er waren zeker een paar dingen die mijn aandacht trokken.
+
+**Kun je specifieker zijn over die punten?**
+Binc: Natuurlijk. Het eerste wat me opviel was dat sommige formulieren niet goed waren uitgelijnd op mijn scherm. Dat maakte het lastig om ze in te vullen, vooral op mijn mobiel.
+
+**Wat vond je van de gebruikte classes in de code?**
+Binc: Sommige classes leken een beetje verwarrend en niet echt logisch ingedeeld. Het zou handig zijn als ze wat duidelijker waren.
+
+**Hoe vond je de interactie met de plus- en mintekens op de website?**
+Binc: Ik vond dat eigenlijk wel leuk! Het gaf een interactief element aan de website. Maar soms leek het niet helemaal soepel te werken.
+
+## Gebruikerstest Binc
+
+**Algemene feedback:**
+- Binc vond het kleurenschema van de website aantrekkelijk, maar hij merkte op dat sommige elementen niet goed waren uitgelijnd op zijn mobiele scherm.
+- Hij was blij met de duidelijke navigatie en vond het gemakkelijk om door de verschillende secties van de website te navigeren.
+- Binc waardeerde de interactieve plus- en mintekens, maar hij dacht dat het toevoegen van geluidseffecten de gebruikerservaring zou kunnen verbeteren.
+
+**Specifieke feedback:**
+1. **Codekwaliteit:** Binc vond de code over het algemeen begrijpelijk, maar hij dacht dat sommige classes beter benoemd konden worden om verwarring te voorkomen. Hij stelde voor om meer beschrijvende namen te gebruiken voor een beter begrip van de code.
+
+2. **Interactie met plus- en mintekens:** Hij was enthousiast over de interactieve plus- en mintekens, maar hij vond dat de animatie soms te abrupt was. Hij suggereerde een vloeiendere overgang om de interactie natuurlijker te maken.
+
+3. **Responsiviteit:** Binc benadrukte het belang van een goede responsiviteit op verschillende apparaten, maar hij ondervond problemen met de uitlijning van sommige elementen op zijn mobiele scherm. Hij adviseerde om de responsiviteit te verbeteren voor een consistente ervaring op alle apparaten.
+
+---
+
+
+## Gebruikerstest Fabio
+
+**Algemene feedback:**
+- Fabio vond het design van de website modern en aantrekkelijk, maar hij merkte op dat de tekst soms moeilijk leesbaar was vanwege het contrast met de achtergrondkleur.
+- Hij was tevreden over de algemene gebruikerservaring en vond de navigatie eenvoudig en intuïtief.
+- Fabio was positief over de interactieve plus- en mintekens, maar hij dacht dat de animatie te snel was en de gebruiker in de war kon brengen.
+
+**Specifieke feedback:**
+1. **Codekwaliteit:** Fabio vond de code goed gestructureerd, maar hij merkte op dat sommige delen ervan onnodig gecompliceerd waren. Hij suggereerde om de code eenvoudiger te maken voor een beter begrip.
+
+2. **Hoverfunctie:** Hij vond de hoverfunctie handig, maar hij dacht dat de "read more" tekst te lang duurde om te verschijnen. Fabio stelde voor om de vertraging te verkorten voor een snellere respons.
+
+3. **Responsiviteit:** Fabio benadrukte het belang van een goede responsiviteit op verschillende schermformaten, maar hij ondervond problemen met de tekstgrootte op zijn tablet. Hij adviseerde om de tekstgrootte aan te passen voor een betere leesbaarheid op alle apparaten.
+---
+
+## feedback van Fabio
+
+**Welke aspecten van de website vond je het meest aantrekkelijk?**
+Fabio: Het design sprak me echt aan, het was modern en overzichtelijk. Maar er waren zeker een paar dingen die me opvielen die beter konden.
+
+**Kun je die punten van verbetering specifiek noemen?**
+Fabio: Zeker. Ik merkte dat sommige formulieren niet goed uitgelijnd waren op mijn scherm, vooral op mijn tablet. Dat maakte het lastig om ze in te vullen.
+
+**Wat was jouw ervaring met de hoverfunctie op de website?**
+Fabio: Ik vond het idee van "read more" bij hover wel interessant, maar het zou handiger zijn als die tekst meteen zichtbaar was zonder te hoeven hoveren.
+
+**Heb je nog andere suggesties voor verbetering?**
+Fabio: Ik denk dat het gebruik van classes in de code wat duidelijker kan, sommige waren nogal verwarrend. En misschien kan de interactie met de plus- en mintekens wat vloeiender zijn.
 
 ***
 
