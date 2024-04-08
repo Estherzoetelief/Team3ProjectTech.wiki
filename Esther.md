@@ -59,10 +59,56 @@ We wouden een professionele opening. En dat begint natuurlijk gelijk goed als je
 <img width="300" alt="Scherm­afbeelding 2024-04-08 om 01 10 25" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/f68e6bae-3e53-4900-887d-665ca593058f">
 
 ## onderzoek 
+
+voordat ik besloot om GSAP te gebruiken in mijn code, heb ik eerst flink wat onderzoek gedaan om te begrijpen wat het nou eigenlijk inhield. GSAP staat voor het GreenSock Animation Platform, en het is eigenlijk gewoon een krachtige tool die wordt gebruikt voor het maken van allerlei soorten animaties en interactieve elementen op websites.
+
+Tijdens mijn onderzoek kwam ik erachter dat GSAP echt veel te bieden heeft. Van simpele bewegingen tot ingewikkelde animaties, het lijkt bijna alles te kunnen. En het mooie is dat het allerlei handige functies heeft, zoals tweening (tussenwaarden berekenen), timelines (animaties sequentieel afspelen) en easings (animatie-effecten aanpassen), waardoor je echt toffe animaties kunt maken die je website tot leven brengen.
+
+Wat ik ook interessant vond, is dat GSAP niet alleen op zichzelf staat. Het kan ook worden geïntegreerd met andere tools en frameworks, zoals jQuery en React, om de mogelijkheden uit te breiden. Dat betekent dat je GSAP kunt gebruiken binnen je bestaande ontwikkelingsomgeving, zonder alles opnieuw te hoeven bouwen.
+
+Naast gsap heb je ook andere alternatieven: 
+1. [Anime.js](https://animejs.com/)
+2.  [Velocity.js](http://velocityjs.org/)
+
+Deze twee gebruiken in de code meer de stijl van jquery en gsap is helemaal anders en makkelijker: 
+
+*** Anime.js
+```javascript
+anime({
+  targets: '.box',
+  translateX: 250,
+  easing: 'easeInOutQuad',
+  duration: 1000,
+  loop: true
+});
+```
+***  Velocity.js
+```javascript
+$('.box').velocity({
+  translateX: 250
+}, {
+  duration: 1000,
+  easing: 'easeInOutQuad',
+  loop: true
+});
+```
+
+*** GSAP
+```javascript
+gsap.to('.box', {
+  x: 250,
+  duration: 1,
+  ease: 'power2.inOut',
+  repeat: -1,
+  yoyo: true
+});
+
 Ik ben lang bezig geweest met het zoeken van een goeie semantisce manier om tekst op te splitsen in aparte letters. uiteindelijk ben ik uitgekomen bij deze plug in: https://letteringjs.com/ ik wou deze eerst gebruiken voor een tekst die ik wou curven. Ik heb daar alle informatie over gelezen maar toch besloten om er niks mee te doen. Uiteindelijk kon ik deze plugin dus instaleren en alsnog gebruiken voor de loading page. 
 
 ## Prototypen en itereren
 
+### Samen voegen met Lisa 
+Het samen voegen kosten veel tijd en moeite maar was wel een goed moment om ook haar code een keer te lezen en begrijpen, wat best wel interessant was. 
 
 ## Resultaat 
 ```html
@@ -143,7 +189,6 @@ document.addEventListener("DOMContentLoaded", () => {
     .preLoader {
         z-index: 999;
         position: fixed;
-        /* height: 100vh; */
         width: 100vw;
         overflow: hidden;
         display: flex;
@@ -153,7 +198,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 ## beargumenteren ontwerp en codeer keuzes. 
 
-Ik ben begonnen met het toevoegen van een loading page component. Dit heb ik gedaan met behulp 
+Ik heb gekozen om GSAP te gebruiken omdat ik hierdoor veel kan oefenen met plugins, ook is dit een goeie toevoeging om het makkelijk te maken met de animaties. Naast deze pluggin heb ik ook een plugin om de letters op te splitsen dit is namelijk semantsich correcter dan losse spans in de html code zetten. 
 
 *** 
 
