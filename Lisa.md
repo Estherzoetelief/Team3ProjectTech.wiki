@@ -48,6 +48,7 @@ Javascript:
 Css:
 
 <img width="356" alt="Scherm­afbeelding 2024-03-04 om 11 02 14" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/65609797-ee70-44e0-81ac-7042524d5642">
+
 Aan deze oefeningen heb ik veel gehad, want ik heb later in onze applicatie ook regelmatig gebruik gemaakt van een library.
 
 ### GSAP library
