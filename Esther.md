@@ -534,7 +534,7 @@ console.log(elementWork.offsetWidth);
  // inhoud van dit gedeelte
  </section> 
 
-```Css 
+```css 
 .animationSlide {
     display: flex;
     width: 200vw;
