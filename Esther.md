@@ -53,6 +53,7 @@ Feedback van: Micheal
 # loading page 
 
 ## Idee en visualisatie 
+<img width="300" alt="Scherm­afbeelding 2024-04-08 om 01 10 25" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/f68e6bae-3e53-4900-887d-665ca593058f">
 
 <img width="300" alt="Scherm­afbeelding 2024-04-08 om 01 10 25" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/f68e6bae-3e53-4900-887d-665ca593058f">
 
@@ -603,11 +604,9 @@ Ik heb dus gekozen voor ScrollintoView omdat dit en de beste semantische code is
 
 ## Idee en visualisatie 
 
-<img width="300" alt="Scherm­afbeelding 2024-04-08 om 01 10 25" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/f68e6bae-3e53-4900-887d-665ca593058f">
+
 <img width="450" alt="Scherm­afbeelding 2024-04-08 om 00 24 00" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/10af38af-2a3b-4515-bf15-405ad6a651e2">
 <img width="460" alt="Scherm­afbeelding 2024-03-22 om 14 02 06" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/20f3639d-2898-4a64-a758-dbe275fe618a">
-<img width="405" alt="Scherm­afbeelding 2024-03-22 om 14 09 16" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/13e10f61-d1ac-4b5c-bd71-3dc56cdede24">
-<img width="333" alt="Scherm­afbeelding 2024-03-22 om 14 09 29" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/a48f11da-1ad5-4efa-bd81-c01e31592c1a">
 
 ## Onderzoek 
 
@@ -619,6 +618,10 @@ Ik heb dus gekozen voor ScrollintoView omdat dit en de beste semantische code is
 https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_popup_form
 
 ## Prototypen en itereren
+
+<img width="405" alt="Scherm­afbeelding 2024-03-22 om 14 09 16" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/13e10f61-d1ac-4b5c-bd71-3dc56cdede24">
+<img width="333" alt="Scherm­afbeelding 2024-03-22 om 14 09 29" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/a48f11da-1ad5-4efa-bd81-c01e31592c1a">
+
 
 ## Resultaat 
 
