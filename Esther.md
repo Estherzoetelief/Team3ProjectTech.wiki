@@ -483,7 +483,13 @@ Met een knop zorgde ik ervoor dat de JS code mbv transform translate x de sectie
 divContainer.scrollLeft = origineleScrollPositie; // Terug naar de oorspronkelijke positie scrollen. 
 Uiteindelijk werkt hierdoor dus weer de z-index endus de blur, de scroll en de knoppen. 
 
+Na lang zoeken waarom de blur en de matchknop het niet deden kwam ik er dus eindelijk achter dat het aan de transform lag. De reden dat het de andere code beinvloed is dat deze code pas later wordt uitgevoerd dan andere css code en daarom dus denkt dat dit meer prioriteit heeft en andere regels code niet meer leest. 
+
+<img width="494" alt="Scherm­afbeelding 2024-03-25 om 11 37 00" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/6393fe7d-bdce-495b-abdc-d1eeab5a2272">
+
 > Ik heb voor scrollen gekozen omdat de transform translate x & y voor fouten zorgde in mijn code. Het was niet semantisch en beschadigde andere stukken van mijn code. Hierdoor werkte het scroll functie ook niet voor telefoon gebruik. 
+
+
 
 Code met scrolleft(): 
 
@@ -505,11 +511,52 @@ console.log(elementWork.offsetWidth);
 };
 ```
 
+
+
 ## Resultaat 
 
-// variable voor de Animationslide 
+```html
+
+    <section class="buttonsToggle">
+        <section>
+            <div id="animationButton"></div>
+            <button type="button" id="buttonWork">Work</button>
+            <button type="button" id="buttonJobs">jobs</button>
+        </section>
+    </section>
+    <div class="animationSlide">
+ // inhoud van dit gedeelte
+ <section class="work" id="workElement">
+
+ </section>
+
+ <section class="jobs" id="jobsElement">
+ // inhoud van dit gedeelte
+ </section> 
+
+```Css 
+.animationSlide {
+    display: flex;
+    width: 200vw;
+    transition: 1s;
+    max-width: 100vw;
+    overflow-x: scroll;
+    transition: scroll-left 0.5s ease;
+    justify-items: center;
+}
+
+.jobs,
+.work {
+    width: 100vw;
+    max-width: 100%;
+    min-width: 100vw;
+
+}
+```
+
 
 ```Javascript
+// variable voor de Animationslide 
  const elementJobs = document.getElementById("jobsElement");
  const elementWork = document.getElementById("workElement");
  const button = document.getElementById('animationButton');
@@ -543,7 +590,8 @@ console.log(elementWork.offsetWidth);
 
 ## beargumenteren ontwerp en codeer keuzes. 
 
-Ik heb dus gekozen voor ScrollintoView omdat dit en de beste semantische code is waarbij je kan blijven scrollen maar waar je ook de smooth behaviour kan gebruiken. Ik heb een code van code pen opnieuw opgeschreven naar mijn eigen code.  
+
+Ik heb dus gekozen voor ScrollintoView omdat dit en de beste semantische code is waarbij je kan blijven scrollen maar waar je ook de smooth behaviour kan gebruiken. Deze manier zorgt dat het altijd responsive blijft en altijd schaalt naar het scherm. Ook is de code heel gemakkelijk en simpel en is het dus makkelijk om het later aan te passen en veranderen als dat nodig is. De scroll methode geeft geen invloed in andere css code en kan het dus ook niet verstoren. door een overflow: scroll alleen op deze deze section toe te voegen en op de body: overscroll: none; hierdoor gebeurt het ook niet meer dat de pagina's raar en slordig heen en weer kan gaan.  
 
 
 
