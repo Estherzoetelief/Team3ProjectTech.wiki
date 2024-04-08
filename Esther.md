@@ -1015,6 +1015,33 @@ Daarnaast hebben we opnieuw gekeken naar het ontwerp in Figma en zijn we begonne
 
 [Video voor formulier POST](https://www.youtube.com/watch?v=DqyJFV7QJqc)
 
+### Beveiliging op het Internet
+
+Het internet, ontstaan in de jaren '70, werd oorspronkelijk ontwikkeld voor academisch gebruik en was niet primair ontworpen met veiligheid in gedachten. Dit maakt het gemakkelijk voor kwaadwillenden om informatie te onderscheppen. Helaas is de beveiliging sindsdien niet significant verbeterd.
+
+**Belangrijke aandachtspunten voor veiligheid zijn:**
+
+1. **Preventie van SQL-injecties:**
+   Om SQL-injecties te voorkomen, is het essentieel om gebruikersinvoer grondig te controleren. Bijvoorbeeld door inputvalidatie en het gebruik van beveiligde inputtypen in formulieren. Het vermijden van directe SQL-query's en het gebruik van parameterized queries kan ook helpen.
+
+2. **Algemene beveiligingspraktijken:**
+   - Houd al je servers up-to-date om kwetsbaarheden te vermijden.
+   - Versleutel alle communicatie (encryptie) om gegevens te beschermen tegen onderschepping.
+   - Controleer alle variabelen die van buiten je programma komen, met name gebruikersinvoer.
+   - Sanitize gebruikersinvoer om schadelijke code te verwijderen en gebruik validators zoals `validator.js`.
+   - Voorkom het live zetten van informatie voor ontwikkelaars, zoals wachtwoorden en commentaar.
+   - Vermijd het plaatsen van links naar verborgen pagina's die mogelijk gevoelige informatie bevatten.
+   - Plaats geen wachtwoorden op openbare platforms zoals GitHub.
+   - Deel geen versies van software of systemen online.
+   - Verwerk en bewaar geen gegevens die niet nodig zijn en minimaliseer de verzameling van persoonlijke informatie.
+
+3. **Wachtwoordbeveiliging:**
+   In plaats van wachtwoorden in plaintext op te slaan, sla hashes op. Een hash is een unieke reeks tekens die wordt gegenereerd door een algoritme op basis van de oorspronkelijke tekst. Hierdoor blijven wachtwoorden veilig, zelfs als de database wordt gecompromitteerd. Voor het genereren en controleren van wachtwoordhashes kun je bibliotheken zoals Bcryptjs of [bcrypt.js](https://github.com/dcode10/bcrypt.js) gebruiken.
+
+Door deze praktijken toe te passen, kunnen we de veiligheid van onze systemen en gegevens aanzienlijk verbeteren.
+
+Geschreven door Esther
+
 
 
 
