@@ -611,6 +611,16 @@ console.log(elementWork.offsetWidth);
 
 ## Onderzoek 
 
+> https://www.youtube.com/watch?v=YKPkDFs5DGY&list=PLVGpQnv1Jm4yxKcPhC0p2pv0k-eulDxhy
+>https://codepen.io/Esther-Zoetelief/pen/qBwrqOB
+>https://www.w3schools.com/howto/howto_js_popup_form.asp
+>https://www.youtube.com/watch?v=ItyKJNyKQEU
+ >https://www.youtube.com/watch?v=6-QoF1qY9Bw
+https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_popup_form
+
+
+
+## Prototypen en itereren
 > Ik ging aan de slag en met wat verschillende youtube tutorials en artikelen lezen begon ik met de blur effect. Daar ging het gelijk snel mis. Het werkte niet goed. Achteraf bleek het dus te maken te hebben met de transform translate css code die ik heb gebruikt voor de AnimationSlide. Uiteindelijk is dat dus gelukt en kon ik de blur behouden. Met behulp van z-index bleef het formulier goed zichtbaar in het midden. 
 
 > Ik had eerst wat moeite met het zorgen dat hij op de goeie plek bleef staan en responsive bleef. Daar heb ik geen posistion: fixed; gebruikt maar possition absolute. Daarna heb ik gezorgd dat het altijd in het midden bleef staan. Eerst deed ik dit met: text-align: center; 
@@ -641,20 +651,8 @@ const style = `height: ${height}px;`;
 console.log(style); // Output: height: 100px;
 ```
 
-> Daarna wou ik ook een animatie en hovers toevoegen bij de buttons. Ik kwam bij een leuke animatie bij een tutorial. Hierbij maak je een after heel erg groot en zorg je dat hij van links naar rechts beweegt. Je geeft de helft een kleur waardoor het een leuke kleur overloop geeft. Toch lukte het eerst heel erg lang niet. De after was namemlijk niet zichtbaar. 
+> Daarna wou ik ook een animatie en hovers toevoegen bij de buttons. Ik kwam bij een leuke animatie bij een tutorial. Hierbij maak je een after heel erg groot en zorg je dat hij van links naar rechts beweegt. Je geeft de helft een kleur waardoor het een leuke kleur overloop geeft. Toch lukte het eerst heel erg lang niet. De after was namelijk niet zichtbaar. Ik was hier lang mee bezig en bergreep niet wat de fout was. Uiteindelijk had het te maken met de z-index. De oplossing die ik hier voor had bedacht zodat er geen verandering zichtbaar was is de input in een button veranderen. Want een input is een ander type dan button en kan bijvoorbeeld niet een after of een losse a tag aannamen. Ik heb dus alles omgegooid en gezorgd dat het consistent blijft. 
 
-
-> https://www.youtube.com/watch?v=YKPkDFs5DGY&list=PLVGpQnv1Jm4yxKcPhC0p2pv0k-eulDxhy
->https://codepen.io/Esther-Zoetelief/pen/qBwrqOB
->https://www.w3schools.com/howto/howto_js_popup_form.asp
->https://www.youtube.com/watch?v=ItyKJNyKQEU
- >https://www.youtube.com/watch?v=6-QoF1qY9Bw
-https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_popup_form
-
-
-
-
-## Prototypen en itereren
 
 <img width="405" alt="Scherm­afbeelding 2024-03-22 om 14 09 16" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/13e10f61-d1ac-4b5c-bd71-3dc56cdede24">
 <img width="333" alt="Scherm­afbeelding 2024-03-22 om 14 09 29" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/a48f11da-1ad5-4efa-bd81-c01e31592c1a">
@@ -686,10 +684,10 @@ https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_popup_form
         <button id="submitMatch">Submit</button>
         <button id="closeMatchFormButton">close</button>
     </section>
+```
+
 ```javascript
-
 // variable voor de match knop
-
 const matchForm = document.getElementById("matchForm");
 const matchOption2Button = document.querySelectorAll('.option2ForMatchButton');
 const matchOption2Section = document.getElementById("matchOption2")
@@ -786,6 +784,7 @@ matchButtonClick2.forEach(button => {
     });
 });
 ```
+
 ```css
 .jobs>section:nth-of-type(2) {
   
@@ -822,6 +821,7 @@ transform-origin: center center;
 
 ## beargumenteren ontwerp en codeer keuzes. 
 
+> Ik heb ervoor gekozen om een button te gebruiken inplaats van inputs omdat je hierdoor veel meer kan doen met animaties en hovers. En omdat de backender er niet nog iets mee wouden doen. Dit betekende dat deze functie uiteindelijk dus geen echte toevoeging geeft. Ik weet dat semantisch dus alleen buttons niet de bedoeling is. Maar ik wou dus mijzelf uitdagen in de hovers waardoor ik genoodzaakt was om dit te doen.  Ook heb ik ervoor gekozen om de section op absolute gezet. Dit heb ik gedaan omdat je dan een animatie kan creeren wardoor het lijkt alsof het uit de knop komt. Ik heb gekozen om dus te kijken wat de hoogte is in js omdat je hierdoor de section kan vergrootte op basis van de inhoud op dat moment. Omdat je 1 keuze per keer wilt tonen, laat het pas meer zien zodra je op de optie hebt geklikt. 
 
 
 
