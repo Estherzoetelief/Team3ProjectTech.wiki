@@ -974,6 +974,48 @@ Dus ja, ik was misschien wel de lijm die ons team bij elkaar hield. Ik zorgde er
 <img width="300" alt="Scherm­afbeelding 2024-04-08 om 01 10 19" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/36536d61-96be-4f1f-83e2-32e0cb43cdd8">
 
 
+#  Notities team overleg
+
+### Teamoverleg 1: Designkeuzes
+
+Tijdens ons teamoverleg hebben we besproken hoe we de style guide gaan opstellen voor ons project. We hebben de lesmaterialen doorgenomen en verschillende opties overwogen. Uiteindelijk hebben we besloten om ons te conformeren aan de richtlijnen van [Clean Code JavaScript](https://github.com/ryanmcdermott/clean-code-javascript).
+
+Daarnaast hebben we opnieuw gekeken naar het ontwerp in Figma en zijn we begonnen met het herzien van de user flow.
+
+**Belangrijke aandachtspunten die zijn besproken:**
+
+1. **Semantische opbouw van de website:**
+   We hebben benadrukt om rekening te houden met een semantische opbouw, waarbij we ons richten op het gebruik van em, rem en %. Voor titels zullen we gebruik maken van VW, terwijl de rest wordt opgebouwd met em en rem. Het gebruik van percentages wordt bij voorkeur vermeden.
+
+2. **Mediaquery's en responsive design:**
+   We zullen mediaquery's gebruiken en beginnen met het ontwerpen voor mobiele apparaten, waarna we geleidelijk aan zullen werken naar grotere schermen. Alle elementen moeten responsive zijn, waarbij de nadruk ligt op desktop, terwijl tabletondersteuning later wordt toegevoegd. De afmetingen voor de mediaquery's worden opgenomen in de style guide.
+
+3. **Keuze tussen flexbox en grid:**
+   Voor kleine elementen zullen we flexbox gebruiken, terwijl we voor grotere lay-outs grid zullen overwegen.
+
+4. **JavaScript-versie:**
+   We hebben besproken of we ES5 of ES6 willen gebruiken voor onze JavaScript-implementatie.
+
+5. **Toevoegen van functionaliteiten:**
+   We hebben overwogen of we een "vind ik leuk"-knop willen toevoegen en welke API's we nodig hebben voor filteren en sorteren.
+
+6. **Interactiemogelijkheden:**
+   Het toevoegen van functionaliteiten zoals volgen, beoordelingen en het matchen van gebruikers voor samenwerking zijn besproken.
+
+7. **Belangrijke pagina's en elementen:**
+   We hebben de belangrijke pagina's en elementen geïdentificeerd, zoals de portfolio pagina, persoonlijke request pagina, explore pagina, request pagina, inloggen/aanmelden, en de belangrijkste elementen zoals match, inloggen en aanmelden.
+
+**Aanvullende notities:**
+
+- Het is belangrijk om ervoor te zorgen dat de code nog steeds functioneel is zonder CSS en JavaScript. Backend zal ervoor zorgen dat formulieren blijven werken, terwijl frontend ervoor zal zorgen dat afbeeldingen nog steeds worden weergegeven.
+- We zullen statische afbeeldingen gebruiken die worden geladen als CSS en JS niet beschikbaar zijn. Zodra JS wel werkt, zullen we deze statische afbeeldingen dynamisch maken.
+- Bij het opstellen van de style guide hebben we ook belangrijke elementen zoals de afmetingen van verschillende apparaten, basiskleuren, fontgroottes en families vastgelegd.
+
+**Geschreven door Esther**
+
+[Video voor formulier POST](https://www.youtube.com/watch?v=DqyJFV7QJqc)
+
+
 
 
 
