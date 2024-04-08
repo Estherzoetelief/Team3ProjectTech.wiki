@@ -592,7 +592,7 @@ console.log(elementWork.offsetWidth);
 ## beargumenteren ontwerp en codeer keuzes. 
 
 
-Ik heb dus gekozen voor ScrollintoView omdat dit en de beste semantische code is waarbij je kan blijven scrollen maar waar je ook de smooth behaviour kan gebruiken. Deze manier zorgt dat het altijd responsive blijft en altijd schaalt naar het scherm. Ook is de code heel gemakkelijk en simpel en is het dus makkelijk om het later aan te passen en veranderen als dat nodig is. De scroll methode geeft geen invloed in andere css code en kan het dus ook niet verstoren. door een overflow: scroll alleen op deze deze section toe te voegen en op de body: overscroll: none; hierdoor gebeurt het ook niet meer dat de pagina's raar en slordig heen en weer kan gaan.  
+> Ik heb dus gekozen voor ScrollintoView omdat dit en de beste semantische code is waarbij je kan blijven scrollen maar waar je ook de smooth behaviour kan gebruiken. Deze manier zorgt dat het altijd responsive blijft en altijd schaalt naar het scherm. Ook is de code heel gemakkelijk en simpel en is het dus makkelijk om het later aan te passen en veranderen als dat nodig is. De scroll methode geeft geen invloed in andere css code en kan het dus ook niet verstoren. door een overflow: scroll alleen op deze deze section toe te voegen en op de body: overscroll: none; hierdoor gebeurt het ook niet meer dat de pagina's raar en slordig heen en weer kan gaan.  
 
 
 
@@ -602,13 +602,47 @@ Ik heb dus gekozen voor ScrollintoView omdat dit en de beste semantische code is
 
 # Matchbutton 
 
-## Idee en visualisatie 
+## Idee en visualisatie
 
+> We wouden een knop maken dat dient als een pop up form. In dit formulier kon je snel kiezen hoe en wat je wil matchen. Ik vond dit net als de toggle button belangrijk dat het goed en makkelijk werkt. Ik heb snel overlegd met mijn team en een schets gemaakt en ben daarna gelijk gaan zoeken. 
 
 <img width="450" alt="Scherm­afbeelding 2024-04-08 om 00 24 00" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/10af38af-2a3b-4515-bf15-405ad6a651e2">
 <img width="460" alt="Scherm­afbeelding 2024-03-22 om 14 02 06" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144063625/20f3639d-2898-4a64-a758-dbe275fe618a">
 
 ## Onderzoek 
+
+> Ik ging aan de slag en met wat verschillende youtube tutorials en artikelen lezen begon ik met de blur effect. Daar ging het gelijk snel mis. Het werkte niet goed. Achteraf bleek het dus te maken te hebben met de transform translate css code die ik heb gebruikt voor de AnimationSlide. Uiteindelijk is dat dus gelukt en kon ik de blur behouden. Met behulp van z-index bleef het formulier goed zichtbaar in het midden. 
+
+> Ik had eerst wat moeite met het zorgen dat hij op de goeie plek bleef staan en responsive bleef. Daar heb ik geen posistion: fixed; gebruikt maar possition absolute. Daarna heb ik gezorgd dat het altijd in het midden bleef staan. Eerst deed ik dit met: text-align: center; 
+Later met:   
+```css
+ top: 0;
+   left: 25%; 
+   transform: translateX(-50%);
+transition: all 600ms ease-in-out;
+```
+> Dit deed ik omdat ik hierdoor animaties kan toevoegen. 
+
+>Daarna heb ik onderzoek gedaan naar responsive disclosure: 
+Hier gebruiken ze het element: details samen met de toevoeging: [open]
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details. 
+
+details[open] {
+  padding: 0.5em;
+}
+
+
+> uiteindelijk heb ik toch gekozen voor deze manier. Dit is een javascript code die blijft kijken hoe groot de inhoud is van wat er in de container is en het daarop past. 
+const height = 100;
+'${}' zorgt ervoor dat je functies makkelijk kan aanroepen, dit is de es6 methode. Dit  is makkelijker omdat je na de {} waar de functie instaat alles erachter kan typen wat dan gelijk wordt gezien js code. 
+
+```javascript
+const style = `height: ${height}px;`;
+console.log(style); // Output: height: 100px;
+```
+
+> Daarna wou ik ook een animatie en hovers toevoegen bij de buttons. Ik kwam bij een leuke animatie bij een tutorial. Hierbij maak je een after heel erg groot en zorg je dat hij van links naar rechts beweegt. Je geeft de helft een kleur waardoor het een leuke kleur overloop geeft. Toch lukte het eerst heel erg lang niet. De after was namemlijk niet zichtbaar. 
+
 
 > https://www.youtube.com/watch?v=YKPkDFs5DGY&list=PLVGpQnv1Jm4yxKcPhC0p2pv0k-eulDxhy
 >https://codepen.io/Esther-Zoetelief/pen/qBwrqOB
@@ -616,6 +650,9 @@ Ik heb dus gekozen voor ScrollintoView omdat dit en de beste semantische code is
 >https://www.youtube.com/watch?v=ItyKJNyKQEU
  >https://www.youtube.com/watch?v=6-QoF1qY9Bw
 https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_popup_form
+
+
+
 
 ## Prototypen en itereren
 
@@ -625,19 +662,168 @@ https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_popup_form
 
 ## Resultaat 
 
+ ```html 
+<section>
+        <button type="button" id="matchButton">
+            <!-- <p>Match</p> --> Match
+        </button>
+    </section>
+
+    <section id="matchForm" class="inactiveAnimationForm">
+        <h3>Do you want to match with the:</h3>
+        <section id="matchOption1">
+            <button type="button" id="matchWithPerson" class="matchButton">
+                <p>Work</p></button>
+            <button type="button" id="matchWithJob" class="matchButton">Job</button>
+        </section>
+
+        <section id="matchOption2" class="hiddenMatchOption2">
+            <button type="button" id="project1" class="option2ForMatchButton matchButton" disabled>Fitness app</button>
+            <button type="button" id="project2" class="option2ForMatchButton matchButton" disabled>Logo design</button>
+            <button type="button" id="project3" class="option2ForMatchButton matchButton" disabled>Front end design</button>
+        </section>
+
+        <button id="submitMatch">Submit</button>
+        <button id="closeMatchFormButton">close</button>
+    </section>
+```javascript
+
+// variable voor de match knop
+
+const matchForm = document.getElementById("matchForm");
+const matchOption2Button = document.querySelectorAll('.option2ForMatchButton');
+const matchOption2Section = document.getElementById("matchOption2")
+const backgroundBlurForMatchBtn = document.querySelector('.popUpBlur')
+const matchButtonClick1 = document.querySelectorAll("#matchOption1 > .matchButton")
+const matchButtonClick2 = document.querySelectorAll("#matchOption2 > .matchButton")
+
+
+// functie om responsive disclosure toe te passen
+
+const updateBackgroundHeightMatchForm = () => {
+    const matchFormHeight = matchForm.scrollHeight;
+    // Hoogte van de inhoud
+       matchForm.style.height = `${matchFormHeight}px + 3em`; // Pas de hoogte van de achtergrond aan
+   };
+
+// functie om het formulier te openen en zorgen dat niet alles beschikbaar is eerst
+const openMatchForm = () => {
+    matchForm.classList.remove("inactiveAnimationForm");
+    matchForm.classList.add("activeAnimationForm");
+    console.log("matchFormactive");
+
+    matchOption2Section.classList.add("hiddenMatchOption2");
+  
+    backgroundBlurForMatchBtn.classList.add('activeForbackgroundBlurBtn')
+    console.log('backgroundBlurMatchButton')
+};
+// functie om het formulier te sluiten
+const closeMatchForm = () => {
+    backgroundBlurForMatchBtn.classList.remove("activeForbackgroundBlurBtn")
+    matchForm.classList.add("inactiveAnimationForm");
+    matchForm.classList.remove("activeAnimationForm");
+};
+
+// aanroepen wanneer de functie moet worden uitgevoerd
+document.getElementById("matchButton").addEventListener("click", openMatchForm);
+document.getElementById("submitMatch").addEventListener("click", closeMatchForm);
+document.getElementById("closeMatchFormButton").addEventListener("click", closeMatchForm);
+document.querySelector(".popUpBlur").addEventListener("click",closeMatchForm);
+
+
+// functie en aanroeping wat er gebeurt als je op de knop match with job gebeurt
+document.getElementById('matchWithJob').addEventListener('click', () => {
+    updateBackgroundHeightMatchForm ();
+    matchOption2Section.classList.add("unhiddenMatchOption2");
+    matchOption2Section.classList.remove("hiddenMatchOption2");
+    matchOption2Button.forEach(labelForMatchOption2 => {
+        labelForMatchOption2.disabled = false;
+        labelForMatchOption2.classList.add("option2ForMatchButton")
+        labelForMatchOption2.classList.add("unhiddenMatchOption2");
+console.log("yaya1")
+    });
+    matchOption2Button.forEach(labelForMatchOption2 => {
+        labelForMatchOption2.classList.remove("matchOption2-disabled");
+        labelForMatchOption2.classList.add("animateShadow");
+        labelForMatchOption2.classList.add("unhiddenMatchOption2");
+        console.log("yaya2")
+    });
+    
+});
+// functie en aanroeping wat er gebeurt als je op de knop match with person gebeurt
+
+document.getElementById('matchWithPerson').addEventListener('click', () => {
+    matchOption2Section.classList.add("hiddenMatchOption2");
+    matchOption2Section.classList.remove("unhiddenMatchOption2")
+    matchOption2Button.forEach(labelForMatchOption2 => {
+        labelForMatchOption2.classList.add("matchOption2-disabled");
+        labelForMatchOption2.classList.remove("animateShadow");
+
+        matchOption2Button.forEach(labelForMatchOption2 => {
+            labelForMatchOption2.classList.remove("option2ForMatchButton")
+        })
+        console.log("yaya")
+    });
+});
+
+// functie om te zorgen dat de button "checked" is. 
+matchButtonClick1.forEach(button => {
+    button.addEventListener('click', () => {
+        matchButtonClick1.forEach(btn => {
+            btn.classList.remove('active');
+        });
+        button.classList.add('active');
+    });
+});
+
+// Zelfde functie maar voor een andere section 
+matchButtonClick2.forEach(button => {
+    button.addEventListener('click', () => {
+        matchButtonClick2.forEach(btn => {
+            btn.classList.remove('active');
+        });
+        button.classList.add('active');
+    });
+});
+```
+```css
+.jobs>section:nth-of-type(2) {
+  
+    background-color: #363636;
+    border-radius: 1em;
+    padding-bottom: 4em;
+    width: 60vw;
+    min-height: auto !important;
+    z-index: 999;
+    text-align: center;
+    position: absolute;
+    margin: 0 auto;
+ transition: all 700ms ease-in-out;
+}
+
+.inactiveAnimationForm {
+   scale: 0;
+   top: 0;
+   left: 25%; 
+   transform: translateX(-50%);
+transition: all 600ms ease-in-out;
+
+ 
+}
+.activeAnimationForm {
+transform-origin: center center;
+    scale: 1;
+    transition: all 600ms ease-in-out;
+     transform: translate(-50%, -50%); 
+    top: 50%; 
+    left: 50%; 
+}
+```
+
 ## beargumenteren ontwerp en codeer keuzes. 
 
 
 
-functie uitleg voor de matchknop 
-
-const height = 100;
-'${}' zorgt ervoor dat je functies makkelijk kan aanroepen, dit is de es6 methode. Dit  is makkelijker omdat je na de {} waar de functie instaat alles erachter kan typen wat dan gelijk wordt gezien js code. 
-
-```javascript
-const style = `height: ${height}px;`;
-console.log(style); // Output: height: 100px;
-```
 
 # Samenwerken
 
