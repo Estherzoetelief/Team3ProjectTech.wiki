@@ -34,14 +34,19 @@ Libaries importeren doe je via de <script> tag ONDERAAN het html bestand.
 
 **Drag & drop library: **
 <script src="https://cdn.jsdelivr.net/npm/sortablejs@latest/Sortable.min.js"></script>
+
 <img width="356" alt="Scherm­afbeelding 2024-03-04 om 10 36 40" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/cadd72a6-a2ff-486e-91fa-a4df5da303a1">
+
 Hier selecteer je de hele lijst en NIET een losse list-element!
 Wanneer je de “ghost” of andere dingen wilt aanpassen, moet je de klas toevoegen aan de css en deze ook in het javascript object zetten:
 Op GitHub staan deze gegevens: [klik hier](https://github.com/SortableJS/Sortable)
 
 Javascript:
+
 <img width="356" alt="Scherm­afbeelding 2024-03-04 om 11 00 42" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/868cc558-a0bc-4787-8ce9-856fb27eb09b">
+
 Css:
+
 <img width="356" alt="Scherm­afbeelding 2024-03-04 om 11 02 14" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/65609797-ee70-44e0-81ac-7042524d5642">
 Aan deze oefeningen heb ik veel gehad, want ik heb later in onze applicatie ook regelmatig gebruik gemaakt van een library.
 
