@@ -1,11 +1,14 @@
-Huiswerk voor vrijdag:
-Les 1.3 javascript lezen & opdrachten maken
-Git onder de die krijgen & GitHub ook
+##  A. Oriënteren en begrijpen 
 
-Git & GitHub
+Door mijn vermogen om te oriënteren en te begrijpen te combineren, kon ik effectief bijdragen aan het ontwerpen en ontwikkelen van onze applicatie. Ik heb mijn kennis en begrip van relevante technologieën toegepast om solide code te schrijven en creatieve oplossingen te bedenken voor uitdagingen die zich tijdens het project voordeden
+
+
+### Git & GitHub:
+Om samen te kunnen werken met mijn groepje maakte we gebruik van GitHub. In de eerste weken was het even zoeken, maar na een beetje onderzoek en gebruik kwam ik al snel achter alles. 
+
 Git is een free en open source version control system: The management of changes to documents.
 
-Terms
+### Terms
 Directory - Folder
 Terminal - interface where you can put in text commands
 CLI - Text commands
@@ -13,224 +16,70 @@ cd - Change directory / folder
 Repository - Project or the folder place where the project is kept
 Github - A website to host your repositories online, handig voor samenwerkingen of om je portfolio te laten zien
 
-Git Commands 
+### Git Commands 
 clone - Bring a repository that is hosted somewhere like Github into a folder on your local machine
 add - Track your files and changes in Git
 commit - Save your changes in Git
-puch - Upload Git commits to a remote repo, like Github
+push - Upload Git commits to a remote repo, like Github
 pull - Download changes from remote repo to your local machine, the opposite of push.
 
-- Github: Changes are shown through colors: Red = deleted, green = added, white = stayed the same. 
-- VSC: Changes are shown through colors: Red arrow = deleted, green = added, blue = small signs on the same line.
+Deze afbeelding heeft mij het proces van git commands nog beter laten begrijpen: 
 
-Github workflow
+<img width="793" alt="Scherm­afbeelding 2024-02-09 om 11 51 47" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/4a714427-70b4-4442-87ac-606ab7338d81">
 
-
-Les 1 week 2
-
-JSON = een handige manier om gegevens te organiseren en te delen, en het wordt veel gebruikt in softwareontwikkeling en webapplicaties. Je kunt verschillende soorten informatie opslaan in JSON, zoals tekst (strings), getallen, booleans, lijsten (arrays), en andere JSON-objecten
-
-Node.js maakt het mogelijk om JavaScript-code buiten de webbrowser uit te voeren, zoals op een server. Hier zijn enkele belangrijke punten in eenvoudige taal:
-
-NPM staat voor "Node Package Manager." Het is een tool waarmee ontwikkelaars JavaScript-pakketten kunnen ontdekken, delen en beheren. Hier is een uitleg in eenvoudige taal:
-
-
-Command lines:
-cd = change directory
-cp = The cp command facilitates copying a file from one location to another or making a copy of the same file with a new name.
-
-We hebben deze les veel theorie gekregen over API’s (maak morgen verder af)
-
-
-Les 2 week 2
-
-Dit gebruik je altijd om data op te halen uit een api, json bestand
-Generieke functie om data aan een API te vragen, deze kan ik keer op keer herhalen.
-
-Functie:
-async function getData(URL) {
-	return (
-		fetch(URL)
-		.then ( response => response.json() )
-		.then ( jsonData => jsonData )
-	);
-}
-
-
-In deze oefening heb ik de data opgeroepen en daarna de .then property gebruikt om de data in de html elementen te verwerken.
-
-<img width="684" alt="Scherm­afbeelding 2024-02-15 om 11 50 30" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/34fbf58b-5dfd-4c1d-9097-ae2f60e453fb">
-
-
-Les 3 week 2
-JavaScript library =  Code that already exists for us developers to use this could be: 
-- General purpose
-- Animation
-- Form enhancement
-- Video
-- Many more…
-
-
-Les 4 week 2 
-- Concept is bedacht en team ook
-
-
-Vakantie huiswerk
-- Request pagina maken in Figma
-- Misschien al een beetje coderen
-- Javascript oefenen!!!
-- Nieuw portfolio maken
-
-
-Les 1 & 2 week 3
-- Formulieren leren 
-- Animeren even opfrissen
-- Request pagina gemaakt
-
-Donderdag 
-Formulieren oefenen - tutorials bekijken en meedoen
-Animaties oefenen - tutorials meedoen
-
+### Libraries 
+Ik heb tijdens dit project ook voor het eerst kennis gemaakt met libaries. Met alle oefeningen die we hebben gekregen tijdens de eerste paar lessen begon ik het al een stuk beter te begrijpen. Deze notities had ik erover gemaakt:
 Les 1 week 4
 Libaries importeren doe je via de <script> tag ONDERAAN het html bestand.
 
-Drag & drop library: 
+**Drag & drop library: **
 <script src="https://cdn.jsdelivr.net/npm/sortablejs@latest/Sortable.min.js"></script>
-
+<img width="356" alt="Scherm­afbeelding 2024-03-04 om 10 36 40" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/cadd72a6-a2ff-486e-91fa-a4df5da303a1">
 Hier selecteer je de hele lijst en NIET een losse list-element!
-
-
 Wanneer je de “ghost” of andere dingen wilt aanpassen, moet je de klas toevoegen aan de css en deze ook in het javascript object zetten:
-
-Op GitHub staan deze gegevens: https://github.com/SortableJS/Sortable
-<img width="356" alt="Scherm­afbeelding 2024-03-04 om 10 36 40" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/d204940e-a898-47ad-9d0c-92cf33ad02bc">
+Op GitHub staan deze gegevens: [klik hier](https://github.com/SortableJS/Sortable)
 
 Javascript:
-<img width="356" alt="Scherm­afbeelding 2024-03-04 om 11 00 42" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/47d3e76b-d16f-4452-911a-fec4beeb36fd">
-
+<img width="356" alt="Scherm­afbeelding 2024-03-04 om 11 00 42" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/868cc558-a0bc-4787-8ce9-856fb27eb09b">
 Css:
-<img width="356" alt="Scherm­afbeelding 2024-03-04 om 11 02 14" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/6e18b414-b2af-405e-bdde-4b098c5d20ee">
+<img width="356" alt="Scherm­afbeelding 2024-03-04 om 11 02 14" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/65609797-ee70-44e0-81ac-7042524d5642">
+Aan deze oefeningen heb ik veel gehad, want ik heb later in onze applicatie ook regelmatig gebruik gemaakt van een library.
 
-Les 2 week 4
-- Meer overleggen gemaakt
-- In deze les ben ik bezig geweest met de “request cards”, hiervoor ben ik begonnen met de layout van de foto’s waarvoor ik grid heb gebruikt. Ik kreeg deze eerst niet aan de praat want de width en height paste niet goed in de grid columns en rows, maar later kwam ik  er achter dat ik deze allebei op 100% moest zetten en de object-fit vervolgens op cover moest zetten.
+### GSAP library
+ Ik heb kennis gemaakt met de GSAP (GreenSock Animation Platform) library door zelfstudie en het raadplegen van online bronnen zoals documentatie en tutorials. Nadat ik vertrouwd raakte met de basisprincipes van GSAP, heb ik deze library toegepast in onze code om meer geavanceerde animaties te creëren en de gebruikerservaring te verbeteren.
 
-Les 3 week 4
-- Ik heb kennis gemaakt met de ::before en ::after elements voor css. Ook heb ik een externe link van fontawesome in het html bestand gestopt voor de iconen. Hiermee heb ik makkelijk iconen voor de teksten kunnen plaatsen.  Ook commit ik deze “changes” op mijn eigen branch.
+In onze applicatie heb ik de ScrollTrigger-plugin gebruikt om boeiende scroll-animaties te creëren. Ik heb deze scroll-trigger toegepast op de letters die worden ingeladen door Esther’s GSAP animaties. Door GSAP te integreren in onze code, konden we complexe animaties met relatief eenvoudige JavaScript-code implementeren, waardoor de applicatie een professionele uitstraling kreeg en de gebruikerservaring werd verrijkt.
 
+Mijn ervaring met GSAP heeft me geholpen om mijn vaardigheden op het gebied van animatie en interactieontwerp te verbeteren, waardoor ik meer creatieve mogelijkheden heb om onze applicatie te verfraaien en te optimaliseren.
+<img width="1012" alt="Scherm­afbeelding 2024-04-07 om 21 12 52" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/f8849d17-7498-4701-be0a-31c69706cb6a">
 
-Les 4 week 4
-- Om de filter knoppen & dropdown menu’s te laten werken heb ik deze(link) tutorial gekeken. Ik heb dit daarna toegepast op ons eigen project en het filteren werkt met behulp van classes op de items en ID’s op de buttons. Ook hebben we in deze les kennis gemaakt met LINT, maar we hebben afgesproken dat we dit later gaan downloaden en gezamenlijk checken. 
-- Als feedback hebben we deze week gekregen om de mappenstructuur wat overzichtelijker te maken op GitHub. Hier gaan de back-enders mee aan de slag, maar zelf heb ik ook mijn onderdelen ook in mappen gestructureerd.
+## B. Verbeelden en conceptualiseren
 
-Les 1 week 5
+Onze applicatie is voor designers. We hebben daarom gekozen platform te maken waar mensen hulp kunnen aanbieden en hulp kunnen krijgen. Om te voldoen aan de eisen van de eindgebruikers hebben we de volgende job stories opgemaakt:
 
-Ik verder gegaan met de “create requests” pagina. Omdat wij deze met one primary action per screen gaan uitvoeren. Hier ga ik dus eerst per section mee aan de gang en daarna wil ik deze sections in een soort “slides” gaan plaatsen waardoor je dus door de vragen heen kunt gaan.
+### Onderzoek Gebruikerseisen
+Voor mijn eigen component: de “find requests page” & “create request page” ben ik gaan onderzoeken wat relevante informatie is om te gebruiken wanneer de gebruiker een request wil aanmaken.
 
-Les 2 week 5 
-Ik heb als feedback gekregen dat het niet handig is om te filteren met classes en ID’s en ben er ook achter gekomen dat de data die ik nu in de html heb geschreven nog statisch is. Maar dat dat eigenlijk in een JSON file moet en met behulp van fetch() in de HTML moet worden geplaatst. Ook het filteren moet ik doen op basis van de data in het JSON bestand en niet met classes, want moet gebaseerd zijn met de styling. 
+Ik heb eens een “closer ook” genomen naar onze gebruikers: de designers, en kwam op deze eigenschappen: 
+* Type verzoek: Grafisch ontwerp, illustratie, branding, etc.
+* Deadline: Duidelijke vaststelling van wanneer het werk voltooid moet zijn.
+* Projectbeschrijving: Gedetailleerde beschrijving van het project en de vereisten.
+* Stijlvoorkeuren: Gewenste stijl, kleurenpalet, lettertypen, etc
+* Duur: Hoelang het project gaat duren
+* Budget: Indicatie van het beschikbare budget voor het project
 
-Les 3 week 5
-Ik heb deze fouten als volgt opgepakt:
-1. Ik ben eerst aan de slag gegaan met de data zelf te maken in een json file. (Foto JSON bestand)
-2. Daarna wilde ik deze data fetchen in de html. Om dit goed te begrijpen heb ik deze(link) tutorial gekeken.
-3. Toen het me gelukt was om de data van het JSON bestand netjes te fetchen, ben ik begonnen met het filter gedeelte. Ook dit heb ik onderzocht m.b.v deze video(link)
-4. Ik gebruikte eerst classes op de requests cards, maar nu heb ik het html element data-name gebruikt (ook op de buttons). 
-5. Daarna heb ik een categorie in het jSON bestand gemaakt, waarop ik wil gaan filteren.
-6. Met java-script heb ik de juiste functions geschreven om de gefilterde items vervolgens te laten zien met de .hide class.
+Nadat ik deze informatie had gevonden begon het ontwerp proces in Figma. Met mijn team heb ik overlegd dat de layout van de request pagina eruit ziet als bijvoorbeeld op marktplaats, die gebruik maakt van een kaart layout, gecentreerd in het scherm. Hier kunnen de gebruikers  dan makkelijk doorheen bladeren en filters toepassen waar nodig is. Deze pagina wordt door de back-ender Niels dynamisch gemaakt.
 
-Les 4 week 5
-Ik vond het in het begin minder leuk om weer helemaal opnieuw te moeten beginnen als het gaat om het filter aspect, maar ben blij dat het me is gelukt en dat ik nu ook mijn eigen JSON bestand heb kunnen gebruiken voor dit component. 
+Ik begon met het maken van schetsen en wireframes om de algemene lay-out van de pagina te bepalen. Hierbij heb ik de kaartlayout centraal gesteld en nagedacht over hoe gebruikers door de verzoeken kunnen bladeren en filters kunnen toepassen. Wat ook erg van belang was, was dat het visueel heel sterk over zou komen. Daarom heb ik er voor gekozen om de afbeeldingen die de gebruikers bij hun requests kunnen voegen die in een collage te voegen. (Zie afbeelding). Hierdoor werd het op visuele gebied extra aantrekkelijk.
 
+<img width="795" alt="Scherm­afbeelding 2024-04-07 om 15 38 04" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/150820060/dd40287e-6ce1-4af7-a522-4ce79963d69c">
 
-Les 1 week 6 
-Nu ik de filters heb gefixt, ga ik aan de slag met de “create request pagina” hiervoor gebruik ik de dynamische HTML die Niels heeft geschreven. Met javascript zorg ik ervoor dat je makkelijk door het formulier heen kan scrollen. Ik wilde hiervoor eerst de libary van swiper [https://swiperjs.com/get-started#add-swiper-html-layout] gebruiken. Ik had me verdiept in de code en in de mogelijkheden op het gebied van de styling, maar kwam er achter dat ze toch niet hadden wat wij in Figma hadden ontworpen dus ben ik opzoek gegaan naar een ander alternatief. Dit was de code waar ik mee had geëxperimenteerd: Code voor swiper libary
-<swiper-container init="false"> ... </swiper-container>
-<script type="module">
-  import { register } from 'swiper/element/bundle';
+## Scrollabe Text Fields:
+De keuze om scrollbare tekstvelden toe te voegen aan de "request-card" is gericht op het optimaliseren van de gebruikerservaring, vooral voor situaties waarin de beschrijvende tekst van projecten aanzienlijk lang kan zijn. Door deze scrollbare tekstvelden toe te passen, kunnen gebruikers alle informatie over een project bekijken zonder dat het de hele beschikbare ruimte op het scherm in beslag neemt. Dit helpt om de interface overzichtelijk te houden en maakt efficiënt gebruik van de beschikbare ruimte op het scherm, waardoor de gebruikerservaring wordt verbeterd. Gebruikers kunnen gemakkelijk door de lange tekst navigeren met behulp van de scrollbalken, waardoor ze toegang hebben tot alle details van het project zonder dat dit ten koste gaat van de bruikbaarheid van de interface.
 
-  register();
-
-  const swiperEl = document.querySelector('swiper-container');
-
-  const params = {
-    // array with CSS styles
-    injectStyles: [
-      `
-      :host(.red) .swiper-wrapper {
-        background-color: red;
-      }
-      `,
-    ],
-
-    // array with CSS urls
-    injectStylesUrls: ['path/to/one.css', 'path/to/two.css'],
-  };
-
-  Object.assign(swiperEl, params);
-
-  swiperEl.initialize();
-</script>
-
-
-Les 2 week 6
-Ik wilde een goede manier vinden om de vragen in een “slider” met buttons te maken en heb hiervoor naar meerdere tutorials op YouTube gekeken. Ik wilde namelijk dat de progressie balk er ook bij zou zitten en dat deze werkt. Ik heb hiervoor deze tutorial gebruikt: https://youtu.be/ySQB42xQnPU?si=dPdKigy38B9tZ_21. Dit ging eigenlijk prima. De tutorial ontbrak nog wel een paar functies zoals de progressie bar klikbaar maken. Met deze code: heb ik dat gefixt. 
-progressSteps.forEach((step, idx) => {
-    step.addEventListener('click', () => {
-        formStepsNum = idx;
-        updateFormSteps();
-        updateProgressbar();
-        console.log(formStepsNum)
-    });
-});
-
-
-Les 3 week 6
-Ik heb nu zo goed als de html css en javascript werkende voor de find requests page. Dus nu moet het nog gemerged worden met de back-end code van Niels. We hebben hierom dus ook onze eerste branch gepuilde en gepushed zodat we bij elkaars code konden. Niels heeft ook weer goede back-end code geschreven die ik nu ga vormgeven
-
-Object naam: Requestcard
-Array:
-Titel
-Text
-Max. Amount
-Date
-Person
+Deze benadering draagt bij aan een gebalanceerd ontwerp dat zowel volledige informatie biedt als een heldere en georganiseerde interface behoudt.
 
 
 
 
-Notities 
-- 1 & 2  samenvoegen
-- Influencers 
-
-
-Zoek op voor animaties:
-Smooth Background Color Change on Scroll in Elementor
-
-
-Vormgeving is af, nu nog even code netjes maken met comments en juiste selectors. ✅✅
-
-
-Feedback ontvangen en dat aanpassen check ✅✅
-
-Landing page 
-- Smooth Background Color Change on Scroll 
-- Parallex effect 
-- Mouse hover cool effects
-- Informatie scroll effects
-- Video tutorial volgen van codegrid op yt
-- GSAP begrijpen
-
-
-
-Inhoud Landing page:
-How does it work?
-
-For who, by who?
-
-FAQ
-
-Get inspired by Spark ( laat hier wat werk zien van spark)
-
-Explore popular categories of Spark (kaartjes): kunnen filteren
 
