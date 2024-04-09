@@ -2,6 +2,7 @@
 ## A. Oriënteren en begrijpen
 > (1) Kiest en verantwoordt passende technische oplossingen bij het ontwerp probleem
 
+<img width="912" alt="Screenshot 2024-04-09 at 10 58 09" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/89033658-e2d3-4e70-8f7a-44561c65bbe3">
 
 ### Notities lesaanbod 
 
@@ -88,6 +89,8 @@ Door deze te grote bestanden kon ik mijn werk niet naar GitHub uploaden, wat toc
 ## B. Verbeelden en conceptualiseren
 > (1) Vertaalt het belang van eindgebruikers naar ideeën en concepten 
 
+<img width="908" alt="Screenshot 2024-04-09 at 10 59 53" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/3493e138-8ce8-4e17-a664-4384cf6763f3">
+
 ### Brainstorm sessie
 
 * Vakantie land / maatje vinden
@@ -136,6 +139,13 @@ _Wanneer ik_ mijn ervaring wil vergroten, _wil ik_ SPARK gebruiken om de vonk va
 > (1) Maakt passende prototypes als onderdeel van het iteratief ontwerpproces <br>
 > (2) Combineert onderbouwd principes, conventies en best-practices op het gebied van vormgeving, interactie en techniek om een ontwerp
 uit te werken
+<img width="909" alt="Screenshot 2024-04-09 at 11 03 24" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/1fcd9851-efef-4eae-acb4-f205c0ef0785">
+
+
+
+
+
+
 
 ### Schermschetsen
 
@@ -332,6 +342,10 @@ Alle drie de toevoegingen die ik hierboven heb besproken zijn terug te vinden in
 > (1) Evalueert of het prototype beantwoordt aan randvoorwaarden <br>
 > (2) Is bekend met evaluatiemethoden en -technieken en zet deze in overleg in om een ontwerp te verfijnen en valideren.
 
+<img width="909" alt="Screenshot 2024-04-09 at 11 04 55" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/a68802ec-d097-4835-ad15-f7782c80594c">
+
+<img width="911" alt="Screenshot 2024-04-09 at 11 05 10" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/f6a8f8bb-a89a-4034-b5de-754c79164404">
+
 Tijdens het project hebben we ons regelmatig afgevraagd of ons prototype voldoet aan de gestelde randvoorwaarden. Hieronder staan de vragen die we onszelf op verschillende momenten hebben gesteld om te beoordelen of ons product aan deze voorwaarden voldoet:
 
 * Kan de code eenvoudiger geschreven worden?
@@ -369,6 +383,14 @@ Door deze evaluatiemethoden en -technieken in te zetten hebben we ons ontwerp ku
 ## E. Samen ontwerpen
 > (1) Geeft en herkent constructieve feedback, verwerkt feedback en vraagt hulp waar nodig <br>
 > (2) Werkt in teamverband, is bekend met verschillende rollen en disciplines en kan dat proces omzetten naar het vertalen van het eindproduct naar de doelgroep
+
+<img width="909" alt="Screenshot 2024-04-09 at 11 05 41" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/5e7ae23f-986b-468b-ae36-24b91c13dc2d">
+
+<img width="911" alt="Screenshot 2024-04-09 at 11 06 08" src="https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/34ec020f-9109-4c4f-9b63-9bf5ad111a49">
+
+
+
+
 
 ### Resultaat feedback-sessies
 
