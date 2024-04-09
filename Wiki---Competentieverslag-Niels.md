@@ -51,6 +51,43 @@ Lazy loading: resources pas inladen wanneer ze nodig zijn.
 
 ***
 
+#### ESLint
+
+Een linter helpt bij het schrijven van nette, leesbare code en verbetert de samenwerking binnen ons team. Om efficiënt gebruik te maken van een linter hebben we als team code standards opgesteld voor dit project. Voor het gebruik van ESLint hebben we bepaalde afspraken gedefineerd:
+ 
+> ? How would you like to use ESLint? …
+* To check syntax, find problems, and enforce code style
+###
+> ? What type of modules does your project use? … 
+ * JavaScript modules (import/export)     --> voor de Front-enders
+ * CommonJS (require/exports).            --> voor de Back-enders
+###
+> ? Which framework does your project use? … 
+* None of these 
+> ? Does your project use TypeScript? › No
+> ? Where does your code run? … 
+* ✔ Browser --> voor de Front-enders
+* ✔ Node  --> voor de Back-enders
+> ? How would you like to define a style for your project? … 
+* Answer questions about your style
+> ? What format do you want your config file to be in? … 
+* JSON
+> ? What style of indentation do you use? … 
+* Spaces
+> ? What quotes do you use for strings? … 
+* ❯ Double
+> ? What line endings do you use? … 
+*  Unix   ---> voor Mac-gebruikers
+*  Windows
+> ? Do you require semicolons? › No
+
+Vervolgens heeft Mike in de laatste week van het project ESLint door onze code heen gehaald om te kijken of er (volgens deze opgestelde code standars) verbeteringen in onze code zat. Dat bleken er heel veel te zijn, zoals je hieronder op de foto kunt zien. Mike heeft met behulp van de autofix functie veel veel van deze fouten opgelost maar er waren ook verbeteringen waardoor de functionaliteit van de website ten koste ging. Uiteindelijk is onze code dus niet geheel (ESLint-)error vrij maar zijn we wel bekend geworden met de werking ervan.
+
+![Screenshot 2024-04-09 at 11 21 09](https://github.com/Estherzoetelief/Team3ProjectTech/assets/144062046/d1e46543-575d-4a3e-a916-2c3fc050e19c)
+
+
+***
+
 #### Sessions
 
 Tijdens de les was de uitleg over session vrij summier, waarbij het niet ver verder ging dan het installeren en koppelen van de express-session module. Daarom heb mezelf verder verdiept in dit onderwerp, bijvoorbeeld door middel van deze bronnen: 
