@@ -111,6 +111,49 @@ Ontdek een eindeloze stroom van inspiratie op de "Voor Jou" pagina van Spark. Bl
 
 ***
 
+### Programma van Eisen voor de SPARK-app:
+
+1. **Gebruikersregistratie en Profiel:**
+   - Gebruikers moeten zich kunnen registreren met een e-mailadres of via sociale media.
+   - Gebruikersprofielen moeten informatie bevatten over de ervaring, vaardigheden en specialisaties van de ontwerper.
+   - Mogelijkheid om een persoonlijk profiel te bewerken en aan te vullen met portfolio-items.
+
+2. **Ontdekken en Samenwerken:**
+   - Een gebruiksvriendelijke interface voor het ontdekken van andere ontwerpers, ongeacht ervaringsniveau of discipline.
+   - Functionaliteit voor het maken, zoeken en deelnemen aan samenwerkingsprojecten.
+   - Ingebouwde communicatietools om gemakkelijk te overleggen en te plannen binnen samenwerkingsprojecten.
+
+3. **Portfolio Management:**
+   - Mogelijkheid voor ontwerpers om hun portfolio gemakkelijk te beheren en aan te vullen.
+   - mogelijkheid voor ontwerpers om makkelijk je portfolio te delen via andere social media kanalen.
+
+4. **Inspiratie en Trends:**
+   - Een "discover" pagina portfolio-items en trends.
+   - Mogelijkheid om favoriete ontwerpers te volgen en op de hoogte te blijven van hun recente werk. (willen we dat je mensen kan volgen? komt er dan sociale druk)
+   - Mogelijkheid om een werk geinteresseerd te vinden en dat andere mensen kunnen zien wat jij leuk vind
+
+5. **Directe Communicatie:**
+   - Het is belangrijk om een match knop te maken 
+   - Mogelijkheid om na het matchen een knop is waarbij je makkelijk elkaar contacten kunt toevoegen in de contacten app
+
+6. **Notificaties en Alerts:**
+   - Pushmeldingen voor nieuwe matches binnin de website. 
+
+7. **Veiligheid en Privacy:**
+   - beveiligingsmaatregelen om de gegevens van gebruikers te beschermen.
+   - Duidelijke privacy-instellingen waarmee gebruikers de zichtbaarheid van hun profiel en portfolio kunnen beheren. (maken we hier nog een component van en veranderd er ook iets echt daadwerkelijks in de code? )
+
+9. **Feedback en Beoordelingen:**
+   - Functionaliteit voor gebruikers om feedback te geven en elkaar te beoordelen na voltooide samenwerkingsprojecten.
+   - Transparante beoordelingssystemen om de reputatie van ontwerpers te benadrukken.
+A: feedback moet prive blijven. 
+
+10. **Ondersteuning en Hulp:**
+    - Toegankelijke klantenondersteuning voor het oplossen van problemen en het beantwoorden van vragen. (help pagina maken ) 
+    - Duidelijke gebruikershandleidingen en tutorials om nieuwe functies te introduceren. (lading pagina, of doen we ook nog als iemand voor de eerste keer in ingelogt) 
+
+***
+
 ### Job stories 
 
 Wanneer ik_ een ontwerper ben, _wil ik_ mijn talent tonen en mijn portfolio uitbreiden, zodat ik nieuwe mogelijkheden kan ontdekken om te groeien en samen te werken met andere ontwerpers en creators op SPARK.
